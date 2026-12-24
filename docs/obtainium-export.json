@@ -1,0 +1,32 @@
+{
+  "apps": [
+    {
+      "id": "com.turantoprak.careerdeck",
+      "url": "https://github.com/turantoprakbilge/DeckApps",
+      "author": "Turan Toprak Bilge",
+      "name": "CareerDeck",
+      "additionalSettings": "{\"apkFilterRegEx\":\"CareerDeck-.*-release\\\\.apk$\",\"includePrereleases\":false}"
+    },
+    {
+      "id": "com.turantoprak.deutschdeck",
+      "url": "https://github.com/turantoprakbilge/DeutschDeck",
+      "author": "Turan Toprak Bilge",
+      "name": "DeutschDeck",
+      "additionalSettings": "{\"apkFilterRegEx\":\"DeutschDeck-.*-release\\\\.apk$\",\"includePrereleases\":false}"
+    },
+    {
+      "id": "com.turantoprak.schnappdeck",
+      "url": "https://github.com/turantoprakbilge/DeckApps",
+      "author": "Turan Toprak Bilge",
+      "name": "SchnappDeck",
+      "additionalSettings": "{\"apkFilterRegEx\":\"SchnappDeck-.*-release\\\\.apk$\",\"includePrereleases\":false}"
+    },
+    {
+      "id": "com.turantoprak.signaldeck",
+      "url": "https://github.com/turantoprakbilge/signaldeck",
+      "author": "Turan Toprak Bilge",
+      "name": "SignalDeck",
+      "additionalSettings": "{\"apkFilterRegEx\":\"SignalDeck-.*-release\\\\.apk$\",\"includePrereleases\":false}"
+    }
+  ]
+}

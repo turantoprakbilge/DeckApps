@@ -1,0 +1,381 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>DeckApps — Free &amp; Ad-Free Android Apps</title>
+  <meta name="description" content="Download CareerDeck, DeutschDeck, SchnappDeck, and SignalDeck for Android — 100% free, signed release APKs, zero ads, zero tracking." />
+  <meta name="color-scheme" content="light dark" />
+  <style>
+    :root {
+      color-scheme: light dark;
+      --bg: light-dark(#f4efe6, #141311);
+      --surface: light-dark(#fffdf8, #1d1b18);
+      --surface-alt: light-dark(#ebe3d5, #25221e);
+      --ink: light-dark(#171512, #f5f1e9);
+      --muted: light-dark(#565047, #b5aea1);
+      --rule: light-dark(rgba(23, 21, 18, 0.14), rgba(245, 241, 233, 0.14));
+      --accent: #ff4d1c;
+      --accent-ink: #ffffff;
+      --radius: 10px;
+      --font-serif: Georgia, "Times New Roman", serif;
+      --font-sans: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+      --font-mono: ui-monospace, "Cascadia Mono", Consolas, monospace;
+    }
+
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: var(--font-sans);
+      background: var(--bg);
+      color: var(--ink);
+      line-height: 1.55;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    a { color: inherit; }
+    a:focus-visible, button:focus-visible {
+      outline: 2px solid var(--accent);
+      outline-offset: 2px;
+    }
+
+    .wrap {
+      max-width: 1080px;
+      margin: 0 auto;
+      padding: 24px 20px 64px;
+    }
+
+    .masthead {
+      border-top: 4px solid var(--accent);
+      border-bottom: 1px solid var(--rule);
+      padding: 20px 0 24px;
+      margin-bottom: 32px;
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: flex-end;
+      gap: 16px;
+    }
+
+    .kicker {
+      font-family: var(--font-mono);
+      font-size: 12px;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: var(--accent);
+      font-weight: 700;
+      margin: 0 0 6px;
+    }
+
+    h1 {
+      font-family: var(--font-serif);
+      font-size: clamp(2rem, 5vw, 3rem);
+      line-height: 1.08;
+      margin: 0 0 10px;
+      letter-spacing: -0.02em;
+    }
+
+    .lead {
+      margin: 0;
+      color: var(--muted);
+      max-width: 62ch;
+      font-size: 1.02rem;
+    }
+
+    .top-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+    }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      padding: 10px 16px;
+      border-radius: 6px;
+      font-weight: 600;
+      font-size: 0.92rem;
+      text-decoration: none;
+      border: 1px solid var(--rule);
+      background: var(--surface);
+      transition: transform 0.12s ease, border-color 0.12s ease;
+    }
+
+    .btn:hover { border-color: var(--accent); }
+    .btn-primary {
+      background: var(--accent);
+      color: var(--accent-ink);
+      border-color: var(--accent);
+    }
+    .btn-primary:hover { filter: brightness(1.06); }
+
+    @media (prefers-reduced-motion: reduce) {
+      .btn { transition: none; }
+    }
+
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(min(100%, 460px), 1fr));
+      gap: 20px;
+    }
+
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--rule);
+      border-radius: var(--radius);
+      padding: 22px;
+      display: flex;
+      flex-direction: column;
+      gap: 16px;
+    }
+
+    .card-head {
+      display: flex;
+      align-items: center;
+      gap: 16px;
+    }
+
+    .app-icon {
+      width: 68px;
+      height: 68px;
+      border-radius: 16px;
+      flex: none;
+      object-fit: cover;
+      border: 1px solid var(--rule);
+    }
+
+    .app-title {
+      font-family: var(--font-serif);
+      font-size: 1.45rem;
+      margin: 0 0 2px;
+    }
+
+    .app-meta {
+      font-family: var(--font-mono);
+      font-size: 12px;
+      color: var(--muted);
+    }
+
+    .desc {
+      margin: 0;
+      color: var(--muted);
+      font-size: 0.96rem;
+    }
+
+    .tags {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+      list-style: none;
+      padding: 0;
+      margin: 0;
+    }
+
+    .tags li {
+      font-family: var(--font-mono);
+      font-size: 11px;
+      padding: 4px 8px;
+      border-radius: 4px;
+      background: var(--surface-alt);
+      border: 1px solid var(--rule);
+    }
+
+    .card-actions {
+      margin-top: auto;
+      padding-top: 12px;
+      border-top: 1px solid var(--rule);
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      align-items: center;
+    }
+
+    .info-panel {
+      margin-top: 32px;
+      background: var(--surface);
+      border: 1px solid var(--rule);
+      border-radius: var(--radius);
+      padding: 20px 22px;
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(min(100%, 300px), 1fr));
+      gap: 20px;
+    }
+
+    .info-panel h2 {
+      font-family: var(--font-serif);
+      font-size: 1.15rem;
+      margin: 0 0 8px;
+    }
+
+    .info-panel p, .info-panel li {
+      font-size: 0.9rem;
+      color: var(--muted);
+    }
+
+    .fingerprint {
+      font-family: var(--font-mono);
+      font-size: 11.5px;
+      background: var(--surface-alt);
+      border: 1px solid var(--rule);
+      padding: 10px 12px;
+      border-radius: 6px;
+      word-break: break-all;
+      color: var(--ink);
+    }
+
+    footer {
+      margin-top: 36px;
+      padding-top: 16px;
+      border-top: 1px solid var(--rule);
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      gap: 12px;
+      font-family: var(--font-mono);
+      font-size: 12px;
+      color: var(--muted);
+    }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header class="masthead">
+      <div>
+        <p class="kicker">DECK SERIES // ANDROID DIRECT RELEASES</p>
+        <h1>DeckApps</h1>
+        <p class="lead">
+          100% free, ad-free, tracker-free Android apps signed with a verified 4096-bit release key.
+          Direct APK downloads &amp; automatic updates via Obtainium — no Play Store required.
+        </p>
+      </div>
+      <nav class="top-actions" aria-label="Quick links">
+        <a class="btn btn-primary" href="https://github.com/turantoprakbilge/DeckApps/releases/latest">All Release APKs</a>
+        <a class="btn" href="./obtainium-export.json" download>Obtainium JSON</a>
+        <a class="btn" href="https://github.com/turantoprakbilge/DeckApps">GitHub</a>
+      </nav>
+    </header>
+
+    <main>
+      <section class="grid" aria-label="Android applications">
+        <article class="card">
+          <div class="card-head">
+            <img class="app-icon" src="./icons/careerdeck.png" width="68" height="68" alt="CareerDeck icon" />
+            <div>
+              <h2 class="app-title">CareerDeck</h2>
+              <div class="app-meta">v1.0.0 · com.turantoprak.careerdeck · Android 7.0+</div>
+            </div>
+          </div>
+          <p class="desc">
+            Multi-source tech &amp; enterprise job radar across Greenhouse, Ashby, Lever, SmartRecruiters, Arbeitnow, and Bundesagentur für Arbeit — with smart English/German filtering and a private local application pipeline.
+          </p>
+          <ul class="tags">
+            <li>LIVE ATS RADAR</li>
+            <li>EN / DE GATE</li>
+            <li>LOCAL PIPELINE</li>
+            <li>NO TRACKING</li>
+          </ul>
+          <div class="card-actions">
+            <a class="btn btn-primary" href="https://github.com/turantoprakbilge/DeckApps/releases/latest/download/CareerDeck-v1.0.0-release.apk">Download APK</a>
+            <a class="btn" href="./privacy/careerdeck.html">Privacy Policy</a>
+          </div>
+        </article>
+
+        <article class="card">
+          <div class="card-head">
+            <img class="app-icon" src="./icons/deutschdeck.png" width="68" height="68" alt="DeutschDeck icon" />
+            <div>
+              <h2 class="app-title">DeutschDeck</h2>
+              <div class="app-meta">v1.0.0 · com.turantoprak.deutschdeck · Android 7.0+</div>
+            </div>
+          </div>
+          <p class="desc">
+            Independent practice studio for German B1 exams (Lesen, Hören, Sprachbausteine, Schreiben, Sprechen) with bundled offline D-A-CH German audio, 300-point mock tests, and spaced-repetition mistake review.
+          </p>
+          <ul class="tags">
+            <li>OFFLINE AUDIO</li>
+            <li>300-PT MOCK EXAMS</li>
+            <li>OPEN SOURCE</li>
+            <li>UNOFFICIAL B1 TOOL</li>
+          </ul>
+          <div class="card-actions">
+            <a class="btn btn-primary" href="https://github.com/turantoprakbilge/DeutschDeck/releases/latest/download/DeutschDeck-v1.0.0-release.apk">Download APK</a>
+            <a class="btn" href="https://github.com/turantoprakbilge/DeutschDeck">Source</a>
+            <a class="btn" href="./privacy/deutschdeck.html">Privacy Policy</a>
+          </div>
+        </article>
+
+        <article class="card">
+          <div class="card-head">
+            <img class="app-icon" src="./icons/schnappdeck.png" width="68" height="68" alt="SchnappDeck icon" />
+            <div>
+              <h2 class="app-title">SchnappDeck</h2>
+              <div class="app-meta">v1.2.0 · com.turantoprak.schnappdeck · Android 7.0+</div>
+            </div>
+          </div>
+          <p class="desc">
+            Fast German electronics bargain radar scanning mydealz, China-Gadgets, DealDoktor, Schnäppchenfuchs &amp; MonsterDealz — featuring Idealo price cross-checks, EU/China customs calculator, and local price watchlists.
+          </p>
+          <ul class="tags">
+            <li>DE DEAL RADAR</li>
+            <li>IDEALO CHECK</li>
+            <li>COUPON &amp; 150€ CALC</li>
+            <li>WATCHLIST</li>
+          </ul>
+          <div class="card-actions">
+            <a class="btn btn-primary" href="https://github.com/turantoprakbilge/DeckApps/releases/latest/download/SchnappDeck-v1.2.0-release.apk">Download APK</a>
+            <a class="btn" href="./privacy/schnappdeck.html">Privacy Policy</a>
+          </div>
+        </article>
+
+        <article class="card">
+          <div class="card-head">
+            <img class="app-icon" src="./icons/signaldeck.png" width="68" height="68" alt="SignalDeck icon" />
+            <div>
+              <h2 class="app-title">SignalDeck</h2>
+              <div class="app-meta">v1.0.0 · com.turantoprak.signaldeck · Android 7.0+</div>
+            </div>
+          </div>
+          <p class="desc">
+            Editorial mission control for live Artificial Analysis &amp; LMArena AI leaderboards, Pareto frontier &amp; radar charts, curated AI/tech news feeds, crypto &amp; equities telemetry, and focus media.
+          </p>
+          <ul class="tags">
+            <li>AI BENCHMARKS</li>
+            <li>PARETO FRONTIER</li>
+            <li>TECH NEWS</li>
+            <li>OPEN SOURCE</li>
+          </ul>
+          <div class="card-actions">
+            <a class="btn btn-primary" href="https://github.com/turantoprakbilge/signaldeck/releases/latest/download/SignalDeck-v1.0.0-release.apk">Download APK</a>
+            <a class="btn" href="https://github.com/turantoprakbilge/signaldeck">Source</a>
+            <a class="btn" href="./privacy/signaldeck.html">Privacy Policy</a>
+          </div>
+        </article>
+      </section>
+
+      <section class="info-panel" aria-label="Install and verification instructions">
+        <div>
+          <h2>How to Install (Android)</h2>
+          <ol>
+            <li>Tap <strong>Download APK</strong> on any app card above.</li>
+            <li>Open the downloaded <code>.apk</code> file and allow installing from your browser when prompted.</li>
+            <li>For automatic future updates, install <a href="https://obtainium.imranr.dev/">Obtainium</a> and import <a href="./obtainium-export.json" download><code>obtainium-export.json</code></a>.</li>
+          </ol>
+        </div>
+        <div>
+          <h2>Release Signing Verification</h2>
+          <p>All four APKs are signed with the same 4096-bit RSA release certificate (SHA-256):</p>
+          <div class="fingerprint">C9:96:D1:51:67:3F:B9:01:27:1D:2F:F8:3D:DD:F1:87:95:55:2E:86:08:BC:83:11:DF:41:DA:4A:90:88:AA:2A</div>
+          <p style="margin-top:8px;">Verify file hashes via <a href="https://github.com/turantoprakbilge/DeckApps/releases/latest/download/SHA256SUMS.txt"><code>SHA256SUMS.txt</code></a>.</p>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <span>© 2026 Turan Toprak Bilge · Free &amp; Ad-Free</span>
+      <span>Target SDK 36 · Min SDK 24 (Android 7.0+)</span>
+    </footer>
+  </div>
+</body>
+</html>
