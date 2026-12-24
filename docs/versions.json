@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-24T15:15:39Z",
+  "updatedAt": "2026-12-24T19:32:00Z",
   "signingCertSha256": "C9:96:D1:51:67:3F:B9:01:27:1D:2F:F8:3D:DD:F1:87:95:55:2E:86:08:BC:83:11:DF:41:DA:4A:90:88:AA:2A",
   "apps": {
     "careerdeck": {
@@ -9,7 +9,12 @@
       "versionCode": 10001,
       "apkUrl": "https://github.com/turantoprakbilge/DeckApps/releases/latest/download/CareerDeck-v1.0.1-release.apk",
       "releaseUrl": "https://github.com/turantoprakbilge/DeckApps/releases/latest",
-      "notes": "Uygulama içi otomatik güncelleme bildirimi eklendi."
+      "notes": "Uygulama içi otomatik güncelleme bildirimi eklendi.",
+      "mac": {
+        "version": "1.0.1",
+        "arm64DmgUrl": "https://github.com/turantoprakbilge/DeckApps/releases/latest/download/CareerDeck-v1.0.1-mac-arm64.dmg",
+        "x64DmgUrl": "https://github.com/turantoprakbilge/DeckApps/releases/latest/download/CareerDeck-v1.0.1-mac-x64.dmg"
+      }
     },
     "deutschdeck": {
       "name": "DeutschDeck",
@@ -18,7 +23,12 @@
       "versionCode": 10001,
       "apkUrl": "https://github.com/turantoprakbilge/DeckApps/releases/latest/download/DeutschDeck-v1.0.1-release.apk",
       "releaseUrl": "https://github.com/turantoprakbilge/DeckApps/releases/latest",
-      "notes": "Uygulama içi otomatik güncelleme bildirimi eklendi."
+      "notes": "Uygulama içi otomatik güncelleme bildirimi eklendi.",
+      "mac": {
+        "version": "1.0.1",
+        "arm64DmgUrl": "https://github.com/turantoprakbilge/DeckApps/releases/latest/download/DeutschDeck-v1.0.1-mac-arm64.dmg",
+        "x64DmgUrl": "https://github.com/turantoprakbilge/DeckApps/releases/latest/download/DeutschDeck-v1.0.1-mac-x64.dmg"
+      }
     },
     "schnappdeck": {
       "name": "SchnappDeck",
@@ -27,7 +37,12 @@
       "versionCode": 10201,
       "apkUrl": "https://github.com/turantoprakbilge/DeckApps/releases/latest/download/SchnappDeck-v1.2.1-release.apk",
       "releaseUrl": "https://github.com/turantoprakbilge/DeckApps/releases/latest",
-      "notes": "Uygulama içi otomatik güncelleme bildirimi eklendi."
+      "notes": "Uygulama içi otomatik güncelleme bildirimi eklendi.",
+      "mac": {
+        "version": "1.2.1",
+        "arm64DmgUrl": "https://github.com/turantoprakbilge/DeckApps/releases/latest/download/SchnappDeck-v1.2.1-mac-arm64.dmg",
+        "x64DmgUrl": "https://github.com/turantoprakbilge/DeckApps/releases/latest/download/SchnappDeck-v1.2.1-mac-x64.dmg"
+      }
     },
     "signaldeck": {
       "name": "SignalDeck",
@@ -36,7 +51,12 @@
       "versionCode": 10001,
       "apkUrl": "https://github.com/turantoprakbilge/DeckApps/releases/latest/download/SignalDeck-v1.0.1-release.apk",
       "releaseUrl": "https://github.com/turantoprakbilge/DeckApps/releases/latest",
-      "notes": "Uygulama ici otomatik guncelleme bildirimi eklendi."
+      "notes": "Uygulama ici otomatik guncelleme bildirimi eklendi.",
+      "mac": {
+        "version": "1.0.1",
+        "arm64DmgUrl": "https://github.com/turantoprakbilge/DeckApps/releases/latest/download/SignalDeck-v1.0.1-mac-arm64.dmg",
+        "x64DmgUrl": "https://github.com/turantoprakbilge/DeckApps/releases/latest/download/SignalDeck-v1.0.1-mac-x64.dmg"
+      }
     },
     "vitaldeck": {
       "name": "VitalDeck",
@@ -45,7 +65,28 @@
       "versionCode": 10100,
       "apkUrl": "https://github.com/turantoprakbilge/DeckApps/releases/latest/download/VitalDeck-v1.1.0-release.apk",
       "releaseUrl": "https://github.com/turantoprakbilge/DeckApps/releases/latest",
-      "notes": "Sahte %100 uyku verimliligi duzeltildi, Android ust bar/nav cubugu, OHealth International acilisi, IndexedDB depolama, WHOOP uyku planlayici, Oura semptom radari, Fitbit AZM, gun ici nabiz, nefes egzersizi ve manuel kayit eklendi."
+      "notes": "Sahte %100 uyku verimliligi duzeltildi, Android ust bar/nav cubugu, OHealth International acilisi, IndexedDB depolama, WHOOP uyku planlayici, Oura semptom radari, Fitbit AZM, gun ici nabiz, nefes egzersizi ve manuel kayit eklendi.",
+      "mac": {
+        "version": "1.1.0",
+        "arm64DmgUrl": "https://github.com/turantoprakbilge/DeckApps/releases/latest/download/VitalDeck-v1.1.0-mac-arm64.dmg",
+        "x64DmgUrl": "https://github.com/turantoprakbilge/DeckApps/releases/latest/download/VitalDeck-v1.1.0-mac-x64.dmg"
+      }
+    }
+  },
+  "macosDesktopApps": {
+    "agydeck": {
+      "name": "AgyDeck",
+      "version": "1.0.0",
+      "arch": "universal",
+      "dmgUrl": "https://github.com/turantoprakbilge/DeckApps/releases/latest/download/AgyDeck-v1.0.0-mac-universal.dmg",
+      "repoUrl": "https://github.com/turantoprakbilge/AgyDeck"
+    },
+    "sysdeck": {
+      "name": "SysDeck",
+      "version": "1.0.0",
+      "arch": "universal",
+      "dmgUrl": "https://github.com/turantoprakbilge/DeckApps/releases/latest/download/SysDeck-v1.0.0-mac-universal.dmg",
+      "repoUrl": "https://github.com/turantoprakbilge/Pulse"
     }
   }
 }

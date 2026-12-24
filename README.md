@@ -1,30 +1,37 @@
-# DeckApps — Free & Ad-Free Android Releases
+# DeckApps — Free & Ad-Free Android & macOS Releases
 
-Official public release hub for the **Deck Series** Android apps by **Turan Toprak Bilge**.
+Official public release hub for the **Deck Series** Android and macOS desktop apps by **Turan Toprak Bilge**.
 All apps are **100% free, ad-free, tracker-free, and local-first**.
 
 - **Web Storefront & Direct Downloads:** https://turantoprakbilge.github.io/DeckApps/
-- **GitHub Releases (All Signed APKs + SHA-256):** https://github.com/turantoprakbilge/DeckApps/releases/latest
+- **GitHub Releases (All Signed APKs + macOS DMGs + SHA-256):** https://github.com/turantoprakbilge/DeckApps/releases/latest
 - **In-App Auto-Update Manifest:** https://turantoprakbilge.github.io/DeckApps/versions.json
-- **Auto-Updates via Obtainium:** Import [`obtainium-export.json`](https://turantoprakbilge.github.io/DeckApps/obtainium-export.json)
+- **Auto-Updates via Obtainium (Android):** Import [`obtainium-export.json`](https://turantoprakbilge.github.io/DeckApps/obtainium-export.json)
 
-## Included Android Apps
+## Included Cross-Platform Apps (Android + macOS)
 
-| App | Package ID | Version | Description | Source | Privacy Policy |
+| App | Package ID | Version | Description | Android | macOS (Apple Silicon / Intel) | Source |
+|---|---|---|---|---|---|---|
+| **CareerDeck** | `com.turantoprak.careerdeck` | `1.0.1` | Multi-ATS live job radar, English/German language filter & local application pipeline | [APK](https://github.com/turantoprakbilge/DeckApps/releases/latest/download/CareerDeck-v1.0.1-release.apk) | [arm64 DMG](https://github.com/turantoprakbilge/DeckApps/releases/latest/download/CareerDeck-v1.0.1-mac-arm64.dmg) · [x64 DMG](https://github.com/turantoprakbilge/DeckApps/releases/latest/download/CareerDeck-v1.0.1-mac-x64.dmg) | Private |
+| **DeutschDeck** | `com.turantoprak.deutschdeck` | `1.0.1` | Independent German B1 exam studio with offline German audio, mock exams & mistake ledger | [APK](https://github.com/turantoprakbilge/DeckApps/releases/latest/download/DeutschDeck-v1.0.1-release.apk) | [arm64 DMG](https://github.com/turantoprakbilge/DeckApps/releases/latest/download/DeutschDeck-v1.0.1-mac-arm64.dmg) · [x64 DMG](https://github.com/turantoprakbilge/DeckApps/releases/latest/download/DeutschDeck-v1.0.1-mac-x64.dmg) | [GitHub](https://github.com/turantoprakbilge/DeutschDeck) |
+| **SchnappDeck** | `com.turantoprak.schnappdeck` | `1.2.1` | German electronics deal radar, Idealo price checks, coupon/customs calculator & watchlist | [APK](https://github.com/turantoprakbilge/DeckApps/releases/latest/download/SchnappDeck-v1.2.1-release.apk) | [arm64 DMG](https://github.com/turantoprakbilge/DeckApps/releases/latest/download/SchnappDeck-v1.2.1-mac-arm64.dmg) · [x64 DMG](https://github.com/turantoprakbilge/DeckApps/releases/latest/download/SchnappDeck-v1.2.1-mac-x64.dmg) | Private |
+| **SignalDeck** | `com.turantoprak.signaldeck` | `1.0.1` | Live AI leaderboards (Artificial Analysis, LMArena), Pareto maps, tech news & media deck | [APK](https://github.com/turantoprakbilge/DeckApps/releases/latest/download/SignalDeck-v1.0.1-release.apk) | [arm64 DMG](https://github.com/turantoprakbilge/DeckApps/releases/latest/download/SignalDeck-v1.0.1-mac-arm64.dmg) · [x64 DMG](https://github.com/turantoprakbilge/DeckApps/releases/latest/download/SignalDeck-v1.0.1-mac-x64.dmg) | [GitHub](https://github.com/turantoprakbilge/signaldeck) |
+| **VitalDeck** | `com.turantoprak.vitaldeck` | `1.1.0` | Evidence-based recovery, sleep lab, HRV & training load analytics for Oppo Watch X3 / Health Connect | [APK](https://github.com/turantoprakbilge/DeckApps/releases/latest/download/VitalDeck-v1.1.0-release.apk) | [arm64 DMG](https://github.com/turantoprakbilge/DeckApps/releases/latest/download/VitalDeck-v1.1.0-mac-arm64.dmg) · [x64 DMG](https://github.com/turantoprakbilge/DeckApps/releases/latest/download/VitalDeck-v1.1.0-mac-x64.dmg) | [GitHub](https://github.com/turantoprakbilge/VitalDeck) |
+
+## Desktop Companion Apps (macOS Universal + Windows)
+
+| App | Version | Stack | Description | macOS Download | Source |
 |---|---|---|---|---|---|
-| **CareerDeck** | `com.turantoprak.careerdeck` | `1.0.1` | Multi-ATS live job radar, English/German language filter & local application pipeline | Private | [Privacy](https://turantoprakbilge.github.io/DeckApps/privacy/careerdeck.html) |
-| **DeutschDeck** | `com.turantoprak.deutschdeck` | `1.0.1` | Independent German B1 exam studio with offline German audio, mock exams & mistake ledger | [GitHub](https://github.com/turantoprakbilge/DeutschDeck) | [Privacy](https://turantoprakbilge.github.io/DeckApps/privacy/deutschdeck.html) |
-| **SchnappDeck** | `com.turantoprak.schnappdeck` | `1.2.1` | German electronics deal radar, Idealo price checks, coupon/customs calculator & watchlist | Private | [Privacy](https://turantoprakbilge.github.io/DeckApps/privacy/schnappdeck.html) |
-| **SignalDeck** | `com.turantoprak.signaldeck` | `1.0.1` | Live AI leaderboards (Artificial Analysis, LMArena), Pareto maps, tech news & market telemetry | [GitHub](https://github.com/turantoprakbilge/signaldeck) | [Privacy](https://turantoprakbilge.github.io/DeckApps/privacy/signaldeck.html) |
-| **VitalDeck** | `com.turantoprak.vitaldeck` | `1.1.0` | Evidence-based recovery, sleep lab, HRV & training load analytics for Oppo Watch X3 / Health Connect | [GitHub](https://github.com/turantoprakbilge/VitalDeck) | [Privacy](https://turantoprakbilge.github.io/DeckApps/privacy/vitaldeck.html) |
+| **AgyDeck** | `1.0.0` | Native Swift / AppKit (`arm64 + x86_64`) | Floating desk companion & quick task deck for Google Antigravity (`agy`) | [Universal DMG](https://github.com/turantoprakbilge/DeckApps/releases/latest/download/AgyDeck-v1.0.0-mac-universal.dmg) | [GitHub](https://github.com/turantoprakbilge/AgyDeck) |
+| **SysDeck** | `1.0.0` | Native Swift / AppKit + WKWebView (`arm64 + x86_64`) | Live CPU, memory, thermal, battery, processes, ports, Homebrew & `agy` telemetry deck | [Universal DMG](https://github.com/turantoprakbilge/DeckApps/releases/latest/download/SysDeck-v1.0.0-mac-universal.dmg) | [GitHub](https://github.com/turantoprakbilge/Pulse) |
 
-## Release Pipeline
+> **macOS First Launch (Ad-hoc Signed):** Because these open releases are ad-hoc signed without a paid Apple Developer ID certificate, right-click the app → **Open** on first launch, or run:
+> ```bash
+> xattr -cr /Applications/<AppName>.app
+> ```
 
-Every release is built, signed, verified with `apksigner`, hashed into `SHA256SUMS.txt`, and dual-published to both the app's own GitHub repo and this centralized **DeckApps** release hub via `release-deck-app.ps1`.
+## Verification
 
-## APK Signature Verification
-
-Every official release APK is signed with the same 4096-bit RSA release certificate:
-
-- **SHA-256 Fingerprint:** `C9:96:D1:51:67:3F:B9:01:27:1D:2F:F8:3D:DD:F1:87:95:55:2E:86:08:BC:83:11:DF:41:DA:4A:90:88:AA:2A`
-- **SHA-1 Fingerprint:** `39:69:44:14:45:50:BE:F9:DB:5E:75:AA:6F:0C:7F:44:83:83:00:CC`
+- **Android APK Signing Certificate SHA-256:** `C9:96:D1:51:67:3F:B9:01:27:1D:2F:F8:3D:DD:F1:87:95:55:2E:86:08:BC:83:11:DF:41:DA:4A:90:88:AA:2A`
+- **Android Checksums:** [`SHA256SUMS.txt`](https://github.com/turantoprakbilge/DeckApps/releases/latest/download/SHA256SUMS.txt)
+- **macOS Checksums:** [`SHA256SUMS-mac.txt`](https://github.com/turantoprakbilge/DeckApps/releases/latest/download/SHA256SUMS-mac.txt)
