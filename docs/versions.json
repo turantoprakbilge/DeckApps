@@ -1,19 +1,19 @@
 {
-  "updatedAt": "2026-12-24T21:09:58Z",
+  "updatedAt": "2026-12-24T22:37:10Z",
   "signingCertSha256": "C9:96:D1:51:67:3F:B9:01:27:1D:2F:F8:3D:DD:F1:87:95:55:2E:86:08:BC:83:11:DF:41:DA:4A:90:88:AA:2A",
   "apps": {
     "careerdeck": {
       "name": "CareerDeck",
       "packageId": "com.turantoprak.careerdeck",
-      "version": "1.0.2",
-      "versionCode": 10002,
-      "apkUrl": "https://github.com/turantoprakbilge/DeckApps/releases/latest/download/CareerDeck-v1.0.2-release.apk",
+      "version": "1.0.3",
+      "versionCode": 10003,
+      "apkUrl": "https://github.com/turantoprakbilge/DeckApps/releases/latest/download/CareerDeck-v1.0.3-release.apk",
       "releaseUrl": "https://github.com/turantoprakbilge/DeckApps/releases/latest",
-      "notes": "Fixed embedded Greenhouse React-Select dropdowns, OneTrust cookie dismissal, Shadow DOM checkboxes, pre-approved consents, Location (City) async autocomplete, bot-restriction detection, Avature multi-step wizards, diagnostic screenshots, and two-tier AI models (low chat / xhigh actions).",
+      "notes": "Full-page Greenhouse iframe breakout, Databricks required conditional checkbox & React click sync, numeric salary sanitization for HTML number inputs, explicit gender auto-fill preference, and receipt-vs-interview mail classifier fix.",
       "mac": {
-        "version": "1.0.2",
-        "arm64DmgUrl": "https://github.com/turantoprakbilge/DeckApps/releases/latest/download/CareerDeck-v1.0.2-mac-arm64.dmg",
-        "x64DmgUrl": "https://github.com/turantoprakbilge/DeckApps/releases/latest/download/CareerDeck-v1.0.2-mac-x64.dmg"
+        "version": "1.0.3",
+        "arm64DmgUrl": "https://github.com/turantoprakbilge/DeckApps/releases/latest/download/CareerDeck-v1.0.3-mac-arm64.dmg",
+        "x64DmgUrl": "https://github.com/turantoprakbilge/DeckApps/releases/latest/download/CareerDeck-v1.0.3-mac-x64.dmg"
       }
     },
     "deutschdeck": {
