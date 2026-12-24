@@ -36,7 +36,16 @@
       "versionCode": 10001,
       "apkUrl": "https://github.com/turantoprakbilge/signaldeck/releases/latest/download/SignalDeck-v1.0.1-release.apk",
       "releaseUrl": "https://github.com/turantoprakbilge/signaldeck/releases/latest",
-      "notes": "Uygulama içi otomatik güncelleme bildirimi eklendi."
+      "notes": "Uygulama ici otomatik guncelleme bildirimi eklendi."
+    },
+    "vitaldeck": {
+      "name": "VitalDeck",
+      "packageId": "com.turantoprak.vitaldeck",
+      "version": "1.0.0",
+      "versionCode": 10000,
+      "apkUrl": "https://github.com/turantoprakbilge/VitalDeck/releases/latest/download/VitalDeck-v1.0.0-release.apk",
+      "releaseUrl": "https://github.com/turantoprakbilge/VitalDeck/releases/latest",
+      "notes": "Ilk surum: Oppo Watch X3 / Health Connect yerel okuma, bilimsel uyku/HRV/efor motoru, masaustu sync."
     }
   }
 }

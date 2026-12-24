@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Privacy Policy — VitalDeck</title>
+  <meta name="color-scheme" content="light dark" />
+  <style>
+    :root { color-scheme: light dark; --bg: light-dark(#f4efe6, #141311); --surface: light-dark(#fffdf8, #1d1b18); --ink: light-dark(#171512, #f5f1e9); --muted: light-dark(#565047, #b5aea1); --rule: light-dark(rgba(23,21,18,.14), rgba(245,241,233,.14)); --accent: #ff4d1c; }
+    body { margin: 0; font-family: system-ui, -apple-system, "Segoe UI", sans-serif; background: var(--bg); color: var(--ink); line-height: 1.65; }
+    main { max-width: 780px; margin: 32px auto; padding: 28px 24px; background: var(--surface); border: 1px solid var(--rule); border-top: 4px solid var(--accent); border-radius: 10px; }
+    h1, h2 { font-family: Georgia, serif; }
+    .meta { font-family: ui-monospace, Consolas, monospace; font-size: 13px; color: var(--muted); }
+    a { color: var(--accent); }
+  </style>
+</head>
+<body>
+  <main>
+    <p class="meta"><a href="../">← Back to DeckApps</a> · Effective Date: 2026-12-24</p>
+    <h1>Privacy Policy — VitalDeck</h1>
+    <p class="meta">Package ID: <code>com.turantoprak.vitaldeck</code> · Developer: Turan Toprak Bilge</p>
+
+    <h2>1. Local-First Health Privacy</h2>
+    <p>VitalDeck is a free, ad-free, open-source physiological analytics application for Android and Windows Desktop. We operate <strong>no backend servers, no cloud storage, no ad networks, and no analytics trackers</strong>. All health data stays strictly on your own device unless you explicitly initiate a transfer.</p>
+
+    <h2>2. Android Health Connect Data Access</h2>
+    <p>With your explicit permission, VitalDeck reads the following record types from Android Health Connect (such as records written by Oppo OHealth, Wear OS, or Google Fit) solely to compute transparent, evidence-based personal trends on your device:</p>
+    <ul>
+      <li>Sleep sessions and sleep stages (Deep, REM, Light, Awake)</li>
+      <li>Heart rate samples, resting heart rate, and HRV (RMSSD)</li>
+      <li>Blood oxygen saturation (SpO₂), respiratory rate, and wrist skin temperature deltas</li>
+      <li>Steps, active/total calories burned, distance, elevation gained, exercise sessions, and VO₂max</li>
+      <li>Weight and body fat percentage</li>
+      <li>Optional Health Connect history (&gt;30 days) and background read access when granted</li>
+    </ul>
+    <p>Health Connect data is never sold, rented, used for advertising, or shared with third-party data brokers.</p>
+
+    <h2>3. Optional User-Initiated Transfers &amp; AI Providers</h2>
+    <ul>
+      <li><strong>Desktop Sync (LAN / Tailscale):</strong> Only occurs when you manually enter your own desktop IP/hostname and pairing token.</li>
+      <li><strong>Google Account / Fit REST (Legacy):</strong> Only runs if you supply your own Google Cloud OAuth Client ID and authenticate directly with Google.</li>
+      <li><strong>External AI Coach (Optional):</strong> VitalDeck defaults to a 100% offline deterministic briefing engine. Telemetry summaries are sent to Gemini, a custom OpenAI-compatible endpoint, or your local AI server <em>only</em> when you explicitly configure a provider and submit a question.</li>
+    </ul>
+
+    <h2>4. Permissions, Control &amp; Deletion</h2>
+    <p>You may revoke any Health Connect permission at any time in <strong>Android Settings → Security &amp; Privacy → Privacy Controls → Health Connect → VitalDeck</strong>. To delete all locally stored metrics, use <strong>Connections → Clear Local Data</strong> inside the app, clear app storage in Android Settings, or uninstall VitalDeck.</p>
+
+    <h2>5. Medical Disclaimer &amp; Contact</h2>
+    <p>VitalDeck is not a medical device and does not diagnose, treat, or prevent any medical condition. Questions or privacy inquiries: <a href="https://github.com/turantoprakbilge/VitalDeck/issues">GitHub Issues</a>.</p>
+  </main>
+</body>
+</html>

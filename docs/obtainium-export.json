@@ -27,6 +27,13 @@
       "author": "Turan Toprak Bilge",
       "name": "SignalDeck",
       "additionalSettings": "{\"apkFilterRegEx\":\"SignalDeck-.*-release\\\\.apk$\",\"includePrereleases\":false}"
+    },
+    {
+      "id": "com.turantoprak.vitaldeck",
+      "url": "https://github.com/turantoprakbilge/VitalDeck",
+      "author": "Turan Toprak Bilge",
+      "name": "VitalDeck",
+      "additionalSettings": "{\"apkFilterRegEx\":\"VitalDeck-.*-release\\\\.apk$\",\"includePrereleases\":false}"
     }
   ]
 }
