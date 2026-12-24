@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-24T01:40:00Z",
+  "updatedAt": "2026-12-24T15:15:39Z",
   "signingCertSha256": "C9:96:D1:51:67:3F:B9:01:27:1D:2F:F8:3D:DD:F1:87:95:55:2E:86:08:BC:83:11:DF:41:DA:4A:90:88:AA:2A",
   "apps": {
     "careerdeck": {
@@ -16,8 +16,8 @@
       "packageId": "com.turantoprak.deutschdeck",
       "version": "1.0.1",
       "versionCode": 10001,
-      "apkUrl": "https://github.com/turantoprakbilge/DeutschDeck/releases/latest/download/DeutschDeck-v1.0.1-release.apk",
-      "releaseUrl": "https://github.com/turantoprakbilge/DeutschDeck/releases/latest",
+      "apkUrl": "https://github.com/turantoprakbilge/DeckApps/releases/latest/download/DeutschDeck-v1.0.1-release.apk",
+      "releaseUrl": "https://github.com/turantoprakbilge/DeckApps/releases/latest",
       "notes": "Uygulama içi otomatik güncelleme bildirimi eklendi."
     },
     "schnappdeck": {
@@ -34,8 +34,8 @@
       "packageId": "com.turantoprak.signaldeck",
       "version": "1.0.1",
       "versionCode": 10001,
-      "apkUrl": "https://github.com/turantoprakbilge/signaldeck/releases/latest/download/SignalDeck-v1.0.1-release.apk",
-      "releaseUrl": "https://github.com/turantoprakbilge/signaldeck/releases/latest",
+      "apkUrl": "https://github.com/turantoprakbilge/DeckApps/releases/latest/download/SignalDeck-v1.0.1-release.apk",
+      "releaseUrl": "https://github.com/turantoprakbilge/DeckApps/releases/latest",
       "notes": "Uygulama ici otomatik guncelleme bildirimi eklendi."
     },
     "vitaldeck": {
@@ -43,8 +43,8 @@
       "packageId": "com.turantoprak.vitaldeck",
       "version": "1.1.0",
       "versionCode": 10100,
-      "apkUrl": "https://github.com/turantoprakbilge/VitalDeck/releases/latest/download/VitalDeck-v1.1.0-release.apk",
-      "releaseUrl": "https://github.com/turantoprakbilge/VitalDeck/releases/latest",
+      "apkUrl": "https://github.com/turantoprakbilge/DeckApps/releases/latest/download/VitalDeck-v1.1.0-release.apk",
+      "releaseUrl": "https://github.com/turantoprakbilge/DeckApps/releases/latest",
       "notes": "Sahte %100 uyku verimliligi duzeltildi, Android ust bar/nav cubugu, OHealth International acilisi, IndexedDB depolama, WHOOP uyku planlayici, Oura semptom radari, Fitbit AZM, gun ici nabiz, nefes egzersizi ve manuel kayit eklendi."
     }
   }

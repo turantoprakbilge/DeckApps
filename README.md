@@ -4,17 +4,23 @@ Official public release hub for the **Deck Series** Android apps by **Turan Topr
 All apps are **100% free, ad-free, tracker-free, and local-first**.
 
 - **Web Storefront & Direct Downloads:** https://turantoprakbilge.github.io/DeckApps/
-- **GitHub Releases (Signed APKs + SHA-256):** https://github.com/turantoprakbilge/DeckApps/releases/latest
+- **GitHub Releases (All Signed APKs + SHA-256):** https://github.com/turantoprakbilge/DeckApps/releases/latest
+- **In-App Auto-Update Manifest:** https://turantoprakbilge.github.io/DeckApps/versions.json
 - **Auto-Updates via Obtainium:** Import [`obtainium-export.json`](https://turantoprakbilge.github.io/DeckApps/obtainium-export.json)
 
 ## Included Android Apps
 
-| App | Package ID | Version | Description | Privacy Policy |
-|---|---|---|---|---|
-| **CareerDeck** | `com.turantoprak.careerdeck` | `1.0.0` | Multi-ATS live job radar, English/German language filter & local application pipeline | [Privacy](https://turantoprakbilge.github.io/DeckApps/privacy/careerdeck.html) |
-| **DeutschDeck** | `com.turantoprak.deutschdeck` | `1.0.0` | Independent German B1 exam studio with offline German audio, mock exams & mistake ledger | [Privacy](https://turantoprakbilge.github.io/DeckApps/privacy/deutschdeck.html) |
-| **SchnappDeck** | `com.turantoprak.schnappdeck` | `1.2.0` | German electronics deal radar, Idealo price checks, coupon/customs calculator & watchlist | [Privacy](https://turantoprakbilge.github.io/DeckApps/privacy/schnappdeck.html) |
-| **SignalDeck** | `com.turantoprak.signaldeck` | `1.0.0` | Live AI leaderboards (Artificial Analysis, LMArena), Pareto maps, tech news & market telemetry | [Privacy](https://turantoprakbilge.github.io/DeckApps/privacy/signaldeck.html) |
+| App | Package ID | Version | Description | Source | Privacy Policy |
+|---|---|---|---|---|---|
+| **CareerDeck** | `com.turantoprak.careerdeck` | `1.0.1` | Multi-ATS live job radar, English/German language filter & local application pipeline | Private | [Privacy](https://turantoprakbilge.github.io/DeckApps/privacy/careerdeck.html) |
+| **DeutschDeck** | `com.turantoprak.deutschdeck` | `1.0.1` | Independent German B1 exam studio with offline German audio, mock exams & mistake ledger | [GitHub](https://github.com/turantoprakbilge/DeutschDeck) | [Privacy](https://turantoprakbilge.github.io/DeckApps/privacy/deutschdeck.html) |
+| **SchnappDeck** | `com.turantoprak.schnappdeck` | `1.2.1` | German electronics deal radar, Idealo price checks, coupon/customs calculator & watchlist | Private | [Privacy](https://turantoprakbilge.github.io/DeckApps/privacy/schnappdeck.html) |
+| **SignalDeck** | `com.turantoprak.signaldeck` | `1.0.1` | Live AI leaderboards (Artificial Analysis, LMArena), Pareto maps, tech news & market telemetry | [GitHub](https://github.com/turantoprakbilge/signaldeck) | [Privacy](https://turantoprakbilge.github.io/DeckApps/privacy/signaldeck.html) |
+| **VitalDeck** | `com.turantoprak.vitaldeck` | `1.1.0` | Evidence-based recovery, sleep lab, HRV & training load analytics for Oppo Watch X3 / Health Connect | [GitHub](https://github.com/turantoprakbilge/VitalDeck) | [Privacy](https://turantoprakbilge.github.io/DeckApps/privacy/vitaldeck.html) |
+
+## Release Pipeline
+
+Every release is built, signed, verified with `apksigner`, hashed into `SHA256SUMS.txt`, and dual-published to both the app's own GitHub repo and this centralized **DeckApps** release hub via `release-deck-app.ps1`.
 
 ## APK Signature Verification
 
