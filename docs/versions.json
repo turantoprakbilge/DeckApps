@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-24T22:37:10Z",
+  "updatedAt": "2026-12-25T00:31:00Z",
   "signingCertSha256": "C9:96:D1:51:67:3F:B9:01:27:1D:2F:F8:3D:DD:F1:87:95:55:2E:86:08:BC:83:11:DF:41:DA:4A:90:88:AA:2A",
   "apps": {
     "careerdeck": {
@@ -61,15 +61,20 @@
     "vitaldeck": {
       "name": "VitalDeck",
       "packageId": "com.turantoprak.vitaldeck",
-      "version": "1.1.0",
-      "versionCode": 10100,
-      "apkUrl": "https://github.com/turantoprakbilge/DeckApps/releases/latest/download/VitalDeck-v1.1.0-release.apk",
+      "version": "1.3.0",
+      "versionCode": 10300,
+      "apkUrl": "https://github.com/turantoprakbilge/DeckApps/releases/latest/download/VitalDeck-v1.3.0-release.apk",
+      "apkSha256": "7cb4bb6fd60d3910917125c99d7002e0fd08cda4092996c84e48de4c70ed8bab",
+      "webVersion": "1.3.0",
+      "webBundleUrl": "https://github.com/turantoprakbilge/DeckApps/releases/latest/download/VitalDeck-web.zip",
+      "webBundleSha256": "b873342594d8c242f264f8666f0746df45382981533a761b7c00b94ff57198db",
+      "minNativeVersionCode": 10300,
       "releaseUrl": "https://github.com/turantoprakbilge/DeckApps/releases/latest",
-      "notes": "Sahte %100 uyku verimliligi duzeltildi, Android ust bar/nav cubugu, OHealth International acilisi, IndexedDB depolama, WHOOP uyku planlayici, Oura semptom radari, Fitbit AZM, gun ici nabiz, nefes egzersizi ve manuel kayit eklendi.",
+      "notes": "Bastan tasarlanan okunakli Gece/Aydinlik tema, sifir makale adi, Oura/WHOOP uyumlu analizler, Saglik Izleyici, Ogun Zamanlamasi, Kuvvet Hacim Yuku, Oura/WHOOP CSV-JSON ice aktarma ve dahili Hibrit OTA guncelleyici (otomatik Web OTA + tek tik APK kurucu).",
       "mac": {
-        "version": "1.1.0",
-        "arm64DmgUrl": "https://github.com/turantoprakbilge/DeckApps/releases/latest/download/VitalDeck-v1.1.0-mac-arm64.dmg",
-        "x64DmgUrl": "https://github.com/turantoprakbilge/DeckApps/releases/latest/download/VitalDeck-v1.1.0-mac-x64.dmg"
+        "version": "1.2.0",
+        "arm64DmgUrl": "https://github.com/turantoprakbilge/VitalDeck/releases/download/v1.2.0/VitalDeck-v1.2.0-mac-arm64.dmg",
+        "x64DmgUrl": "https://github.com/turantoprakbilge/VitalDeck/releases/download/v1.2.0/VitalDeck-v1.2.0-mac-x64.dmg"
       }
     }
   },
