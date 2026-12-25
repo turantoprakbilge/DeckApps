@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-25T02:32:00Z",
+  "updatedAt": "2026-12-25T15:45:39Z",
   "signingCertSha256": "C9:96:D1:51:67:3F:B9:01:27:1D:2F:F8:3D:DD:F1:87:95:55:2E:86:08:BC:83:11:DF:41:DA:4A:90:88:AA:2A",
   "apps": {
     "navdeck": {
@@ -19,16 +19,16 @@
       "versionCode": 10100,
       "apkUrl": "https://github.com/turantoprakbilge/DeckApps/releases/latest/download/CareerDeck-v1.1.0-release.apk",
       "apkSha256": "1cb2824e0cbf674ef981feec0e34d19bf958da706960f965f6ea0ff418edf702",
-      "webVersion": "1.1.0",
+      "webVersion": "1.1.1",
       "webBundleUrl": "https://github.com/turantoprakbilge/DeckApps/releases/latest/download/CareerDeck-web.zip",
-      "webBundleSha256": "8643a09920ea654d9afd0bda25ee9ce5a53f83e03cdf058996be75b469cebdc8",
+      "webBundleSha256": "397bc286f91b7ddc7443ba7819000ae814c8e17fc63604ec68b903b35f84d84d",
       "minNativeVersionCode": 10100,
       "releaseUrl": "https://github.com/turantoprakbilge/DeckApps/releases/latest",
       "notes": "Dahili Hibrit OTA guncelleyici eklendi (SHA-256 dogrulamali canli Web OTA + otomatik rollback + uygulama ici tek tik APK guncelleyici).",
       "mac": {
-        "version": "1.0.3",
-        "arm64DmgUrl": "https://github.com/turantoprakbilge/DeckApps/releases/latest/download/CareerDeck-v1.0.3-mac-arm64.dmg",
-        "x64DmgUrl": "https://github.com/turantoprakbilge/DeckApps/releases/latest/download/CareerDeck-v1.0.3-mac-x64.dmg"
+        "version": "1.1.1",
+        "arm64DmgUrl": "https://github.com/turantoprakbilge/DeckApps/releases/latest/download/CareerDeck-v1.1.1-mac-arm64.dmg",
+        "x64DmgUrl": "https://github.com/turantoprakbilge/DeckApps/releases/latest/download/CareerDeck-v1.1.1-mac-x64.dmg"
       }
     },
     "deutschdeck": {
@@ -103,17 +103,17 @@
       "notes": "Bastan tasarlanan okunakli Gece/Aydinlik tema, sifir makale adi, Oura/WHOOP uyumlu analizler, Saglik Izleyici, Ogun Zamanlamasi, Kuvvet Hacim Yuku, Oura/WHOOP CSV-JSON ice aktarma ve dahili Hibrit OTA guncelleyici (otomatik Web OTA + tek tik APK kurucu).",
       "mac": {
         "version": "1.2.0",
-        "arm64DmgUrl": "https://github.com/turantoprakbilge/VitalDeck/releases/download/v1.2.0/VitalDeck-v1.2.0-mac-arm64.dmg",
-        "x64DmgUrl": "https://github.com/turantoprakbilge/VitalDeck/releases/download/v1.2.0/VitalDeck-v1.2.0-mac-x64.dmg"
+        "arm64DmgUrl": "https://github.com/turantoprakbilge/DeckApps/releases/latest/download/VitalDeck-v1.2.0-mac-arm64.dmg",
+        "x64DmgUrl": "https://github.com/turantoprakbilge/DeckApps/releases/latest/download/VitalDeck-v1.2.0-mac-x64.dmg"
       }
     }
   },
   "macosDesktopApps": {
     "agydeck": {
       "name": "AgyDeck",
-      "version": "1.0.1",
+      "version": "1.0.2",
       "arch": "universal",
-      "dmgUrl": "https://github.com/turantoprakbilge/DeckApps/releases/latest/download/AgyDeck-v1.0.1-mac-universal.dmg",
+      "dmgUrl": "https://github.com/turantoprakbilge/DeckApps/releases/latest/download/AgyDeck-v1.0.2-mac-universal.dmg",
       "repoUrl": "https://github.com/turantoprakbilge/AgyDeck"
     },
     "sysdeck": {
