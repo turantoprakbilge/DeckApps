@@ -1,16 +1,16 @@
 {
-  "updatedAt": "2026-12-25T01:57:00Z",
+  "updatedAt": "2026-12-25T02:32:00Z",
   "signingCertSha256": "C9:96:D1:51:67:3F:B9:01:27:1D:2F:F8:3D:DD:F1:87:95:55:2E:86:08:BC:83:11:DF:41:DA:4A:90:88:AA:2A",
   "apps": {
     "navdeck": {
       "name": "NavDeck",
       "packageId": "com.turantoprak.navdeck",
-      "version": "2.1.0",
-      "versionCode": 20100,
-      "apkUrl": "https://github.com/turantoprakbilge/DeckApps/releases/latest/download/NavDeck-v2.1.0-release.apk",
-      "apkSha256": "078b8d95add3b1b0ab87b20153ce2ad2c15758eeb21ea8b40298d069eb582684",
+      "version": "2.2.1",
+      "versionCode": 20201,
+      "apkUrl": "https://github.com/turantoprakbilge/DeckApps/releases/latest/download/NavDeck-v2.2.1-release.apk",
+      "apkSha256": "8db227ff0f1107590897b66982cd0e405a7aa18b743577e211384f0bf5afe8a5",
       "releaseUrl": "https://github.com/turantoprakbilge/DeckApps/releases/latest",
-      "notes": "Gemini AI Copilot & Persistence release (3.10 MB): native Gemini Interactions API (gemini-helium / gemini-3.5-flash-lite / gemini-4-neon) with bottom bar sparkle button, New Tab card, floating text-selection Ask Gemini, page summarize/translate/explain/B1 vocab/deal check, and zero-knowledge E2EE API key sync from Windows; WebView soft-keyboard fix for gemini.google.com and inner-scroll SPAs; CookieManager.flush() + OAuth session restore + hasFragileUserData so updates & restarts never wipe tabs or sign-ins; plus full Material 3 UI/UX polish across every sheet."
+      "notes": "QA-verified production release (3.13 MB): true MULTI_PROFILE Private tab cookie/storage isolation, locked-down NavDeckJsBridge, safe Keystore error recovery, thread-safe Shields counters/rules, full Sync Chain integrity (404 recovery, 90-day tombstones, real timestamps, Mutex, theme/shield/engine sync), native Gemini AI Copilot (gemini-helium / gemini-3.5-flash-lite / gemini-4-neon, flush above Gboard), FLAG_SECURE + EXTRA_IS_SENSITIVE clipboard, WCAG AA contrast, dark/light Private bar contrast, live tab count subtitle, soft keyboard contenteditable fix, and CookieManager.flush() persistence across updates & restarts."
     },
     "careerdeck": {
       "name": "CareerDeck",
