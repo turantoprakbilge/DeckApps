@@ -1,16 +1,16 @@
 {
-  "updatedAt": "2026-12-25T01:48:00Z",
+  "updatedAt": "2026-12-25T01:43:00Z",
   "signingCertSha256": "C9:96:D1:51:67:3F:B9:01:27:1D:2F:F8:3D:DD:F1:87:95:55:2E:86:08:BC:83:11:DF:41:DA:4A:90:88:AA:2A",
   "apps": {
     "navdeck": {
       "name": "NavDeck",
       "packageId": "com.turantoprak.navdeck",
-      "version": "2.0.0",
-      "versionCode": 20000,
-      "apkUrl": "https://github.com/turantoprakbilge/DeckApps/releases/latest/download/NavDeck-v2.0.0-release.apk",
-      "apkSha256": "fd88726a1bb5b07dee0779cecadc39b82708573ad1f68cbc03ceefeba81bd4f3",
+      "version": "2.0.1",
+      "versionCode": 20001,
+      "apkUrl": "https://github.com/turantoprakbilge/DeckApps/releases/latest/download/NavDeck-v2.0.1-release.apk",
+      "apkSha256": "ed327f274915116abc3c74b55bbde5aafea5e275b3007d6306bf06867d13628e",
       "releaseUrl": "https://github.com/turantoprakbilge/DeckApps/releases/latest",
-      "notes": "Major Material 3 UI/UX overhaul (3.08 MB): rounded pill omnibox with live autocomplete, optional bottom address bar, pull-to-refresh, inline Find-in-Page, fullscreen video, long-press link sheet, 2-column visual Tab Switcher (Normal/Private + reopen closed + Windows tabs), Brave-style Shields panel, 4-tab NavVault (Logins, live ticking 2FA, entropy Generator, Audit), interactive Shopping Radar + live EUSt/Zoll calc + Watchlist, EN/TR/DE Translator with TTS & B1 ledger, visual Sync Chain (auto-syncs on app open & Google login), theme swatch Settings, Downloads/History/Bookmarks managers, Passkey system browser fallback, Add to Home Screen & Print/PDF."
+      "notes": "Google Drive Sync hotfix (3.08 MB): fixes native Android OAuth redirect URI (com.turantoprak.navdeck:/oauth2redirect single-slash per Google native-app spec) and pre-configures the NavDeck Android OAuth Client ID so you just join your 24-word Sync Chain and tap Connect Google Drive. Includes full Material 3 UI/UX overhaul from v2.0.0."
     },
     "careerdeck": {
       "name": "CareerDeck",
