@@ -1,16 +1,16 @@
 {
-  "updatedAt": "2026-12-25T01:49:00Z",
+  "updatedAt": "2026-12-25T01:57:00Z",
   "signingCertSha256": "C9:96:D1:51:67:3F:B9:01:27:1D:2F:F8:3D:DD:F1:87:95:55:2E:86:08:BC:83:11:DF:41:DA:4A:90:88:AA:2A",
   "apps": {
     "navdeck": {
       "name": "NavDeck",
       "packageId": "com.turantoprak.navdeck",
-      "version": "2.0.2",
-      "versionCode": 20002,
-      "apkUrl": "https://github.com/turantoprakbilge/DeckApps/releases/latest/download/NavDeck-v2.0.2-release.apk",
-      "apkSha256": "d04652fc17551ba3e2c3cbefabc6287817fe4d434ed0c3541dbb40981ea57495",
+      "version": "2.1.0",
+      "versionCode": 20100,
+      "apkUrl": "https://github.com/turantoprakbilge/DeckApps/releases/latest/download/NavDeck-v2.1.0-release.apk",
+      "apkSha256": "078b8d95add3b1b0ab87b20153ce2ad2c15758eeb21ea8b40298d069eb582684",
       "releaseUrl": "https://github.com/turantoprakbilge/DeckApps/releases/latest",
-      "notes": "Updater hotfix (3.09 MB): reads installed versionCode/versionName dynamically from PackageManager (fixes hardcoded v2.0.0 update loop) and downloads updates directly via DownloadManager without WebView APK warning. Includes v2.0.1 single-slash OAuth redirect URI and pre-configured NavDeck Android Client ID."
+      "notes": "Gemini AI Copilot & Persistence release (3.10 MB): native Gemini Interactions API (gemini-helium / gemini-3.5-flash-lite / gemini-4-neon) with bottom bar sparkle button, New Tab card, floating text-selection Ask Gemini, page summarize/translate/explain/B1 vocab/deal check, and zero-knowledge E2EE API key sync from Windows; WebView soft-keyboard fix for gemini.google.com and inner-scroll SPAs; CookieManager.flush() + OAuth session restore + hasFragileUserData so updates & restarts never wipe tabs or sign-ins; plus full Material 3 UI/UX polish across every sheet."
     },
     "careerdeck": {
       "name": "CareerDeck",
