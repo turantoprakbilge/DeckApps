@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Privacy Policy — NavDeck</title>
+  <meta name="color-scheme" content="light dark" />
+  <style>
+    :root { color-scheme: light dark; --bg: light-dark(#f4efe6, #141311); --surface: light-dark(#fffdf8, #1d1b18); --ink: light-dark(#171512, #f5f1e9); --muted: light-dark(#565047, #b5aea1); --rule: light-dark(rgba(23,21,18,.14), rgba(245,241,233,.14)); --accent: #ff4d1c; }
+    body { margin: 0; font-family: system-ui, -apple-system, "Segoe UI", sans-serif; background: var(--bg); color: var(--ink); line-height: 1.65; }
+    main { max-width: 780px; margin: 32px auto; padding: 28px 24px; background: var(--surface); border: 1px solid var(--rule); border-top: 4px solid var(--accent); border-radius: 10px; }
+    h1, h2 { font-family: Georgia, serif; }
+    .meta { font-family: ui-monospace, Consolas, monospace; font-size: 13px; color: var(--muted); }
+    a { color: var(--accent); }
+  </style>
+</head>
+<body>
+  <main>
+    <p class="meta"><a href="../">← Back to DeckApps</a> · Effective Date: 2026-12-25</p>
+    <h1>Privacy Policy — NavDeck</h1>
+    <p class="meta">Package ID: <code>com.turantoprak.navdeck</code> · Developer: Turan Toprak Bilge</p>
+
+    <h2>1. Overview</h2>
+    <p>NavDeck is a free, ad-free, privacy-hardened Android browser powered by the device's Evergreen Android System WebView. We operate zero developer backend servers and collect zero telemetry, analytics, or browsing history.</p>
+
+    <h2>2. Local-Only Storage &amp; Hardware Vault</h2>
+    <p>Bookmarks, browsing history (disabled in Private tabs), session tabs, German B1 vocabulary notes, custom block rules, and Shield counters are stored exclusively on your device. Saved logins and TOTP 2FA secrets in NavVault are encrypted with AES-256-GCM backed by the Android Keystore.</p>
+
+    <h2>3. Network Requests &amp; Privacy Signals</h2>
+    <p>NavDeck connects only to websites you navigate to, plus optional user-triggered lookups (such as translation requests sent directly to MyMemory when you tap Translate, or update checks to <code>turantoprakbilge.github.io/DeckApps/versions.json</code> when you tap Check For App Updates). NavDeck sends <code>Sec-GPC: 1</code>, <code>DNT: 1</code>, and sets <code>navigator.globalPrivacyControl = true</code> by default.</p>
+
+    <h2>4. Permissions &amp; Tracking</h2>
+    <ul>
+      <li><strong>INTERNET / ACCESS_NETWORK_STATE:</strong> Required to load websites you visit.</li>
+      <li><strong>REQUEST_INSTALL_PACKAGES:</strong> Used only if you manually choose to install a signed NavDeck update APK.</li>
+      <li><strong>Zero Analytics / Zero Ads:</strong> NavDeck contains no advertising SDKs, crash trackers, or third-party analytics libraries.</li>
+    </ul>
+
+    <h2>5. Data Deletion &amp; Contact</h2>
+    <p>Clear history, cookies, and cache anytime from the app menu, or clear all data via Android App Settings / uninstall. For privacy questions, open an issue at <a href="https://github.com/turantoprakbilge/DeckApps/issues">GitHub Issues</a>.</p>
+  </main>
+</body>
+</html>

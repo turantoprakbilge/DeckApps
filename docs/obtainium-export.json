@@ -1,6 +1,13 @@
 {
   "apps": [
     {
+      "id": "com.turantoprak.navdeck",
+      "url": "https://github.com/turantoprakbilge/DeckApps",
+      "author": "Turan Toprak Bilge",
+      "name": "NavDeck",
+      "additionalSettings": "{\"apkFilterRegEx\":\"NavDeck-.*-release\\\\.apk$\",\"includePrereleases\":false}"
+    },
+    {
       "id": "com.turantoprak.careerdeck",
       "url": "https://github.com/turantoprakbilge/DeckApps",
       "author": "Turan Toprak Bilge",
