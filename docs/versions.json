@@ -5,12 +5,12 @@
     "navdeck": {
       "name": "NavDeck",
       "packageId": "com.turantoprak.navdeck",
-      "version": "1.1.0",
-      "versionCode": 10100,
-      "apkUrl": "https://github.com/turantoprakbilge/DeckApps/releases/latest/download/NavDeck-v1.1.0-release.apk",
-      "apkSha256": "80bb0c9083906f1ea4355e4460cd891a99cf707329397001881ddc45a169952a",
+      "version": "2.0.0",
+      "versionCode": 20000,
+      "apkUrl": "https://github.com/turantoprakbilge/DeckApps/releases/latest/download/NavDeck-v2.0.0-release.apk",
+      "apkSha256": "fd88726a1bb5b07dee0779cecadc39b82708573ad1f68cbc03ceefeba81bd4f3",
       "releaseUrl": "https://github.com/turantoprakbilge/DeckApps/releases/latest",
-      "notes": "Zero-knowledge 24-word BIP-39 Sync Chain (NAVSYNC1: HKDF-SHA256 + GZip + AES-256-GCM) with Google Drive appDataFolder (OAuth 2.0 PKCE), WebDAV HTTPS, and .navsync export/import; auto-sync on Google login; portable NAVVAULT v1 Argon2id import."
+      "notes": "Major Material 3 UI/UX overhaul (3.08 MB): rounded pill omnibox with live autocomplete, optional bottom address bar, pull-to-refresh, inline Find-in-Page, fullscreen video, long-press link sheet, 2-column visual Tab Switcher (Normal/Private + reopen closed + Windows tabs), Brave-style Shields panel, 4-tab NavVault (Logins, live ticking 2FA, entropy Generator, Audit), interactive Shopping Radar + live EUSt/Zoll calc + Watchlist, EN/TR/DE Translator with TTS & B1 ledger, visual Sync Chain (auto-syncs on app open & Google login), theme swatch Settings, Downloads/History/Bookmarks managers, Passkey system browser fallback, Add to Home Screen & Print/PDF."
     },
     "careerdeck": {
       "name": "CareerDeck",
