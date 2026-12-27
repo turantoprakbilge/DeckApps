@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-27T20:09:53Z",
+  "updatedAt": "2026-12-27T20:31:16Z",
   "signingCertSha256": "C9:96:D1:51:67:3F:B9:01:27:1D:2F:F8:3D:DD:F1:87:95:55:2E:86:08:BC:83:11:DF:41:DA:4A:90:88:AA:2A",
   "apps": {
     "navdeck": {
@@ -115,10 +115,10 @@
       "apkUrl": "https://github.com/turantoprakbilge/DeckApps/releases/latest/download/VoyageDeck-v2.4.1-release.apk",
       "apkSha256": "55543136f095ee792bf5919dd2f5e0b1f7e6f62ef4f2ce94795084556d4953a0",
       "releaseUrl": "https://github.com/turantoprakbilge/DeckApps/releases/latest",
-      "notes": "Kapsamlı UI/UX ve çakışma temizliği: yenilenmiş kompakt 2 satırlı AI planlayıcı (Uygula & Ara çakışması ve çelişkili Otel dahil rozeti kaldırıldı), dönen yükleme animasyonu, Ayarlar modalı flex-crush ve Rota weatherTip +327px taşma düzeltmesi, Türkçe şehir rehberi, otomatik ölçekli rota haritası, Light tema yüksek kontrast, 13 senaryolu otomatik DOM geometri denetimi.",
-      "webVersion": "2.5.0",
+      "notes": "Direkt ucus filtresi + Kiwi 2x fiyat duzeltmesi + gercek havayolu logolari + otel fotograflari ve AI misafir yorum ozeti",
+      "webVersion": "2.6.0",
       "webBundleUrl": "https://github.com/turantoprakbilge/DeckApps/releases/latest/download/VoyageDeck-web.zip",
-      "webBundleSha256": "176a59fa218c822c7755f07263581b4154596e3669db3d2f57d4d6985d95dd30",
+      "webBundleSha256": "5e82d6685bc218035b20c49a1cc1524ff5d45779c2d099b32667c6597b4fb317",
       "minNativeVersionCode": 20401
     },
     "deckapps": {
