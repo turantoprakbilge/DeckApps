@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-27T20:34:42Z",
+  "updatedAt": "2026-12-27T20:40:21Z",
   "signingCertSha256": "C9:96:D1:51:67:3F:B9:01:27:1D:2F:F8:3D:DD:F1:87:95:55:2E:86:08:BC:83:11:DF:41:DA:4A:90:88:AA:2A",
   "apps": {
     "navdeck": {
@@ -8,9 +8,9 @@
       "version": "2.5.0",
       "versionCode": 20500,
       "apkUrl": "https://github.com/turantoprakbilge/DeckApps/releases/latest/download/NavDeck-v2.5.0-release.apk",
-      "apkSha256": "27c2d5fd7c9c67fc8c762bec1eca6a6e57d01dbf50e1b63f230d086c5531e22e",
+      "apkSha256": "0259796e19610a04742f4d6fa5d7243871264f9d8f04112372d1cc85bf1e1e6e",
       "releaseUrl": "https://github.com/turantoprakbilge/DeckApps/releases/latest",
-      "notes": "Modern Apple HIG x Material 3 Expressive tasarim yenilemesi: aydinlik/koyu/sistem modlari + Klasik Broadsheet secenegi, ilk acilis turu, 6 sn akilli ipuclari ve (?) Hizli Rehber."
+      "notes": "AI & Google Giris kesin duzeltmesi: Direct Gemini API onceligi + otomatik fallback, VitalDeck CORS fix, NavDeck harici tarayici OAuth, deep-link uygulamaya otomatik donus ve 8-uygulama anlik kasa yayini (v2)."
     },
     "careerdeck": {
       "name": "CareerDeck",
@@ -18,9 +18,9 @@
       "version": "1.4.0",
       "versionCode": 10400,
       "apkUrl": "https://github.com/turantoprakbilge/DeckApps/releases/latest/download/CareerDeck-v1.4.0-release.apk",
-      "apkSha256": "a86a4cecd86df9dd8b7d0bf229e6d89a565b4076273cce9d0388f4b93f3f30b8",
+      "apkSha256": "5e09dda4bffdd2e0e4d0694b0c8486e0df6040371a53cd51e0e72daaa48db928",
       "releaseUrl": "https://github.com/turantoprakbilge/DeckApps/releases/latest",
-      "notes": "Modern Apple HIG x Material 3 Expressive tasarim yenilemesi: aydinlik/koyu/sistem modlari + Klasik Broadsheet secenegi, ilk acilis turu, 6 sn akilli ipuclari ve (?) Hizli Rehber.",
+      "notes": "AI & Google Giris kesin duzeltmesi: Direct Gemini API onceligi + otomatik fallback, VitalDeck CORS fix, NavDeck harici tarayici OAuth, deep-link uygulamaya otomatik donus ve 8-uygulama anlik kasa yayini (v2).",
       "mac": {
         "version": "1.2.0",
         "arm64DmgUrl": "https://github.com/turantoprakbilge/DeckApps/releases/latest/download/CareerDeck-v1.2.0-mac-arm64.dmg",
@@ -29,7 +29,7 @@
       "minNativeVersionCode": 10301,
       "webVersion": "1.4.0",
       "webBundleUrl": "https://github.com/turantoprakbilge/DeckApps/releases/latest/download/CareerDeck-web.zip",
-      "webBundleSha256": "51b6ebe37e254b1249c752af3f149bad3c4c2a382e497bfbcf550329a23ba0a5"
+      "webBundleSha256": "e72f71c7b9ebc06f3bb4475b3fafd71f99cdd749fe84fb58bf4aa252cc6e956e"
     },
     "deutschdeck": {
       "name": "DeutschDeck",
@@ -37,9 +37,9 @@
       "version": "1.4.0",
       "versionCode": 10400,
       "apkUrl": "https://github.com/turantoprakbilge/DeckApps/releases/latest/download/DeutschDeck-v1.4.0-release.apk",
-      "apkSha256": "1f71ead5fb8704d6695792b3bca48e6047b3878ff372344adc82d6cb1d66bf38",
+      "apkSha256": "0d5f712a824e3981d488c97125cd86fe63d4b41d06aa3cd14d89cbcf34c87d78",
       "releaseUrl": "https://github.com/turantoprakbilge/DeckApps/releases/latest",
-      "notes": "Modern Apple HIG x Material 3 Expressive tasarim yenilemesi: aydinlik/koyu/sistem modlari + Klasik Broadsheet secenegi, ilk acilis turu, 6 sn akilli ipuclari ve (?) Hizli Rehber.",
+      "notes": "AI & Google Giris kesin duzeltmesi: Direct Gemini API onceligi + otomatik fallback, VitalDeck CORS fix, NavDeck harici tarayici OAuth, deep-link uygulamaya otomatik donus ve 8-uygulama anlik kasa yayini (v2).",
       "mac": {
         "version": "1.2.0",
         "arm64DmgUrl": "https://github.com/turantoprakbilge/DeckApps/releases/latest/download/DeutschDeck-v1.2.0-mac-arm64.dmg",
@@ -48,7 +48,7 @@
       "minNativeVersionCode": 10301,
       "webVersion": "1.4.0",
       "webBundleUrl": "https://github.com/turantoprakbilge/DeckApps/releases/latest/download/DeutschDeck-web.zip",
-      "webBundleSha256": "548c85b67b240b139abbed7326b5b3d9577cd8334930c4ea4f19b8bf051337c9"
+      "webBundleSha256": "c5ab3965251682deda4bfb22abda84709e9d7766e71816fcdd5cd3b950908a25"
     },
     "schnappdeck": {
       "name": "SchnappDeck",
@@ -56,9 +56,9 @@
       "version": "1.6.0",
       "versionCode": 10600,
       "apkUrl": "https://github.com/turantoprakbilge/DeckApps/releases/latest/download/SchnappDeck-v1.6.0-release.apk",
-      "apkSha256": "f095b872e26f2cddda6df68cb96df519edbcfb46f66e8bd55ff162bee14b98b1",
+      "apkSha256": "75fad9b6545d2e98e7b4d6abd30c6de840988ff91a05ac7596e99f4fe9d3a663",
       "releaseUrl": "https://github.com/turantoprakbilge/DeckApps/releases/latest",
-      "notes": "Modern Apple HIG x Material 3 Expressive tasarim yenilemesi: aydinlik/koyu/sistem modlari + Klasik Broadsheet secenegi, ilk acilis turu, 6 sn akilli ipuclari ve (?) Hizli Rehber.",
+      "notes": "AI & Google Giris kesin duzeltmesi: Direct Gemini API onceligi + otomatik fallback, VitalDeck CORS fix, NavDeck harici tarayici OAuth, deep-link uygulamaya otomatik donus ve 8-uygulama anlik kasa yayini (v2).",
       "mac": {
         "version": "1.4.0",
         "arm64DmgUrl": "https://github.com/turantoprakbilge/DeckApps/releases/latest/download/SchnappDeck-v1.4.0-mac-arm64.dmg",
@@ -67,7 +67,7 @@
       "minNativeVersionCode": 10501,
       "webVersion": "1.6.0",
       "webBundleUrl": "https://github.com/turantoprakbilge/DeckApps/releases/latest/download/SchnappDeck-web.zip",
-      "webBundleSha256": "c496f8194263d8ed14360873e46b694912592582bedaa45cd03fb5c47a25c933"
+      "webBundleSha256": "89777601ac9ee27533bab2a447533d8a96e954aee805e02bc6f45e16fe0ded85"
     },
     "signaldeck": {
       "name": "SignalDeck",
@@ -75,9 +75,9 @@
       "version": "1.4.0",
       "versionCode": 10400,
       "apkUrl": "https://github.com/turantoprakbilge/DeckApps/releases/latest/download/SignalDeck-v1.4.0-release.apk",
-      "apkSha256": "d30530f4b6a2eef7c5176afb4e53534310f2bc500cb2cfb3ecff40131deae530",
+      "apkSha256": "ce103d4532597071ec24c9d262700b336371ec9b3bbeb6553c1f62dad19a6590",
       "releaseUrl": "https://github.com/turantoprakbilge/DeckApps/releases/latest",
-      "notes": "Modern Apple HIG x Material 3 Expressive tasarim yenilemesi: aydinlik/koyu/sistem modlari + Klasik Broadsheet secenegi, ilk acilis turu, 6 sn akilli ipuclari ve (?) Hizli Rehber.",
+      "notes": "AI & Google Giris kesin duzeltmesi: Direct Gemini API onceligi + otomatik fallback, VitalDeck CORS fix, NavDeck harici tarayici OAuth, deep-link uygulamaya otomatik donus ve 8-uygulama anlik kasa yayini (v2).",
       "mac": {
         "version": "1.2.0",
         "arm64DmgUrl": "https://github.com/turantoprakbilge/DeckApps/releases/latest/download/SignalDeck-v1.2.0-mac-arm64.dmg",
@@ -86,7 +86,7 @@
       "minNativeVersionCode": 10301,
       "webVersion": "1.4.0",
       "webBundleUrl": "https://github.com/turantoprakbilge/DeckApps/releases/latest/download/SignalDeck-web.zip",
-      "webBundleSha256": "138769756749dabc67593d5ef191f08686db269bf1e946b4148cf6b12f06b549"
+      "webBundleSha256": "9c8b1e492570f1a131f8afbc3d64a534f1f44184aa1c766e8487c4a48519770c"
     },
     "vitaldeck": {
       "name": "VitalDeck",
@@ -94,9 +94,9 @@
       "version": "1.6.0",
       "versionCode": 10600,
       "apkUrl": "https://github.com/turantoprakbilge/DeckApps/releases/latest/download/VitalDeck-v1.6.0-release.apk",
-      "apkSha256": "acbd369b1167cd5cff44126511f83b058984d99ed3a45cf03003eabaeef8c3bd",
+      "apkSha256": "c6e82c15e1a6d2903fd0a776e3fa6e6854787fa4b99e569946bc118b78f467e1",
       "releaseUrl": "https://github.com/turantoprakbilge/DeckApps/releases/latest",
-      "notes": "Modern Apple HIG x Material 3 Expressive tasarim yenilemesi: aydinlik/koyu/sistem modlari + Klasik Broadsheet secenegi, ilk acilis turu, 6 sn akilli ipuclari ve (?) Hizli Rehber.",
+      "notes": "AI & Google Giris kesin duzeltmesi: Direct Gemini API onceligi + otomatik fallback, VitalDeck CORS fix, NavDeck harici tarayici OAuth, deep-link uygulamaya otomatik donus ve 8-uygulama anlik kasa yayini (v2).",
       "mac": {
         "version": "1.4.0",
         "arm64DmgUrl": "https://github.com/turantoprakbilge/DeckApps/releases/latest/download/VitalDeck-v1.4.0-mac-arm64.dmg",
@@ -105,7 +105,7 @@
       "minNativeVersionCode": 10501,
       "webVersion": "1.6.0",
       "webBundleUrl": "https://github.com/turantoprakbilge/DeckApps/releases/latest/download/VitalDeck-web.zip",
-      "webBundleSha256": "1d89e55b0b58109cabced60e068ea7e9a16f971774b519f5c5db1768531a8dbc"
+      "webBundleSha256": "2e4125ec3cc94d0202c96647492165192252d39516669ee6160b9328c2d8ebe2"
     },
     "voyagedeck": {
       "name": "VoyageDeck",
@@ -113,13 +113,13 @@
       "version": "2.6.0",
       "versionCode": 20600,
       "apkUrl": "https://github.com/turantoprakbilge/DeckApps/releases/latest/download/VoyageDeck-v2.6.0-release.apk",
-      "apkSha256": "71b75034253d035cd1d182960d7c2c5f106a40426685492b1c1c417ca00b17e2",
+      "apkSha256": "80a83198f55880871ea09ac324eea45296356f746d37b6ae72c1e327c9b6ce00",
       "releaseUrl": "https://github.com/turantoprakbilge/DeckApps/releases/latest",
-      "notes": "Modern Apple HIG x Material 3 Expressive tasarim yenilemesi: aydinlik/koyu/sistem modlari + Klasik Broadsheet secenegi, ilk acilis turu, 6 sn akilli ipuclari ve (?) Hizli Rehber.",
+      "notes": "AI & Google Giris kesin duzeltmesi: Direct Gemini API onceligi + otomatik fallback, VitalDeck CORS fix, NavDeck harici tarayici OAuth, deep-link uygulamaya otomatik donus ve 8-uygulama anlik kasa yayini (v2).",
       "minNativeVersionCode": 20401,
       "webVersion": "2.6.0",
       "webBundleUrl": "https://github.com/turantoprakbilge/DeckApps/releases/latest/download/VoyageDeck-web.zip",
-      "webBundleSha256": "984b75097ae20ccdc1b1055237dc81b52ae9138b6826f15a5b706241eda3edee"
+      "webBundleSha256": "a4a8c86516e72fdf6f9371a100e893fb54571626f8d572118cae8cca8bc73905"
     },
     "deckapps": {
       "name": "DeckApps",
@@ -127,9 +127,9 @@
       "version": "1.1.0",
       "versionCode": 10100,
       "apkUrl": "https://github.com/turantoprakbilge/DeckApps/releases/latest/download/DeckApps-v1.1.0-release.apk",
-      "apkSha256": "fbe32163162abcd301cfc917e914599baf404a927a1a3ca038b19b4967bb42c2",
+      "apkSha256": "dbcae779df84eeac6ba33ecbc2d9ad38286deedfea6518e4cdb03c97e4d38a0b",
       "releaseUrl": "https://github.com/turantoprakbilge/DeckApps/releases/latest",
-      "notes": "Modern Apple HIG x Material 3 Expressive tasarim yenilemesi: aydinlik/koyu/sistem modlari + Klasik Broadsheet secenegi, ilk acilis turu, 6 sn akilli ipuclari ve (?) Hizli Rehber."
+      "notes": "AI & Google Giris kesin duzeltmesi: Direct Gemini API onceligi + otomatik fallback, VitalDeck CORS fix, NavDeck harici tarayici OAuth, deep-link uygulamaya otomatik donus ve 8-uygulama anlik kasa yayini (v2)."
     }
   },
   "macosDesktopApps": {
