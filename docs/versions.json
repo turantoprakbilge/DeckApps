@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-27T18:08:09Z",
+  "updatedAt": "2026-12-27T18:30:07Z",
   "signingCertSha256": "C9:96:D1:51:67:3F:B9:01:27:1D:2F:F8:3D:DD:F1:87:95:55:2E:86:08:BC:83:11:DF:41:DA:4A:90:88:AA:2A",
   "apps": {
     "navdeck": {
@@ -114,12 +114,12 @@
       "versionCode": 20100,
       "apkUrl": "https://github.com/turantoprakbilge/DeckApps/releases/latest/download/VoyageDeck-v2.1.0-release.apk",
       "apkSha256": "dbccbb5802bbc7b522524f6ad1125616ad88314239d105d9e858d205aa818347",
-      "webVersion": "2.2.0",
+      "webVersion": "2.3.0",
       "webBundleUrl": "https://github.com/turantoprakbilge/DeckApps/releases/latest/download/VoyageDeck-web.zip",
-      "webBundleSha256": "2df4fa509187a34d4cd64e2a45f63ec15d1335ae2e374bca80aac43bb2b5d969",
+      "webBundleSha256": "b2e3088420596d79e444675114da3bd457c9be8792a5be2f17233ec223ee2eb2",
       "minNativeVersionCode": 20100,
       "releaseUrl": "https://github.com/turantoprakbilge/DeckApps/releases/latest",
-      "notes": "AI otomatik filtre çıkarma (şubat sonu mart başı / İzmir / ucuz+yüksek puan), canlı Kiwi.com GraphQL API (SunExpress/Pegasus/AJet/THY/Lufthansa), Google Hotels iyileştirmesi, tek ekranda AI En İyi Öneriler kartları ve sadeleştirilmiş AI-first arama."
+      "notes": "Çoklu canlı API (Kiwi OW+RT, Google Flights, Ryanair, Google Hotels ds:0 gerçek puan, Apart/Airbnb), modüler Uçuş/Otel/Araç seçimi, mevsimsel hava arşivi + resmi tatiller + konser/etkinlikler + yerel ipuçları, 5 karmaşık senaryo ve mobil parite doğrulaması."
     }
   },
   "macosDesktopApps": {
