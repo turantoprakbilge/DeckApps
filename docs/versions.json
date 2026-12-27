@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-27T20:40:21Z",
+  "updatedAt": "2026-12-27T22:49:37Z",
   "signingCertSha256": "C9:96:D1:51:67:3F:B9:01:27:1D:2F:F8:3D:DD:F1:87:95:55:2E:86:08:BC:83:11:DF:41:DA:4A:90:88:AA:2A",
   "apps": {
     "navdeck": {
@@ -15,21 +15,21 @@
     "careerdeck": {
       "name": "CareerDeck",
       "packageId": "com.turantoprak.careerdeck",
-      "version": "1.4.0",
-      "versionCode": 10400,
-      "apkUrl": "https://github.com/turantoprakbilge/DeckApps/releases/latest/download/CareerDeck-v1.4.0-release.apk",
-      "apkSha256": "5e09dda4bffdd2e0e4d0694b0c8486e0df6040371a53cd51e0e72daaa48db928",
+      "version": "1.5.0",
+      "versionCode": 10500,
+      "apkUrl": "https://github.com/turantoprakbilge/DeckApps/releases/latest/download/CareerDeck-v1.5.0-release.apk",
+      "apkSha256": "1ca83d715479923d4dfd09c3ba7fe6ef01e44ed1a012aa42786e8d5686bb295f",
       "releaseUrl": "https://github.com/turantoprakbilge/DeckApps/releases/latest",
-      "notes": "AI & Google Giris kesin duzeltmesi: Direct Gemini API onceligi + otomatik fallback, VitalDeck CORS fix, NavDeck harici tarayici OAuth, deep-link uygulamaya otomatik donus ve 8-uygulama anlik kasa yayini (v2).",
+      "notes": "115+ doğrulanmış ATS panosu (53 GH, 33 Ashby, 14 SR, 6 Personio, 5 Lever, 4 Workday) + Arbeitnow 3 sayfa + GermanTechJobs/SwissDevJobs/DevITJobs/Himalayas/LandingJobs/HN/WWR/Jobicy/Amazon/Microsoft/Gemini Search, çapraz kaynak & AI tekrar birleştirme ve canlı Gemini kota/kredi göstergesi.",
       "mac": {
         "version": "1.2.0",
         "arm64DmgUrl": "https://github.com/turantoprakbilge/DeckApps/releases/latest/download/CareerDeck-v1.2.0-mac-arm64.dmg",
         "x64DmgUrl": "https://github.com/turantoprakbilge/DeckApps/releases/latest/download/CareerDeck-v1.2.0-mac-x64.dmg"
       },
       "minNativeVersionCode": 10301,
-      "webVersion": "1.4.0",
+      "webVersion": "1.5.0",
       "webBundleUrl": "https://github.com/turantoprakbilge/DeckApps/releases/latest/download/CareerDeck-web.zip",
-      "webBundleSha256": "e72f71c7b9ebc06f3bb4475b3fafd71f99cdd749fe84fb58bf4aa252cc6e956e"
+      "webBundleSha256": "f64cb46fe365655eda6e8f73296f040d363b88d0097b607ef643b77de235cc4e"
     },
     "deutschdeck": {
       "name": "DeutschDeck",
@@ -53,21 +53,21 @@
     "schnappdeck": {
       "name": "SchnappDeck",
       "packageId": "com.turantoprak.schnappdeck",
-      "version": "1.6.0",
-      "versionCode": 10600,
-      "apkUrl": "https://github.com/turantoprakbilge/DeckApps/releases/latest/download/SchnappDeck-v1.6.0-release.apk",
-      "apkSha256": "75fad9b6545d2e98e7b4d6abd30c6de840988ff91a05ac7596e99f4fe9d3a663",
+      "version": "1.7.0",
+      "versionCode": 10700,
+      "apkUrl": "https://github.com/turantoprakbilge/DeckApps/releases/latest/download/SchnappDeck-v1.7.0-release.apk",
+      "apkSha256": "b1c7ce347dad3fa33126ef97808d0c54cd41db1557a07d1d0d552cfc8e0e1124",
       "releaseUrl": "https://github.com/turantoprakbilge/DeckApps/releases/latest",
-      "notes": "AI & Google Giris kesin duzeltmesi: Direct Gemini API onceligi + otomatik fallback, VitalDeck CORS fix, NavDeck harici tarayici OAuth, deep-link uygulamaya otomatik donus ve 8-uygulama anlik kasa yayini (v2).",
+      "notes": "Çoklu kaynak genişletme (Epic Games Free, GOG DE, Heise Top 10, MyDealz Gutscheine, Apple Refurb, Euronics, Teufel, Thomann, CheapShark, GamerPower, 14 RSS/Atom, 24+ TopCashback, Idealo+Billiger+Heise), çapraz kaynak & AI tekrar temizleme ve canlı Gemini kota/kredi göstergesi.",
       "mac": {
         "version": "1.4.0",
         "arm64DmgUrl": "https://github.com/turantoprakbilge/DeckApps/releases/latest/download/SchnappDeck-v1.4.0-mac-arm64.dmg",
         "x64DmgUrl": "https://github.com/turantoprakbilge/DeckApps/releases/latest/download/SchnappDeck-v1.4.0-mac-x64.dmg"
       },
       "minNativeVersionCode": 10501,
-      "webVersion": "1.6.0",
+      "webVersion": "1.7.0",
       "webBundleUrl": "https://github.com/turantoprakbilge/DeckApps/releases/latest/download/SchnappDeck-web.zip",
-      "webBundleSha256": "89777601ac9ee27533bab2a447533d8a96e954aee805e02bc6f45e16fe0ded85"
+      "webBundleSha256": "d7530dac870154583313361d20a045c56a672a36ae6a20b7ec98a4b299bdda9e"
     },
     "signaldeck": {
       "name": "SignalDeck",
@@ -110,16 +110,16 @@
     "voyagedeck": {
       "name": "VoyageDeck",
       "packageId": "com.turantoprak.voyagedeck",
-      "version": "2.6.0",
-      "versionCode": 20600,
-      "apkUrl": "https://github.com/turantoprakbilge/DeckApps/releases/latest/download/VoyageDeck-v2.6.0-release.apk",
-      "apkSha256": "80a83198f55880871ea09ac324eea45296356f746d37b6ae72c1e327c9b6ce00",
+      "version": "2.7.0",
+      "versionCode": 20700,
+      "apkUrl": "https://github.com/turantoprakbilge/DeckApps/releases/latest/download/VoyageDeck-v2.7.0-release.apk",
+      "apkSha256": "986ca5d13de1b6cd7100d9dc95e556b08dfc9e7d3ba83983da75ea84b47ba3b7",
       "releaseUrl": "https://github.com/turantoprakbilge/DeckApps/releases/latest",
-      "notes": "AI & Google Giris kesin duzeltmesi: Direct Gemini API onceligi + otomatik fallback, VitalDeck CORS fix, NavDeck harici tarayici OAuth, deep-link uygulamaya otomatik donus ve 8-uygulama anlik kasa yayini (v2).",
+      "notes": "Xotelo canlı çoklu OTA otel fiyatları (87 şehir), FlixBus/FlixTrain/OSRM/SBB UIC/Ryanair Explore, 9 seyahat fırsatı RSS, Tiqets, Auswärtiges Amt, Nager.Date, Open ER-API (166 kur), Wikivoyage, Google Maps/Search ayrımı düzeltmesi, çapraz kaynak & AI tekrar birleştirme ve canlı Gemini kota/kredi göstergesi.",
       "minNativeVersionCode": 20401,
-      "webVersion": "2.6.0",
+      "webVersion": "2.7.0",
       "webBundleUrl": "https://github.com/turantoprakbilge/DeckApps/releases/latest/download/VoyageDeck-web.zip",
-      "webBundleSha256": "a4a8c86516e72fdf6f9371a100e893fb54571626f8d572118cae8cca8bc73905"
+      "webBundleSha256": "95d353d97f35eedbe5012fabcb27679d659dad7fcb0afca5fe70d45eff23ddd3"
     },
     "deckapps": {
       "name": "DeckApps",
