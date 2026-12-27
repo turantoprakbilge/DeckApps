@@ -1,125 +1,135 @@
 {
-  "updatedAt": "2026-12-27T19:05:44Z",
+  "updatedAt": "2026-12-27T19:25:46Z",
   "signingCertSha256": "C9:96:D1:51:67:3F:B9:01:27:1D:2F:F8:3D:DD:F1:87:95:55:2E:86:08:BC:83:11:DF:41:DA:4A:90:88:AA:2A",
   "apps": {
     "navdeck": {
       "name": "NavDeck",
       "packageId": "com.turantoprak.navdeck",
-      "version": "2.4.0",
-      "versionCode": 20400,
-      "apkUrl": "https://github.com/turantoprakbilge/DeckApps/releases/latest/download/NavDeck-v2.4.0-release.apk",
-      "apkSha256": "b5cec8dbefee01262557be0c359e51392874f11653d0e01234d6a092b81ab732",
+      "version": "2.4.1",
+      "versionCode": 20401,
+      "apkUrl": "https://github.com/turantoprakbilge/DeckApps/releases/latest/download/NavDeck-v2.4.1-release.apk",
+      "apkSha256": "3ea6b9b9f2fb013883ff8faae67badc006b6ee980d45eb99bf82983071ebd999",
       "releaseUrl": "https://github.com/turantoprakbilge/DeckApps/releases/latest",
-      "notes": "Deck AI Kasasi (Google ile tek giris, 7 uygulama ortak Android Keystore kasa) + 1-tik smooth OTA guncelleme."
+      "notes": "DeckApps Control Center uyumlu cift yonlu ortak AI kasasi (getBundle/setBundle/clearBundle) + Google ile tek giris + 1-tik OTA."
     },
     "careerdeck": {
       "name": "CareerDeck",
       "packageId": "com.turantoprak.careerdeck",
-      "version": "1.3.0",
-      "versionCode": 10300,
-      "apkUrl": "https://github.com/turantoprakbilge/DeckApps/releases/latest/download/CareerDeck-v1.3.0-release.apk",
-      "apkSha256": "ce8149037c7d531f7804b22a556c04ef507f107ba1b2d8719021eaef88e35dc1",
+      "version": "1.3.1",
+      "versionCode": 10301,
+      "apkUrl": "https://github.com/turantoprakbilge/DeckApps/releases/latest/download/CareerDeck-v1.3.1-release.apk",
+      "apkSha256": "96c9688d9fd6e93604baf2e9a6984c7d9e38cacc189b5fde89bc03b8c3de0b13",
       "releaseUrl": "https://github.com/turantoprakbilge/DeckApps/releases/latest",
-      "notes": "Deck AI Kasasi (Google ile tek giris, 7 uygulama ortak Android Keystore kasa) + 1-tik smooth OTA guncelleme.",
+      "notes": "DeckApps Control Center uyumlu cift yonlu ortak AI kasasi (getBundle/setBundle/clearBundle) + Google ile tek giris + 1-tik OTA.",
       "mac": {
         "version": "1.2.0",
         "arm64DmgUrl": "https://github.com/turantoprakbilge/DeckApps/releases/latest/download/CareerDeck-v1.2.0-mac-arm64.dmg",
         "x64DmgUrl": "https://github.com/turantoprakbilge/DeckApps/releases/latest/download/CareerDeck-v1.2.0-mac-x64.dmg"
       },
-      "webVersion": "1.3.0",
+      "webVersion": "1.3.1",
       "webBundleUrl": "https://github.com/turantoprakbilge/DeckApps/releases/latest/download/CareerDeck-web.zip",
       "webBundleSha256": "758d1fa8d2499c7e2710d8082d08e7e9e47150661421c795721d0ae679348ba5",
-      "minNativeVersionCode": 10300
+      "minNativeVersionCode": 10301
     },
     "deutschdeck": {
       "name": "DeutschDeck",
       "packageId": "com.turantoprak.deutschdeck",
-      "version": "1.3.0",
-      "versionCode": 10300,
-      "apkUrl": "https://github.com/turantoprakbilge/DeckApps/releases/latest/download/DeutschDeck-v1.3.0-release.apk",
-      "apkSha256": "9ceaabb76312233a0b569f6f9050d9f9307fca838583b06ec2f14e4834c3293e",
+      "version": "1.3.1",
+      "versionCode": 10301,
+      "apkUrl": "https://github.com/turantoprakbilge/DeckApps/releases/latest/download/DeutschDeck-v1.3.1-release.apk",
+      "apkSha256": "b71990ade5313a51d72c24e57105a17831a9e8de5b14666ec0eed29bc0149728",
       "releaseUrl": "https://github.com/turantoprakbilge/DeckApps/releases/latest",
-      "notes": "Deck AI Kasasi (Google ile tek giris, 7 uygulama ortak Android Keystore kasa) + 1-tik smooth OTA guncelleme.",
+      "notes": "DeckApps Control Center uyumlu cift yonlu ortak AI kasasi (getBundle/setBundle/clearBundle) + Google ile tek giris + 1-tik OTA.",
       "mac": {
         "version": "1.2.0",
         "arm64DmgUrl": "https://github.com/turantoprakbilge/DeckApps/releases/latest/download/DeutschDeck-v1.2.0-mac-arm64.dmg",
         "x64DmgUrl": "https://github.com/turantoprakbilge/DeckApps/releases/latest/download/DeutschDeck-v1.2.0-mac-x64.dmg"
       },
-      "webVersion": "1.3.0",
+      "webVersion": "1.3.1",
       "webBundleUrl": "https://github.com/turantoprakbilge/DeckApps/releases/latest/download/DeutschDeck-web.zip",
       "webBundleSha256": "0cfe7e5357026ce7a985b351d3a15e24fe056064125e0bdd7beb2eb0dcf26973",
-      "minNativeVersionCode": 10300
+      "minNativeVersionCode": 10301
     },
     "schnappdeck": {
       "name": "SchnappDeck",
       "packageId": "com.turantoprak.schnappdeck",
-      "version": "1.5.0",
-      "versionCode": 10500,
-      "apkUrl": "https://github.com/turantoprakbilge/DeckApps/releases/latest/download/SchnappDeck-v1.5.0-release.apk",
-      "apkSha256": "5b89ce09d03d01ab0f37538eda14411ff2eb51e7fb857eebdbe7d7c53599c0ca",
+      "version": "1.5.1",
+      "versionCode": 10501,
+      "apkUrl": "https://github.com/turantoprakbilge/DeckApps/releases/latest/download/SchnappDeck-v1.5.1-release.apk",
+      "apkSha256": "1caac90775341686b2a5699b88a867b9d48be5f9381fa5c9c9bbdc9164dde1f5",
       "releaseUrl": "https://github.com/turantoprakbilge/DeckApps/releases/latest",
-      "notes": "Deck AI Kasasi (Google ile tek giris, 7 uygulama ortak Android Keystore kasa) + 1-tik smooth OTA guncelleme.",
+      "notes": "DeckApps Control Center uyumlu cift yonlu ortak AI kasasi (getBundle/setBundle/clearBundle) + Google ile tek giris + 1-tik OTA.",
       "mac": {
         "version": "1.4.0",
         "arm64DmgUrl": "https://github.com/turantoprakbilge/DeckApps/releases/latest/download/SchnappDeck-v1.4.0-mac-arm64.dmg",
         "x64DmgUrl": "https://github.com/turantoprakbilge/DeckApps/releases/latest/download/SchnappDeck-v1.4.0-mac-x64.dmg"
       },
-      "webVersion": "1.5.0",
+      "webVersion": "1.5.1",
       "webBundleUrl": "https://github.com/turantoprakbilge/DeckApps/releases/latest/download/SchnappDeck-web.zip",
       "webBundleSha256": "68e2d1987b6bd0a73425b1fa34f14fca014af7eb519db32bb465d918b230d918",
-      "minNativeVersionCode": 10500
+      "minNativeVersionCode": 10501
     },
     "signaldeck": {
       "name": "SignalDeck",
       "packageId": "com.turantoprak.signaldeck",
-      "version": "1.3.0",
-      "versionCode": 10300,
-      "apkUrl": "https://github.com/turantoprakbilge/DeckApps/releases/latest/download/SignalDeck-v1.3.0-release.apk",
-      "apkSha256": "4036f59e334e08b47b1daac9c5265bdd358dda51c4970af906766a523b9db8a1",
+      "version": "1.3.1",
+      "versionCode": 10301,
+      "apkUrl": "https://github.com/turantoprakbilge/DeckApps/releases/latest/download/SignalDeck-v1.3.1-release.apk",
+      "apkSha256": "aa6fec25a41b8829667cd206fabd795fcd431918af20bce03c662b2eb5a6dceb",
       "releaseUrl": "https://github.com/turantoprakbilge/DeckApps/releases/latest",
-      "notes": "Deck AI Kasasi (Google ile tek giris, 7 uygulama ortak Android Keystore kasa) + 1-tik smooth OTA guncelleme.",
+      "notes": "DeckApps Control Center uyumlu cift yonlu ortak AI kasasi (getBundle/setBundle/clearBundle) + Google ile tek giris + 1-tik OTA.",
       "mac": {
         "version": "1.2.0",
         "arm64DmgUrl": "https://github.com/turantoprakbilge/DeckApps/releases/latest/download/SignalDeck-v1.2.0-mac-arm64.dmg",
         "x64DmgUrl": "https://github.com/turantoprakbilge/DeckApps/releases/latest/download/SignalDeck-v1.2.0-mac-x64.dmg"
       },
-      "webVersion": "1.3.0",
+      "webVersion": "1.3.1",
       "webBundleUrl": "https://github.com/turantoprakbilge/DeckApps/releases/latest/download/SignalDeck-web.zip",
       "webBundleSha256": "4c8b16d1f4fec7ec0ac561ac405f4948f999019895a8161d9ab2c1a463a848a7",
-      "minNativeVersionCode": 10300
+      "minNativeVersionCode": 10301
     },
     "vitaldeck": {
       "name": "VitalDeck",
       "packageId": "com.turantoprak.vitaldeck",
-      "version": "1.5.0",
-      "versionCode": 10500,
-      "apkUrl": "https://github.com/turantoprakbilge/DeckApps/releases/latest/download/VitalDeck-v1.5.0-release.apk",
-      "apkSha256": "4e323a1418ecc49a02679e6b2f702320d92f33d0e96908a5668592cdea3e7984",
+      "version": "1.5.1",
+      "versionCode": 10501,
+      "apkUrl": "https://github.com/turantoprakbilge/DeckApps/releases/latest/download/VitalDeck-v1.5.1-release.apk",
+      "apkSha256": "1bebb3c55ba7ae1371555db915d547d3752037f6b3e6ec6f268b56ad32c1894a",
       "releaseUrl": "https://github.com/turantoprakbilge/DeckApps/releases/latest",
-      "notes": "Deck AI Kasasi (Google ile tek giris, 7 uygulama ortak Android Keystore kasa) + 1-tik smooth OTA guncelleme.",
+      "notes": "DeckApps Control Center uyumlu cift yonlu ortak AI kasasi (getBundle/setBundle/clearBundle) + Google ile tek giris + 1-tik OTA.",
       "mac": {
         "version": "1.4.0",
         "arm64DmgUrl": "https://github.com/turantoprakbilge/DeckApps/releases/latest/download/VitalDeck-v1.4.0-mac-arm64.dmg",
         "x64DmgUrl": "https://github.com/turantoprakbilge/DeckApps/releases/latest/download/VitalDeck-v1.4.0-mac-x64.dmg"
       },
-      "webVersion": "1.5.0",
+      "webVersion": "1.5.1",
       "webBundleUrl": "https://github.com/turantoprakbilge/DeckApps/releases/latest/download/VitalDeck-web.zip",
-      "webBundleSha256": "e55ed1eca29e8c081862800c25469614882873c18eb1d857f1aca21c263abc13",
-      "minNativeVersionCode": 10500
+      "webBundleSha256": "54e160124b034058a2754f15fb2334d7e714e2fbca6735210cca754d79d907f3",
+      "minNativeVersionCode": 10501
     },
     "voyagedeck": {
       "name": "VoyageDeck",
       "packageId": "com.turantoprak.voyagedeck",
-      "version": "2.4.0",
-      "versionCode": 20400,
-      "apkUrl": "https://github.com/turantoprakbilge/DeckApps/releases/latest/download/VoyageDeck-v2.4.0-release.apk",
-      "apkSha256": "6e1b20b5b96c628a7fad1d8dd0855b4e080c8350b4de09ccb0351f0bff09b2a4",
+      "version": "2.4.1",
+      "versionCode": 20401,
+      "apkUrl": "https://github.com/turantoprakbilge/DeckApps/releases/latest/download/VoyageDeck-v2.4.1-release.apk",
+      "apkSha256": "55543136f095ee792bf5919dd2f5e0b1f7e6f62ef4f2ce94795084556d4953a0",
       "releaseUrl": "https://github.com/turantoprakbilge/DeckApps/releases/latest",
-      "notes": "Deck AI Kasasi (Google ile tek giris, 7 uygulama ortak Android Keystore kasa) + 1-tik smooth OTA guncelleme.",
-      "webVersion": "2.4.0",
+      "notes": "DeckApps Control Center uyumlu cift yonlu ortak AI kasasi (getBundle/setBundle/clearBundle) + Google ile tek giris + 1-tik OTA.",
+      "webVersion": "2.4.1",
       "webBundleUrl": "https://github.com/turantoprakbilge/DeckApps/releases/latest/download/VoyageDeck-web.zip",
-      "webBundleSha256": "b5b3eac1353aff35d626cd84e2ee6c138391e45d280630982bd883fb5891d168",
-      "minNativeVersionCode": 20400
+      "webBundleSha256": "9776ce506730b3f2b74b9a826db0faa0f0080b13b72bb79fc57d975dc729a2ab",
+      "minNativeVersionCode": 20401
+    },
+    "deckapps": {
+      "name": "DeckApps",
+      "packageId": "com.turantoprak.deckapps",
+      "version": "1.0.0",
+      "versionCode": 10000,
+      "apkUrl": "https://github.com/turantoprakbilge/DeckApps/releases/latest/download/DeckApps-v1.0.0-release.apk",
+      "apkSha256": "3116eb5c8a3124ae99903824955cb8c6c3b6aab66146ef41f45d161c92d7d690",
+      "releaseUrl": "https://github.com/turantoprakbilge/DeckApps/releases/latest",
+      "notes": "Native Android Control Center: manage all 7 Deck apps, 1-tap bulk OTA updates, and Master Google AI Kasasi."
     }
   },
   "macosDesktopApps": {
