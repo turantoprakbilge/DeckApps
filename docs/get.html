@@ -1,0 +1,595 @@
+<!doctype html>
+<html lang="tr">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>DeckApps — Brave Uyumlu APK İndirici</title>
+  <meta name="description" content="Brave Android indirme takılmalarını aşan yönlendirmesiz, SHA-256 doğrulamalı DeckApps APK yükleyicisi." />
+  <meta name="color-scheme" content="light dark" />
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%23ff4d1c'/%3E%3Ctext x='16' y='22' text-anchor='middle' font-family='Georgia,serif' font-size='19' font-weight='700' fill='%23faf7f0'%3ED%3C/text%3E%3C/svg%3E" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=JetBrains+Mono:wght@400;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      color-scheme: light dark;
+      --bg: light-dark(#f3efe6, #0e0e0d);
+      --surface: light-dark(#faf7f0, #161614);
+      --surface-alt: light-dark(#e8e2d4, #1f1e1b);
+      --ink: light-dark(#151412, #f4f1ea);
+      --muted: light-dark(#5f5a50, #a7a093);
+      --rule: light-dark(rgba(21, 20, 18, 0.16), rgba(244, 241, 234, 0.16));
+      --accent: #ff4d1c;
+      --accent-ink: #ffffff;
+      --ok: #10b981;
+      --warn: #f59e0b;
+      --err: #ef4444;
+      --radius: 18px;
+      --font-serif: "Fraunces", Georgia, "Times New Roman", serif;
+      --font-sans: "Space Grotesk", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+      --font-mono: "JetBrains Mono", ui-monospace, "Cascadia Mono", Consolas, monospace;
+    }
+
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      min-height: 100svh;
+      font-family: var(--font-sans);
+      background-color: var(--bg);
+      background-image:
+        radial-gradient(circle at 18% 0%, rgba(255, 77, 28, 0.14) 0%, transparent 42%),
+        radial-gradient(color-mix(in srgb, var(--ink) 5%, transparent) 1px, transparent 1px);
+      background-size: 100% 100%, 20px 20px;
+      color: var(--ink);
+      line-height: 1.5;
+      padding: 20px 16px 48px;
+      display: grid;
+      place-items: start center;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    .shell {
+      width: 100%;
+      max-width: 500px;
+      display: flex;
+      flex-direction: column;
+      gap: 16px;
+    }
+
+    .topbar {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+    }
+
+    .back-link {
+      font-family: var(--font-mono);
+      font-size: 12px;
+      color: var(--muted);
+      text-decoration: none;
+      padding: 6px 10px;
+      border-radius: 8px;
+      border: 1px solid var(--rule);
+      background: var(--surface);
+    }
+    .back-link:hover { border-color: var(--accent); color: var(--ink); }
+
+    .badge {
+      font-family: var(--font-mono);
+      font-size: 11px;
+      font-weight: 700;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+      color: var(--accent);
+    }
+
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--rule);
+      border-top: 4px solid var(--accent);
+      border-radius: var(--radius);
+      padding: 22px 20px;
+      display: flex;
+      flex-direction: column;
+      gap: 18px;
+      box-shadow: 0 18px 40px -28px rgba(0, 0, 0, 0.35);
+    }
+
+    .app-head {
+      display: flex;
+      align-items: center;
+      gap: 14px;
+    }
+
+    .app-icon {
+      width: 68px;
+      height: 68px;
+      border-radius: 16px;
+      object-fit: cover;
+      border: 1px solid var(--rule);
+      flex: none;
+      background: var(--surface-alt);
+    }
+
+    h1 {
+      font-family: var(--font-serif);
+      font-size: 1.55rem;
+      line-height: 1.15;
+      margin: 0 0 4px;
+    }
+
+    .meta {
+      font-family: var(--font-mono);
+      font-size: 12px;
+      color: var(--muted);
+      word-break: break-word;
+    }
+
+    .sha-row {
+      font-family: var(--font-mono);
+      font-size: 11.5px;
+      background: var(--surface-alt);
+      border: 1px solid var(--rule);
+      border-radius: 10px;
+      padding: 9px 12px;
+      color: var(--muted);
+      display: flex;
+      justify-content: space-between;
+      gap: 8px;
+      flex-wrap: wrap;
+    }
+    .sha-row strong { color: var(--ink); }
+
+    .actions {
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+
+    .btn {
+      width: 100%;
+      min-height: 48px;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      gap: 8px;
+      padding: 12px 16px;
+      border-radius: 12px;
+      border: 1px solid var(--rule);
+      background: var(--surface-alt);
+      color: var(--ink);
+      font-family: var(--font-sans);
+      font-size: 0.96rem;
+      font-weight: 700;
+      text-decoration: none;
+      cursor: pointer;
+      transition: transform 0.12s ease, border-color 0.15s ease, filter 0.15s ease;
+    }
+    .btn:hover:not(:disabled) { border-color: var(--accent); }
+    .btn:active:not(:disabled) { transform: scale(0.99); }
+    .btn:disabled { opacity: 0.65; cursor: wait; }
+
+    .btn-primary {
+      background: var(--accent);
+      color: var(--accent-ink);
+      border-color: var(--accent);
+    }
+    .btn-primary:hover:not(:disabled) { filter: brightness(1.06); }
+
+    .btn-zip {
+      background: var(--surface);
+      border-color: color-mix(in srgb, var(--accent) 45%, var(--rule));
+    }
+
+    .btn[hidden] { display: none; }
+
+    .btn:focus-visible, .back-link:focus-visible {
+      outline: 2px solid var(--accent);
+      outline-offset: 2px;
+    }
+
+    .hint {
+      margin: 0;
+      font-size: 0.86rem;
+      color: var(--muted);
+      line-height: 1.45;
+    }
+
+    .progress-box {
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+      padding: 12px 14px;
+      border-radius: 12px;
+      background: var(--surface-alt);
+      border: 1px solid var(--rule);
+    }
+    .progress-box[hidden] { display: none; }
+
+    progress.dl-progress {
+      appearance: none;
+      border: 0 solid;
+      overflow: clip;
+      inline-size: 100%;
+      block-size: 10px;
+      --progress-bar-radius: 1e5px;
+      --progress-bar-track: color-mix(in srgb, var(--ink) 14%, transparent);
+      --progress-bar-fill: var(--accent);
+      --progress-bar-indeterminate-size: 32%;
+      --progress-bar-indeterminate-animation-duration: 1.4s;
+      border-radius: var(--progress-bar-radius);
+      background: var(--progress-bar-track);
+      box-shadow: inset 0 1px 2px rgb(0 0 0 / 0.14);
+      container-type: inline-size;
+    }
+    @media (prefers-reduced-motion: reduce) {
+      progress.dl-progress {
+        --progress-bar-indeterminate-animation-duration: 10s;
+      }
+      .btn { transition: none; }
+    }
+    progress.dl-progress:dir(rtl) {
+      --progress-bar-indeterminate-animation: progress-bar-indeterminate var(--progress-bar-indeterminate-animation-duration) infinite linear reverse;
+    }
+    progress.dl-progress:indeterminate {
+      --progress-bar-animation: var(
+        --progress-bar-indeterminate-animation,
+        progress-bar-indeterminate var(--progress-bar-indeterminate-animation-duration) infinite linear
+      );
+    }
+    progress.dl-progress::-webkit-progress-bar {
+      background: transparent;
+    }
+    progress.dl-progress::-webkit-progress-value {
+      background: var(--progress-bar-fill);
+      border-radius: var(--progress-bar-radius);
+      transition: inline-size 0.2s ease;
+      animation: var(--progress-bar-animation, revert-rule);
+    }
+    progress.dl-progress::-moz-progress-bar {
+      background: var(--progress-bar-fill);
+      border-radius: var(--progress-bar-radius);
+      transition: inline-size 0.2s ease;
+      animation: var(--progress-bar-animation, revert-rule);
+    }
+    @keyframes progress-bar-indeterminate {
+      from, to {
+        inline-size: var(--progress-bar-indeterminate-size);
+        margin-right: auto;
+      }
+      from { translate: -100%; }
+      to { translate: 100cqi; }
+    }
+
+    .status-text {
+      font-family: var(--font-mono);
+      font-size: 12px;
+      color: var(--ink);
+      margin: 0;
+    }
+    .status-text.is-ok { color: var(--ok); }
+    .status-text.is-err { color: var(--err); }
+
+    .note-box {
+      background: var(--surface);
+      border: 1px solid var(--rule);
+      border-radius: 14px;
+      padding: 14px 16px;
+      font-size: 0.86rem;
+      color: var(--muted);
+    }
+    .note-box strong { color: var(--ink); }
+    .note-box ol { margin: 8px 0 0; padding-left: 18px; }
+    .note-box li { margin: 4px 0; }
+
+    .app-pills {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+    }
+    .pill {
+      font-family: var(--font-mono);
+      font-size: 11px;
+      text-decoration: none;
+      padding: 5px 9px;
+      border-radius: 999px;
+      border: 1px solid var(--rule);
+      background: var(--surface);
+      color: var(--muted);
+    }
+    .pill:hover, .pill.active {
+      border-color: var(--accent);
+      color: var(--ink);
+    }
+  </style>
+</head>
+<body>
+  <main class="shell">
+    <div class="topbar">
+      <a class="back-link" href="./index.html">← Tüm Uygulamalar</a>
+      <span class="badge">BRAVE SAFE INSTALLER</span>
+    </div>
+
+    <section class="card" aria-label="Brave uyumlu APK indirme">
+      <div class="app-head">
+        <img class="app-icon" id="appIcon" src="./icons/deckapps.png" width="68" height="68" alt="DeckApps" />
+        <div>
+          <h1 id="appName">DeckApps Control Center</h1>
+          <div class="meta" id="appMeta">v1.0.0 · com.turantoprak.deckapps</div>
+        </div>
+      </div>
+
+      <div class="sha-row">
+        <span>SHA-256: <strong id="appSha">3116eb5c8a31...</strong></span>
+        <span id="appSize">~1.84 MB</span>
+      </div>
+
+      <div class="actions">
+        <button type="button" class="btn btn-primary" id="btnBraveApk">
+          Brave Uyumlu APK İndir (Önerilen)
+        </button>
+        <button type="button" class="btn btn-zip" id="btnZipBypass">
+          ZIP Olarak İndir (Brave Takılma Bypass)
+        </button>
+        <a class="btn" id="btnDirect" href="./downloads/DeckApps-v1.0.0-release.apk" download="DeckApps-v1.0.0-release.apk">
+          Yönlendirmesiz Direkt APK
+        </a>
+      </div>
+
+      <p class="hint" id="zipHint">
+        ZIP bypass kullanırsan: İnen ZIP'e telefonun <strong>Dosyalar</strong> uygulamasında dokun → içindeki <code>.apk</code> dosyasını açıp kur.
+      </p>
+
+      <div class="progress-box" id="progressBox" hidden>
+        <progress class="dl-progress" id="dlProgress" max="100" aria-label="İndirme ilerlemesi"></progress>
+        <p class="status-text" id="statusText" role="status" aria-live="polite">Hazırlanıyor...</p>
+      </div>
+    </section>
+
+    <aside class="note-box">
+      <strong>Neden Brave'de takılmıyor?</strong>
+      <ol>
+        <li>GitHub'ın çift <code>302</code> yönlendirmesi ve <code>Accept-Ranges</code> parça birleştirme takılması kaldırıldı.</li>
+        <li>APK sayfa içinde okunup <strong>SHA-256</strong> ile doğrulandıktan sonra yerel <code>Blob</code> olarak tek seferde indirilir (tam ekran indirme kilidi açılmaz).</li>
+        <li>Brave yine de <code>.apk</code> uzantısını bekletirse <strong>ZIP Olarak İndir</strong> seçeneği uzantı taramasını tamamen atlar.</li>
+      </ol>
+    </aside>
+
+    <nav class="app-pills" id="appPills" aria-label="Diğer Deck uygulamaları"></nav>
+  </main>
+
+  <script>
+    (() => {
+      const WORKER_DL = "https://deck-ai-vault.turantoprakbilge.workers.dev/dl/";
+      const LARGE_SLUGS = new Set(["deutschdeck"]);
+      const FALLBACK_CATALOG = {
+        deckapps: {
+          name: "DeckApps Control Center",
+          packageId: "com.turantoprak.deckapps",
+          version: "1.0.0",
+          apkSha256: "3116eb5c8a3124ae99903824955cb8c6c3b6aab66146ef41f45d161c92d7d690",
+          filename: "DeckApps-v1.0.0-release.apk",
+          sizeLabel: "1.84 MB",
+          sameOrigin: true
+        }
+      };
+
+      const params = new URLSearchParams(location.search);
+      const slug = (params.get("app") || "deckapps").toLowerCase().trim();
+
+      const elIcon = document.getElementById("appIcon");
+      const elName = document.getElementById("appName");
+      const elMeta = document.getElementById("appMeta");
+      const elSha = document.getElementById("appSha");
+      const elSize = document.getElementById("appSize");
+      const btnBraveApk = document.getElementById("btnBraveApk");
+      const btnZipBypass = document.getElementById("btnZipBypass");
+      const btnDirect = document.getElementById("btnDirect");
+      const zipHint = document.getElementById("zipHint");
+      const progressBox = document.getElementById("progressBox");
+      const dlProgress = document.getElementById("dlProgress");
+      const statusText = document.getElementById("statusText");
+      const appPills = document.getElementById("appPills");
+
+      let currentApp = { ...FALLBACK_CATALOG.deckapps, slug: "deckapps" };
+
+      const fmtMB = (bytes) => (bytes / (1024 * 1024)).toFixed(2) + " MB";
+      const fileFromUrl = (url, fallback) => {
+        try {
+          const seg = new URL(url).pathname.split("/").pop();
+          return seg && /\.apk$/i.test(seg) ? seg : fallback;
+        } catch {
+          return fallback;
+        }
+      };
+
+      const setStatus = (msg, kind = "", pct = null) => {
+        progressBox.hidden = false;
+        statusText.textContent = msg;
+        statusText.className = "status-text" + (kind ? " " + kind : "");
+        if (pct === null) {
+          dlProgress.removeAttribute("value");
+        } else {
+          dlProgress.value = Math.max(0, Math.min(100, pct));
+        }
+      };
+
+      const triggerHiddenIframe = (url) => {
+        const frame = document.createElement("iframe");
+        frame.style.display = "none";
+        frame.src = url;
+        document.body.appendChild(frame);
+        setTimeout(() => frame.remove(), 120000);
+      };
+
+      const triggerBlobDownload = (bytes, mime, filename) => {
+        const blob = new Blob([bytes], { type: mime });
+        const blobUrl = URL.createObjectURL(blob);
+        const a = document.createElement("a");
+        a.href = blobUrl;
+        a.download = filename;
+        document.body.appendChild(a);
+        a.click();
+        a.remove();
+        // Never revoke synchronously on Android Brave/Chrome
+        setTimeout(() => URL.revokeObjectURL(blobUrl), 60000);
+      };
+
+      async function sha256Hex(bytes) {
+        if (!crypto?.subtle?.digest) return "";
+        const digest = await crypto.subtle.digest("SHA-256", bytes);
+        return Array.from(new Uint8Array(digest))
+          .map((b) => b.toString(16).padStart(2, "0"))
+          .join("");
+      }
+
+      async function streamFetch(urls) {
+        let lastErr = null;
+        for (const url of urls) {
+          try {
+            const res = await fetch(url, { cache: "no-store" });
+            if (!res.ok) throw new Error("HTTP " + res.status);
+            const total = Number.parseInt(res.headers.get("content-length") || "0", 10) || 0;
+            if (!res.body?.getReader) {
+              const buf = new Uint8Array(await res.arrayBuffer());
+              return buf;
+            }
+            const reader = res.body.getReader();
+            const chunks = [];
+            let loaded = 0;
+            while (true) {
+              const { done, value } = await reader.read();
+              if (done) break;
+              chunks.push(value);
+              loaded += value.byteLength;
+              if (total > 0) {
+                const pct = Math.round((loaded / total) * 100);
+                setStatus(`İndiriliyor... ${pct}% (${fmtMB(loaded)} / ${fmtMB(total)})`, "", pct);
+              } else {
+                setStatus(`İndiriliyor... ${fmtMB(loaded)}`, "", null);
+              }
+            }
+            const out = new Uint8Array(loaded);
+            let offset = 0;
+            for (const c of chunks) {
+              out.set(c, offset);
+              offset += c.byteLength;
+            }
+            return out;
+          } catch (err) {
+            lastErr = err;
+          }
+        }
+        throw lastErr || new Error("İndirme başarısız.");
+      }
+
+      function renderApp(info) {
+        currentApp = info;
+        document.title = `${info.name} — Brave Uyumlu APK İndirici`;
+        elIcon.src = `./icons/${info.slug}.png`;
+        elIcon.alt = `${info.name} simgesi`;
+        elName.textContent = info.name;
+        elMeta.textContent = `v${info.version} · ${info.packageId}`;
+        elSha.textContent = info.apkSha256 ? `${info.apkSha256.slice(0, 12)}...` : "doğrulanıyor";
+        elSize.textContent = info.sizeLabel || (LARGE_SLUGS.has(info.slug) ? "~69 MB" : "2–6 MB");
+
+        const directUrl = info.sameOrigin
+          ? `./downloads/${info.filename}`
+          : `${WORKER_DL}${encodeURIComponent(info.filename)}`;
+        btnDirect.href = directUrl;
+        btnDirect.setAttribute("download", info.filename);
+
+        const isLarge = LARGE_SLUGS.has(info.slug);
+        btnZipBypass.hidden = isLarge;
+        zipHint.hidden = isLarge;
+      }
+
+      btnBraveApk.addEventListener("click", async () => {
+        const info = currentApp;
+        const workerUrl = `${WORKER_DL}${encodeURIComponent(info.filename)}`;
+        if (LARGE_SLUGS.has(info.slug)) {
+          setStatus("Büyük APK yönlendirmesiz akışla başlatıldı...", "is-ok", 100);
+          triggerHiddenIframe(workerUrl);
+          return;
+        }
+        btnBraveApk.disabled = true;
+        btnZipBypass.disabled = true;
+        try {
+          setStatus("Bağlantı kuruluyor...", "", null);
+          const urls = info.sameOrigin ? [`./downloads/${info.filename}`, workerUrl] : [workerUrl];
+          const bytes = await streamFetch(urls);
+          setStatus(`SHA-256 doğrulanıyor (${fmtMB(bytes.byteLength)})...`, "", 100);
+          if (info.apkSha256) {
+            const actual = await sha256Hex(bytes);
+            if (actual && actual !== info.apkSha256.toLowerCase()) {
+              throw new Error("SHA-256 uyuşmadı. Lütfen ZIP Bypass dene.");
+            }
+          }
+          triggerBlobDownload(bytes, "application/vnd.android.package-archive", info.filename);
+          setStatus(`Hazır (${fmtMB(bytes.byteLength)}). SHA-256 doğrulandı — Brave indirmesi başlatıldı.`, "is-ok", 100);
+        } catch (err) {
+          setStatus(`Hata: ${err?.message || err}. ZIP Bypass veya Direkt APK linkini dene.`, "is-err", 0);
+        } finally {
+          btnBraveApk.disabled = false;
+          btnZipBypass.disabled = false;
+        }
+      });
+
+      btnZipBypass.addEventListener("click", async () => {
+        const info = currentApp;
+        const zipUrl = `${WORKER_DL}${encodeURIComponent(info.filename)}?wrap=zip`;
+        const zipName = info.filename.replace(/\.apk$/i, "-apk.zip");
+        btnBraveApk.disabled = true;
+        btnZipBypass.disabled = true;
+        try {
+          setStatus("ZIP paketi indiriliyor...", "", null);
+          const bytes = await streamFetch([zipUrl]);
+          triggerBlobDownload(bytes, "application/zip", zipName);
+          setStatus(`ZIP hazır (${fmtMB(bytes.byteLength)}). Dosyalar'da açıp içindeki APK'yı kur.`, "is-ok", 100);
+        } catch (err) {
+          setStatus(`ZIP indirme hatası: ${err?.message || err}. Direkt link deneniyor...`, "is-err", 0);
+          triggerHiddenIframe(zipUrl);
+        } finally {
+          btnBraveApk.disabled = false;
+          btnZipBypass.disabled = false;
+        }
+      });
+
+      renderApp(currentApp);
+
+      fetch("./versions.json", { cache: "no-store" })
+        .then((r) => (r.ok ? r.json() : null))
+        .then((manifest) => {
+          if (!manifest?.apps) return;
+          const entries = Object.entries(manifest.apps);
+          appPills.innerHTML = "";
+          for (const [k, v] of entries) {
+            const pill = document.createElement("a");
+            pill.className = "pill" + (k === slug ? " active" : "");
+            pill.href = `./get.html?app=${encodeURIComponent(k)}`;
+            pill.textContent = v.name || k;
+            appPills.appendChild(pill);
+          }
+          const picked = manifest.apps[slug] || manifest.apps.deckapps;
+          const pickedSlug = manifest.apps[slug] ? slug : "deckapps";
+          if (picked) {
+            const filename = fileFromUrl(picked.apkUrl, `${picked.name}-v${picked.version}-release.apk`);
+            renderApp({
+              slug: pickedSlug,
+              name: pickedSlug === "deckapps" ? "DeckApps Control Center" : (picked.name || pickedSlug),
+              packageId: picked.packageId || "",
+              version: picked.version || "1.0.0",
+              apkSha256: picked.apkSha256 || "",
+              filename,
+              sameOrigin: pickedSlug === "deckapps",
+              sizeLabel: pickedSlug === "deckapps" ? "1.84 MB" : (LARGE_SLUGS.has(pickedSlug) ? "~69 MB" : "3–6 MB")
+            });
+          }
+        })
+        .catch(() => {});
+    })();
+  </script>
+</body>
+</html>

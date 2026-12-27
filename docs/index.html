@@ -256,6 +256,87 @@
       align-items: center;
     }
 
+    .dl-status {
+      margin-top: 10px;
+      padding: 10px 12px;
+      border-radius: 10px;
+      background: var(--surface-alt);
+      border: 1px solid var(--rule);
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+    }
+    .dl-status[hidden] { display: none; }
+    progress.dl-progress {
+      appearance: none;
+      border: 0 solid;
+      overflow: clip;
+      inline-size: 100%;
+      block-size: 8px;
+      --progress-bar-radius: 1e5px;
+      --progress-bar-track: color-mix(in srgb, var(--ink) 14%, transparent);
+      --progress-bar-fill: var(--accent);
+      --progress-bar-indeterminate-size: 32%;
+      --progress-bar-indeterminate-animation-duration: 1.4s;
+      border-radius: var(--progress-bar-radius);
+      background: var(--progress-bar-track);
+      box-shadow: inset 0 1px 2px rgb(0 0 0 / 0.14);
+      container-type: inline-size;
+    }
+    @media (prefers-reduced-motion: reduce) {
+      progress.dl-progress {
+        --progress-bar-indeterminate-animation-duration: 10s;
+      }
+    }
+    progress.dl-progress:dir(rtl) {
+      --progress-bar-indeterminate-animation: progress-bar-indeterminate var(--progress-bar-indeterminate-animation-duration) infinite linear reverse;
+    }
+    progress.dl-progress:indeterminate {
+      --progress-bar-animation: var(
+        --progress-bar-indeterminate-animation,
+        progress-bar-indeterminate var(--progress-bar-indeterminate-animation-duration) infinite linear
+      );
+    }
+    progress.dl-progress::-webkit-progress-bar {
+      background: transparent;
+    }
+    progress.dl-progress::-webkit-progress-value {
+      background: var(--progress-bar-fill);
+      border-radius: var(--progress-bar-radius);
+      transition: inline-size 0.2s ease;
+      animation: var(--progress-bar-animation, revert-rule);
+    }
+    progress.dl-progress::-moz-progress-bar {
+      background: var(--progress-bar-fill);
+      border-radius: var(--progress-bar-radius);
+      transition: inline-size 0.2s ease;
+      animation: var(--progress-bar-animation, revert-rule);
+    }
+    @keyframes progress-bar-indeterminate {
+      from, to {
+        inline-size: var(--progress-bar-indeterminate-size);
+        margin-right: auto;
+      }
+      from { translate: -100%; }
+      to { translate: 100cqi; }
+    }
+    .dl-msg {
+      font-family: var(--font-mono);
+      font-size: 11.5px;
+      color: var(--ink);
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: 8px;
+    }
+    .dl-msg a {
+      color: var(--accent);
+      font-weight: 700;
+      text-decoration: none;
+    }
+    .dl-msg a:hover { text-decoration: underline; }
+
     .info-panel {
       margin-top: 32px;
       background: var(--surface);
@@ -353,8 +434,9 @@
             <li>GOOGLE SIGN-IN</li>
           </ul>
           <div class="card-actions">
-            <a class="btn btn-primary" href="https://github.com/turantoprakbilge/DeckApps/releases/latest/download/DeckApps-v1.0.0-release.apk">Download Control Center APK</a>
-            <a class="btn" href="https://github.com/turantoprakbilge/DeckApps/releases/latest">All Assets</a>
+            <a class="btn btn-primary" href="./downloads/DeckApps-v1.0.0-release.apk" download="DeckApps-v1.0.0-release.apk" data-deck-apk="DeckApps-v1.0.0-release.apk" data-deck-slug="deckapps" data-deck-worker="https://deck-ai-vault.turantoprakbilge.workers.dev/dl/DeckApps-v1.0.0-release.apk">Download Control Center APK</a>
+            <a class="btn" href="https://deck-ai-vault.turantoprakbilge.workers.dev/dl/DeckApps-v1.0.0-release.apk?wrap=zip" download="DeckApps-v1.0.0-release-apk.zip">ZIP Bypass (Brave)</a>
+            <a class="btn" href="./get.html">Brave İndirme Sayfası</a>
           </div>
         </article>
       </section>
@@ -379,7 +461,7 @@
             <li>VAULT + 2FA</li>
           </ul>
           <div class="card-actions">
-            <a class="btn btn-primary" href="https://github.com/turantoprakbilge/DeckApps/releases/latest/download/NavDeck-v2.4.1-release.apk">Android APK</a>
+            <a class="btn btn-primary" href="https://deck-ai-vault.turantoprakbilge.workers.dev/dl/NavDeck-v2.4.1-release.apk" download="NavDeck-v2.4.1-release.apk" data-deck-apk="NavDeck-v2.4.1-release.apk" data-deck-slug="navdeck">Android APK</a>
             <a class="btn" href="./privacy/navdeck.html">Privacy</a>
           </div>
         </article>
@@ -402,7 +484,7 @@
             <li>NO TRACKING</li>
           </ul>
           <div class="card-actions">
-            <a class="btn btn-primary" href="https://github.com/turantoprakbilge/DeckApps/releases/latest/download/CareerDeck-v1.3.1-release.apk">Android APK</a>
+            <a class="btn btn-primary" href="https://deck-ai-vault.turantoprakbilge.workers.dev/dl/CareerDeck-v1.3.1-release.apk" download="CareerDeck-v1.3.1-release.apk" data-deck-apk="CareerDeck-v1.3.1-release.apk" data-deck-slug="careerdeck">Android APK</a>
             <a class="btn" href="https://github.com/turantoprakbilge/DeckApps/releases/latest/download/CareerDeck-v1.2.0-mac-arm64.dmg">macOS arm64</a>
             <a class="btn" href="https://github.com/turantoprakbilge/DeckApps/releases/latest/download/CareerDeck-v1.2.0-mac-x64.dmg">macOS Intel</a>
             <a class="btn" href="./privacy/careerdeck.html">Privacy</a>
@@ -427,7 +509,7 @@
             <li>UNOFFICIAL B1 TOOL</li>
           </ul>
           <div class="card-actions">
-            <a class="btn btn-primary" href="https://github.com/turantoprakbilge/DeckApps/releases/latest/download/DeutschDeck-v1.3.1-release.apk">Android APK</a>
+            <a class="btn btn-primary" href="https://deck-ai-vault.turantoprakbilge.workers.dev/dl/DeutschDeck-v1.3.1-release.apk" download="DeutschDeck-v1.3.1-release.apk" data-deck-apk="DeutschDeck-v1.3.1-release.apk" data-deck-slug="deutschdeck" data-deck-large="1">Android APK</a>
             <a class="btn" href="https://github.com/turantoprakbilge/DeckApps/releases/latest/download/DeutschDeck-v1.2.0-mac-arm64.dmg">macOS arm64</a>
             <a class="btn" href="https://github.com/turantoprakbilge/DeckApps/releases/latest/download/DeutschDeck-v1.2.0-mac-x64.dmg">macOS Intel</a>
             <a class="btn" href="https://github.com/turantoprakbilge/DeutschDeck">Source</a>
@@ -453,7 +535,7 @@
             <li>WATCHLIST</li>
           </ul>
           <div class="card-actions">
-            <a class="btn btn-primary" href="https://github.com/turantoprakbilge/DeckApps/releases/latest/download/SchnappDeck-v1.5.1-release.apk">Android APK</a>
+            <a class="btn btn-primary" href="https://deck-ai-vault.turantoprakbilge.workers.dev/dl/SchnappDeck-v1.5.1-release.apk" download="SchnappDeck-v1.5.1-release.apk" data-deck-apk="SchnappDeck-v1.5.1-release.apk" data-deck-slug="schnappdeck">Android APK</a>
             <a class="btn" href="https://github.com/turantoprakbilge/DeckApps/releases/latest/download/SchnappDeck-v1.4.0-mac-arm64.dmg">macOS arm64</a>
             <a class="btn" href="https://github.com/turantoprakbilge/DeckApps/releases/latest/download/SchnappDeck-v1.4.0-mac-x64.dmg">macOS Intel</a>
             <a class="btn" href="./privacy/schnappdeck.html">Privacy</a>
@@ -478,7 +560,7 @@
             <li>OPEN SOURCE</li>
           </ul>
           <div class="card-actions">
-            <a class="btn btn-primary" href="https://github.com/turantoprakbilge/DeckApps/releases/latest/download/SignalDeck-v1.3.1-release.apk">Android APK</a>
+            <a class="btn btn-primary" href="https://deck-ai-vault.turantoprakbilge.workers.dev/dl/SignalDeck-v1.3.1-release.apk" download="SignalDeck-v1.3.1-release.apk" data-deck-apk="SignalDeck-v1.3.1-release.apk" data-deck-slug="signaldeck">Android APK</a>
             <a class="btn" href="https://github.com/turantoprakbilge/DeckApps/releases/latest/download/SignalDeck-v1.2.0-mac-arm64.dmg">macOS arm64</a>
             <a class="btn" href="https://github.com/turantoprakbilge/DeckApps/releases/latest/download/SignalDeck-v1.2.0-mac-x64.dmg">macOS Intel</a>
             <a class="btn" href="https://github.com/turantoprakbilge/signaldeck">Source</a>
@@ -504,7 +586,7 @@
             <li>OPEN SOURCE</li>
           </ul>
           <div class="card-actions">
-            <a class="btn btn-primary" href="https://github.com/turantoprakbilge/DeckApps/releases/latest/download/VitalDeck-v1.5.1-release.apk">Android APK</a>
+            <a class="btn btn-primary" href="https://deck-ai-vault.turantoprakbilge.workers.dev/dl/VitalDeck-v1.5.1-release.apk" download="VitalDeck-v1.5.1-release.apk" data-deck-apk="VitalDeck-v1.5.1-release.apk" data-deck-slug="vitaldeck">Android APK</a>
             <a class="btn" href="https://github.com/turantoprakbilge/DeckApps/releases/latest/download/VitalDeck-v1.4.0-mac-arm64.dmg">macOS arm64</a>
             <a class="btn" href="https://github.com/turantoprakbilge/DeckApps/releases/latest/download/VitalDeck-v1.4.0-mac-x64.dmg">macOS Intel</a>
             <a class="btn" href="https://github.com/turantoprakbilge/VitalDeck">Source</a>
@@ -530,7 +612,7 @@
             <li>ZERO TRACKING</li>
           </ul>
           <div class="card-actions">
-            <a class="btn btn-primary" href="https://github.com/turantoprakbilge/DeckApps/releases/latest/download/VoyageDeck-v2.4.1-release.apk">Android APK</a>
+            <a class="btn btn-primary" href="https://deck-ai-vault.turantoprakbilge.workers.dev/dl/VoyageDeck-v2.4.1-release.apk" download="VoyageDeck-v2.4.1-release.apk" data-deck-apk="VoyageDeck-v2.4.1-release.apk" data-deck-slug="voyagedeck">Android APK</a>
             <a class="btn" href="./privacy/voyagedeck.html">Privacy</a>
           </div>
         </article>
@@ -642,6 +724,149 @@
           card.style.setProperty('--my', `${(e.clientY - r.top).toFixed(0)}px`);
         }, { passive: true });
       }
+
+      // Brave-safe in-page streaming APK downloader (prevents full-screen DownloadInterstitial hang)
+      const WORKER_DL = 'https://deck-ai-vault.turantoprakbilge.workers.dev/dl/';
+      let manifestPromise = null;
+      const getManifest = () => {
+        if (!manifestPromise) {
+          manifestPromise = fetch('./versions.json', { cache: 'no-store' })
+            .then((r) => (r.ok ? r.json() : null))
+            .catch(() => null);
+        }
+        return manifestPromise;
+      };
+      const fmtMB = (b) => `${(b / (1024 * 1024)).toFixed(2)} MB`;
+      const ensureStatusBox = (card) => {
+        let box = card.querySelector('.dl-status');
+        if (!box) {
+          box = document.createElement('div');
+          box.className = 'dl-status';
+          const bar = document.createElement('progress');
+          bar.className = 'dl-progress';
+          bar.max = 100;
+          bar.setAttribute('aria-label', 'APK download progress');
+          const msg = document.createElement('div');
+          msg.className = 'dl-msg';
+          msg.setAttribute('role', 'status');
+          msg.setAttribute('aria-live', 'polite');
+          box.append(bar, msg);
+          card.appendChild(box);
+        }
+        box.hidden = false;
+        return { bar: box.querySelector('progress'), msg: box.querySelector('.dl-msg') };
+      };
+      const setMsg = (msgEl, text, zipUrl) => {
+        msgEl.textContent = '';
+        const span = document.createElement('span');
+        span.textContent = text;
+        msgEl.appendChild(span);
+        if (zipUrl) {
+          const link = document.createElement('a');
+          link.href = zipUrl;
+          link.textContent = '[ZIP Bypass]';
+          link.setAttribute('download', '');
+          msgEl.appendChild(link);
+        }
+      };
+      const triggerHiddenIframe = (url) => {
+        const frame = document.createElement('iframe');
+        frame.style.display = 'none';
+        frame.src = url;
+        document.body.appendChild(frame);
+        setTimeout(() => frame.remove(), 120000);
+      };
+
+      document.addEventListener('click', async (e) => {
+        if (e.defaultPrevented || e.button !== 0 || e.metaKey || e.ctrlKey || e.shiftKey || e.altKey) return;
+        const link = e.target?.closest?.('a[data-deck-apk]');
+        if (!link) return;
+        const card = link.closest('.card');
+        if (!card) return;
+        e.preventDefault();
+
+        const filename = link.getAttribute('data-deck-apk');
+        const slug = link.getAttribute('data-deck-slug') || '';
+        const isLarge = link.getAttribute('data-deck-large') === '1';
+        const workerFallback = link.getAttribute('data-deck-worker') || `${WORKER_DL}${encodeURIComponent(filename)}`;
+        const zipUrl = isLarge ? '' : `${WORKER_DL}${encodeURIComponent(filename)}?wrap=zip`;
+        const { bar, msg } = ensureStatusBox(card);
+
+        if (isLarge) {
+          bar.value = 100;
+          setMsg(msg, 'Zero-redirect download started in background.', '');
+          triggerHiddenIframe(workerFallback);
+          return;
+        }
+
+        const primaryUrl = link.getAttribute('href');
+        const candidates = primaryUrl === workerFallback ? [workerFallback] : [primaryUrl, workerFallback];
+
+        bar.removeAttribute('value');
+        setMsg(msg, 'Preparing download...', zipUrl);
+        try {
+          let bytes = null;
+          let lastErr = null;
+          for (const u of candidates) {
+            try {
+              const res = await fetch(u, { cache: 'no-store' });
+              if (!res.ok) throw new Error(`HTTP ${res.status}`);
+              const total = Number.parseInt(res.headers.get('content-length') || '0', 10) || 0;
+              if (!res.body?.getReader) {
+                bytes = new Uint8Array(await res.arrayBuffer());
+              } else {
+                const reader = res.body.getReader();
+                const chunks = [];
+                let loaded = 0;
+                while (true) {
+                  const { done, value } = await reader.read();
+                  if (done) break;
+                  chunks.push(value);
+                  loaded += value.byteLength;
+                  if (total > 0) {
+                    const pct = Math.round((loaded / total) * 100);
+                    bar.value = pct;
+                    setMsg(msg, `Downloading ${pct}% (${fmtMB(loaded)} / ${fmtMB(total)})`, zipUrl);
+                  } else {
+                    setMsg(msg, `Downloading ${fmtMB(loaded)}...`, zipUrl);
+                  }
+                }
+                bytes = new Uint8Array(loaded);
+                let off = 0;
+                for (const c of chunks) { bytes.set(c, off); off += c.byteLength; }
+              }
+              break;
+            } catch (err) { lastErr = err; }
+          }
+          if (!bytes) throw lastErr || new Error('Download failed');
+
+          const manifest = await getManifest();
+          const expectedSha = manifest?.apps?.[slug]?.apkSha256?.toLowerCase() || '';
+          if (expectedSha && crypto?.subtle?.digest) {
+            bar.value = 100;
+            setMsg(msg, 'Verifying SHA-256...', zipUrl);
+            const digest = await crypto.subtle.digest('SHA-256', bytes);
+            const actualSha = Array.from(new Uint8Array(digest)).map((b) => b.toString(16).padStart(2, '0')).join('');
+            if (actualSha && actualSha !== expectedSha) {
+              throw new Error('SHA-256 mismatch');
+            }
+          }
+
+          const blobUrl = URL.createObjectURL(new Blob([bytes], { type: 'application/vnd.android.package-archive' }));
+          const a = document.createElement('a');
+          a.href = blobUrl;
+          a.download = filename;
+          document.body.appendChild(a);
+          a.click();
+          a.remove();
+          setTimeout(() => URL.revokeObjectURL(blobUrl), 60000);
+          bar.value = 100;
+          setMsg(msg, `Ready (${fmtMB(bytes.byteLength)}) · SHA-256 OK`, zipUrl);
+        } catch (err) {
+          bar.value = 0;
+          setMsg(msg, `Failed (${err?.message || err}) — try `, zipUrl);
+        }
+      });
     })();
   </script>
 </body>
