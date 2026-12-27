@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Privacy Policy — VoyageDeck</title>
+  <meta name="color-scheme" content="light dark" />
+  <style>
+    :root { color-scheme: light dark; --bg: light-dark(#f4efe6, #141311); --surface: light-dark(#fffdf8, #1d1b18); --ink: light-dark(#171512, #f5f1e9); --muted: light-dark(#565047, #b5aea1); --rule: light-dark(rgba(23,21,18,.14), rgba(245,241,233,.14)); --accent: #ff4d1c; }
+    body { margin: 0; font-family: system-ui, -apple-system, "Segoe UI", sans-serif; background: var(--bg); color: var(--ink); line-height: 1.65; }
+    main { max-width: 780px; margin: 32px auto; padding: 28px 24px; background: var(--surface); border: 1px solid var(--rule); border-top: 4px solid var(--accent); border-radius: 10px; }
+    h1, h2 { font-family: Georgia, serif; }
+    .meta { font-family: ui-monospace, Consolas, monospace; font-size: 13px; color: var(--muted); }
+    a { color: var(--accent); }
+  </style>
+</head>
+<body>
+  <main>
+    <p class="meta"><a href="../">← Back to DeckApps</a> · Effective Date: 2026-12-27</p>
+    <h1>Privacy Policy — VoyageDeck</h1>
+    <p class="meta">Package ID: <code>com.turantoprak.voyagedeck</code> · Developer: Turan Toprak Bilge</p>
+
+    <h2>1. Overview</h2>
+    <p>VoyageDeck is a free, ad-free, local-first Android and Windows travel planning application for comparing multi-origin flights, open-jaw combinations, hotels, routes, and trip carts. We do not operate developer-owned backend servers that collect, track, sell, or share your personal data.</p>
+
+    <h2>2. Data Stored Locally on Your Device</h2>
+    <p>Saved searches, trip cart items, itineraries, price watches, and optional user-provided API keys or gateway tokens are stored exclusively on your device (using Android hardware-backed Keystore encryption for secrets on Android). None of this data is transmitted to the developer.</p>
+
+    <h2>3. Direct Network Requests</h2>
+    <p>When you run a search or check for updates, the app connects directly from your device over HTTPS to public travel/reference endpoints (such as Google Flights/Hotels, Ryanair, Frankfurter FX, Open-Meteo, Wikipedia), GitHub Releases / GitHub Pages (for signed OTA updates), and—only if configured by you—your own Gemini API key or personal Tailnet AI gateway.</p>
+
+    <h2>4. Permissions &amp; Tracking</h2>
+    <ul>
+      <li><strong>INTERNET:</strong> Required to fetch live flight/hotel prices, weather, FX rates, OTA updates, and optional AI requests.</li>
+      <li><strong>REQUEST_INSTALL_PACKAGES:</strong> Used solely when you explicitly tap to install a newer signed VoyageDeck release APK from inside the app.</li>
+      <li><strong>Zero Analytics / Zero Ads:</strong> VoyageDeck contains no advertising SDKs, crash trackers, or third-party analytics libraries.</li>
+    </ul>
+
+    <h2>5. Data Deletion &amp; Contact</h2>
+    <p>You can clear all stored data at any time via Android App Settings (Clear Storage) or by uninstalling the app. For privacy questions, contact the developer via <a href="https://github.com/turantoprakbilge/DeckApps/issues">GitHub Issues</a>.</p>
+  </main>
+</body>
+</html>

@@ -41,6 +41,13 @@
       "author": "Turan Toprak Bilge",
       "name": "VitalDeck",
       "additionalSettings": "{\"apkFilterRegEx\":\"VitalDeck-.*-release\\\\.apk$\",\"includePrereleases\":false}"
+    },
+    {
+      "id": "com.turantoprak.voyagedeck",
+      "url": "https://github.com/turantoprakbilge/DeckApps",
+      "author": "Turan Toprak Bilge",
+      "name": "VoyageDeck",
+      "additionalSettings": "{\"apkFilterRegEx\":\"VoyageDeck-.*-release\\\\.apk$\",\"includePrereleases\":false}"
     }
   ]
 }

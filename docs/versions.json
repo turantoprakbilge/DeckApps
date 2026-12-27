@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-26T23:53:00Z",
+  "updatedAt": "2026-12-27T17:45:00Z",
   "signingCertSha256": "C9:96:D1:51:67:3F:B9:01:27:1D:2F:F8:3D:DD:F1:87:95:55:2E:86:08:BC:83:11:DF:41:DA:4A:90:88:AA:2A",
   "apps": {
     "navdeck": {
@@ -106,6 +106,20 @@
         "arm64DmgUrl": "https://github.com/turantoprakbilge/DeckApps/releases/latest/download/VitalDeck-v1.4.0-mac-arm64.dmg",
         "x64DmgUrl": "https://github.com/turantoprakbilge/DeckApps/releases/latest/download/VitalDeck-v1.4.0-mac-x64.dmg"
       }
+    },
+    "voyagedeck": {
+      "name": "VoyageDeck",
+      "packageId": "com.turantoprak.voyagedeck",
+      "version": "2.1.0",
+      "versionCode": 20100,
+      "apkUrl": "https://github.com/turantoprakbilge/DeckApps/releases/latest/download/VoyageDeck-v2.1.0-release.apk",
+      "apkSha256": "dbccbb5802bbc7b522524f6ad1125616ad88314239d105d9e858d205aa818347",
+      "webVersion": "2.1.0",
+      "webBundleUrl": "https://github.com/turantoprakbilge/DeckApps/releases/latest/download/VoyageDeck-web.zip",
+      "webBundleSha256": "768980e2425d6ffc00264c26d280c18c4fa79d91d3c358401a254ea1dbd52b2e",
+      "minNativeVersionCode": 20100,
+      "releaseUrl": "https://github.com/turantoprakbilge/DeckApps/releases/latest",
+      "notes": "SOCS consent cookie fix (196+ live Google Flights & 18 Google Hotels), native Android gzip fetchText, mobile Gemini OTA grounding, 360dp Honor header fix, Gemini Helium tiers, and built-in Hybrid OTA updater."
     }
   },
   "macosDesktopApps": {
