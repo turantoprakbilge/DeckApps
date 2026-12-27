@@ -1,18 +1,38 @@
 <!doctype html>
-<html lang="en">
+<html lang="en" data-design="modern">
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <title>DeckApps — Free &amp; Ad-Free Android &amp; macOS Apps</title>
   <meta name="description" content="Download CareerDeck, DeutschDeck, SchnappDeck, SignalDeck, VitalDeck, AgyDeck, and SysDeck for Android and macOS — 100% free, zero ads, zero tracking." />
   <meta name="color-scheme" content="light dark" />
-  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%23ff4d1c'/%3E%3Ctext x='16' y='22' text-anchor='middle' font-family='Georgia,serif' font-size='19' font-weight='700' fill='%23faf7f0'%3ED%3C/text%3E%3C/svg%3E" />
+  <script>
+    try {
+      var dd = localStorage.getItem('deckhub-design');
+      document.documentElement.dataset.design = (dd === 'classic' || dd === 'modern') ? dd : 'modern';
+    } catch (e) {}
+  </script>
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%232563eb'/%3E%3Ctext x='16' y='22' text-anchor='middle' font-family='system-ui,sans-serif' font-size='18' font-weight='800' fill='%23ffffff'%3ED%3C/text%3E%3C/svg%3E" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=JetBrains+Mono:wght@400;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;600;700&family=Plus+Jakarta+Sans:wght@500;600;700;800&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet" />
   <style>
     :root {
       color-scheme: light dark;
+      --bg: light-dark(#f6f8fb, #0b0e14);
+      --surface: light-dark(#ffffff, #141923);
+      --surface-alt: light-dark(#eef2f7, #1e2636);
+      --ink: light-dark(#0f172a, #f8fafc);
+      --muted: light-dark(#475569, #94a3b8);
+      --rule: light-dark(rgba(15, 23, 42, 0.09), rgba(255, 255, 255, 0.1));
+      --accent: light-dark(#2563eb, #60a5fa);
+      --accent-ink: light-dark(#ffffff, #0b0e14);
+      --radius: 20px;
+      --font-serif: "Inter", "Plus Jakarta Sans", system-ui, sans-serif;
+      --font-sans: "Inter", "Plus Jakarta Sans", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+      --font-mono: "JetBrains Mono", ui-monospace, "Cascadia Mono", Consolas, monospace;
+    }
+    :root[data-design="classic"] {
       --bg: light-dark(#f3efe6, #0e0e0d);
       --surface: light-dark(#faf7f0, #161614);
       --surface-alt: light-dark(#e8e2d4, #1f1e1b);
@@ -23,8 +43,7 @@
       --accent-ink: #ffffff;
       --radius: 16px;
       --font-serif: "Fraunces", Georgia, "Times New Roman", serif;
-      --font-sans: "Space Grotesk", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
-      --font-mono: "JetBrains Mono", ui-monospace, "Cascadia Mono", Consolas, monospace;
+      --font-sans: "Space Grotesk", system-ui, sans-serif;
     }
     :root:has(> head > meta[name="color-scheme"][content="dark"]) { color-scheme: dark; }
     :root:has(> head > meta[name="color-scheme"][content="light"]) { color-scheme: light; }
@@ -34,10 +53,8 @@
       margin: 0;
       font-family: var(--font-sans);
       background-color: var(--bg);
-      background-image:
-        radial-gradient(circle at 14% 0%, rgba(255, 77, 28, 0.11) 0%, transparent 36%),
-        radial-gradient(color-mix(in srgb, var(--ink) 5%, transparent) 1px, transparent 1px);
-      background-size: 100% 100%, 20px 20px;
+      background-image: radial-gradient(ellipse 80% 420px at 50% -180px, color-mix(in srgb, var(--accent) 12%, transparent), transparent 70%);
+      background-repeat: no-repeat;
       color: var(--ink);
       line-height: 1.55;
       -webkit-font-smoothing: antialiased;
@@ -115,13 +132,44 @@
       justify-content: center;
       gap: 6px;
       padding: 9px 14px;
-      border-radius: 6px;
+      border-radius: 10px;
       font-weight: 600;
       font-size: 0.86rem;
       text-decoration: none;
       border: 1px solid var(--rule);
       background: var(--surface);
-      transition: transform 0.12s ease, border-color 0.12s ease;
+      color: var(--ink);
+      cursor: pointer;
+      transition: transform 0.12s ease, border-color 0.12s ease, background-color 0.12s ease;
+    }
+    .hub-fab-bar {
+      position: fixed; right: 16px; top: 16px; z-index: 60;
+      display: inline-flex; gap: 6px;
+      background: color-mix(in srgb, var(--surface) 88%, transparent);
+      backdrop-filter: blur(18px); -webkit-backdrop-filter: blur(18px);
+      padding: 5px; border-radius: 12px; border: 1px solid var(--rule);
+      box-shadow: 0 8px 24px -8px rgba(15, 23, 42, 0.18);
+    }
+    .hub-hint {
+      position: fixed; left: 50%; bottom: 20px; transform: translateX(-50%);
+      width: min(500px, calc(100vw - 24px));
+      background: rgba(15, 23, 42, 0.95); color: #f8fafc;
+      border-radius: 16px; padding: 12px 14px 15px; display: flex; gap: 10px; align-items: flex-start;
+      box-shadow: 0 18px 44px -10px rgba(0, 0, 0, 0.42); z-index: 90; overflow: hidden;
+    }
+    .hub-hint[hidden] { display: none; }
+    .hub-hint-prog { position: absolute; left: 0; right: 0; bottom: 0; height: 3px; background: rgba(255,255,255,0.1); }
+    .hub-hint-prog span { display: block; height: 100%; background: var(--accent); transform-origin: left; animation: hubShrink 6000ms linear forwards; }
+    @keyframes hubShrink { from { transform: scaleX(1); } to { transform: scaleX(0); } }
+    .hub-modal-bg {
+      position: fixed; inset: 0; z-index: 120; background: rgba(15, 23, 42, 0.52);
+      backdrop-filter: blur(8px); display: flex; align-items: center; justify-content: center; padding: 16px;
+    }
+    .hub-modal-bg[hidden] { display: none; }
+    .hub-modal {
+      width: min(520px, 100%); background: var(--surface); color: var(--ink);
+      border: 1px solid var(--rule); border-radius: 22px; padding: 20px 22px;
+      box-shadow: 0 28px 64px -16px rgba(15, 23, 42, 0.36);
     }
 
     .btn:hover { border-color: var(--accent); }
@@ -471,7 +519,7 @@
             <img class="app-icon" src="./icons/careerdeck.png" width="68" height="68" alt="CareerDeck icon" />
             <div>
               <h2 class="app-title">CareerDeck</h2>
-              <div class="app-meta">v1.3.1 · com.turantoprak.careerdeck · Android v1.2.0 + macOS v1.2.0</div>
+              <div class="app-meta">v1.3.1 · com.turantoprak.careerdeck · Android + macOS v1.2.0</div>
             </div>
           </div>
           <p class="desc">
@@ -496,7 +544,7 @@
             <img class="app-icon" src="./icons/deutschdeck.png" width="68" height="68" alt="DeutschDeck icon" />
             <div>
               <h2 class="app-title">DeutschDeck</h2>
-              <div class="app-meta">v1.3.1 · com.turantoprak.deutschdeck · Android v1.2.0 + macOS v1.2.0</div>
+              <div class="app-meta">v1.3.1 · com.turantoprak.deutschdeck · Android + macOS v1.2.0</div>
             </div>
           </div>
           <p class="desc">
@@ -522,7 +570,7 @@
             <img class="app-icon" src="./icons/schnappdeck.png" width="68" height="68" alt="SchnappDeck icon" />
             <div>
               <h2 class="app-title">SchnappDeck</h2>
-              <div class="app-meta">v1.5.1 · com.turantoprak.schnappdeck · Android v1.4.0 + macOS v1.4.0</div>
+              <div class="app-meta">v1.5.1 · com.turantoprak.schnappdeck · Android + macOS v1.4.0</div>
             </div>
           </div>
           <p class="desc">
@@ -547,7 +595,7 @@
             <img class="app-icon" src="./icons/signaldeck.png" width="68" height="68" alt="SignalDeck icon" />
             <div>
               <h2 class="app-title">SignalDeck</h2>
-              <div class="app-meta">v1.3.1 · com.turantoprak.signaldeck · Android v1.2.0 + macOS v1.2.0</div>
+              <div class="app-meta">v1.3.1 · com.turantoprak.signaldeck · Android + macOS v1.2.0</div>
             </div>
           </div>
           <p class="desc">
@@ -573,7 +621,7 @@
             <img class="app-icon" src="./icons/vitaldeck.png" width="68" height="68" alt="VitalDeck icon" />
             <div>
               <h2 class="app-title">VitalDeck</h2>
-              <div class="app-meta">v1.5.1 · com.turantoprak.vitaldeck · Android v1.4.0 + macOS v1.4.0</div>
+              <div class="app-meta">v1.5.1 · com.turantoprak.vitaldeck · Android + macOS v1.4.0</div>
             </div>
           </div>
           <p class="desc">
@@ -867,6 +915,85 @@
           setMsg(msg, `Failed (${err?.message || err}) — try `, zipUrl);
         }
       });
+    })();
+  </script>
+
+  <!-- Modern Storefront Switcher, Quick Guide & 6s Smart Hint -->
+  <div class="hub-fab-bar" aria-label="Appearance and Guide">
+    <button type="button" class="btn" id="hubGuideBtn" style="padding:6px 10px;font-size:12px;" aria-label="Quick Guide">? Guide</button>
+    <button type="button" class="btn" id="hubDesignBtn" style="padding:6px 10px;font-size:12px;">Classic</button>
+    <button type="button" class="btn" id="hubSchemeBtn" style="padding:6px 10px;font-size:12px;">Theme</button>
+  </div>
+
+  <aside class="hub-hint" id="hubHint" hidden role="status" aria-live="polite">
+    <div style="flex:1;min-width:0;">
+      <div style="font-size:13px;font-weight:700;margin-bottom:2px;">Welcome to the Redesigned DeckApps Hub</div>
+      <div style="font-size:12px;opacity:.86;">Switch between the bright Modern Storefront and Classic Broadsheet anytime from the top-right bar.</div>
+    </div>
+    <button type="button" id="hubHintClose" style="border:none;background:rgba(255,255,255,.14);color:#fff;border-radius:8px;width:24px;height:24px;cursor:pointer;" aria-label="Dismiss hint">✕</button>
+    <div class="hub-hint-prog"><span></span></div>
+  </aside>
+
+  <div class="hub-modal-bg" id="hubGuideBg" hidden>
+    <div class="hub-modal" role="dialog" aria-modal="true" aria-labelledby="hubGuideTitle">
+      <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:10px;">
+        <h2 id="hubGuideTitle" style="margin:0;font-size:20px;font-weight:800;">Which Deck App Is For You?</h2>
+        <button type="button" class="btn" id="hubGuideClose" style="padding:4px 10px;">✕</button>
+      </div>
+      <div style="display:grid;gap:7px;font-size:13px;color:var(--muted);">
+        <div><strong style="color:var(--ink);">CareerDeck:</strong> Live job radar, FIT scoring &amp; auto-apply studio.</div>
+        <div><strong style="color:var(--ink);">SchnappDeck:</strong> German electronics deals, coupons &amp; Idealo checks.</div>
+        <div><strong style="color:var(--ink);">DeutschDeck:</strong> Offline telc Deutsch B1 mock exams &amp; audio.</div>
+        <div><strong style="color:var(--ink);">SignalDeck:</strong> AI leaderboards, tech news &amp; media dock.</div>
+        <div><strong style="color:var(--ink);">VitalDeck:</strong> Sleep, HRV recovery &amp; training analytics.</div>
+        <div><strong style="color:var(--ink);">VoyageDeck:</strong> Multi-airport AI flight &amp; hotel combo planner.</div>
+        <div><strong style="color:var(--ink);">FinDeck:</strong> Personal N26/Revolut cashflow &amp; German tax lab.</div>
+        <div><strong style="color:var(--ink);">NavDeck / AgyDeck / SysDeck:</strong> Browser, AI companion &amp; system monitor.</div>
+      </div>
+      <div style="display:flex;justify-content:flex-end;margin-top:14px;">
+        <button type="button" class="btn btn-primary" id="hubGuideOk">Got it</button>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    (function () {
+      const designBtn = document.getElementById('hubDesignBtn');
+      const schemeBtn = document.getElementById('hubSchemeBtn');
+      const syncLabels = () => {
+        const d = document.documentElement.dataset.design || 'modern';
+        designBtn.textContent = d === 'classic' ? 'Modern' : 'Classic';
+      };
+      syncLabels();
+      designBtn.addEventListener('click', () => {
+        const next = (document.documentElement.dataset.design || 'modern') === 'classic' ? 'modern' : 'classic';
+        document.documentElement.dataset.design = next;
+        try { localStorage.setItem('deckhub-design', next); } catch {}
+        syncLabels();
+      });
+      schemeBtn.addEventListener('click', () => {
+        const meta = document.querySelector('meta[name="color-scheme"]');
+        const osDark = matchMedia('(prefers-color-scheme: dark)').matches;
+        const curDark = meta.content === 'dark' || (meta.content === 'light dark' && osDark);
+        const target = curDark ? 'light' : 'dark';
+        const next = target === (osDark ? 'dark' : 'light') ? 'light dark' : target;
+        meta.content = next;
+        try { if (next === 'light dark') localStorage.removeItem('color-scheme'); else localStorage.setItem('color-scheme', next); } catch {}
+      });
+      const guideBg = document.getElementById('hubGuideBg');
+      document.getElementById('hubGuideBtn').addEventListener('click', () => { guideBg.hidden = false; });
+      document.getElementById('hubGuideClose').addEventListener('click', () => { guideBg.hidden = true; });
+      document.getElementById('hubGuideOk').addEventListener('click', () => { guideBg.hidden = true; });
+      guideBg.addEventListener('click', (e) => { if (e.target === guideBg) guideBg.hidden = true; });
+      const hint = document.getElementById('hubHint');
+      let ht = null;
+      const hideHint = () => { clearTimeout(ht); hint.hidden = true; try { localStorage.setItem('deckhub-hint-seen', '1'); } catch {} };
+      document.getElementById('hubHintClose').addEventListener('click', hideHint);
+      try {
+        if (!localStorage.getItem('deckhub-hint-seen')) {
+          setTimeout(() => { hint.hidden = false; ht = setTimeout(hideHint, 6000); }, 500);
+        }
+      } catch {}
     })();
   </script>
 </body>
