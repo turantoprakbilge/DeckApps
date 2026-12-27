@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-27T18:30:07Z",
+  "updatedAt": "2026-12-27T18:51:40Z",
   "signingCertSha256": "C9:96:D1:51:67:3F:B9:01:27:1D:2F:F8:3D:DD:F1:87:95:55:2E:86:08:BC:83:11:DF:41:DA:4A:90:88:AA:2A",
   "apps": {
     "navdeck": {
@@ -114,12 +114,12 @@
       "versionCode": 20100,
       "apkUrl": "https://github.com/turantoprakbilge/DeckApps/releases/latest/download/VoyageDeck-v2.1.0-release.apk",
       "apkSha256": "dbccbb5802bbc7b522524f6ad1125616ad88314239d105d9e858d205aa818347",
-      "webVersion": "2.3.0",
+      "webVersion": "2.4.0",
       "webBundleUrl": "https://github.com/turantoprakbilge/DeckApps/releases/latest/download/VoyageDeck-web.zip",
-      "webBundleSha256": "b2e3088420596d79e444675114da3bd457c9be8792a5be2f17233ec223ee2eb2",
+      "webBundleSha256": "a565b260abcd0f94cd35c53121bf5dddf4b114b13a8b952d8a86401f1aabd744",
       "minNativeVersionCode": 20100,
       "releaseUrl": "https://github.com/turantoprakbilge/DeckApps/releases/latest",
-      "notes": "Çoklu canlı API (Kiwi OW+RT, Google Flights, Ryanair, Google Hotels ds:0 gerçek puan, Apart/Airbnb), modüler Uçuş/Otel/Araç seçimi, mevsimsel hava arşivi + resmi tatiller + konser/etkinlikler + yerel ipuçları, 5 karmaşık senaryo ve mobil parite doğrulaması."
+      "notes": "Kapsamlı Android düzeltme paketi: canlı Gemini Search Grounding düzeltmesi, WebView köprü hız/bellek koruması, Google Hotels sıralı çekim + tekrar deneme, Android geri tuşu yığını, StatusBar tema uyumu, OTA sonrası safe-area koruması, gerçek AI günlük rota, dosya ekleme, ölü masaüstü butonlarının mobil karşılıkları ve 12 uçtan uca Android standalone E2E doğrulaması."
     }
   },
   "macosDesktopApps": {
