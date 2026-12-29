@@ -38,6 +38,9 @@
 
     <h2>5. Data Deletion &amp; Contact</h2>
     <p>You can clear all stored data at any time via Android App Settings (Clear Storage) or by uninstalling the app. For privacy questions, contact the developer via <a href="https://github.com/turantoprakbilge/DeckApps/issues">GitHub Issues</a>.</p>
+  
+    <h2>Optional Google Sign-In &amp; Cloud Sync</h2>
+    <p>Signing in with Google is optional. When enabled, authentication via <code>deck-ai-vault.turantoprakbilge.workers.dev</code> uses only non-sensitive identity scopes (<code>openid</code>, <code>email</code>, <code>profile</code>) to isolate your app data per verified Google account ID in Cloudflare KV and mirror backups to the developer-operated <code>DeckApps Cloud Storage</code> folder in Google Drive. Passwords, bank credentials, API keys, and OAuth tokens are automatically stripped before upload. Developer-only AI keys and bank sync credentials remain locked exclusively to the developer's owner account. See the full <a href="./index.html">DeckApps Suite Privacy Policy</a> for deletion and control options.</p>
   </main>
 </body>
 </html>
