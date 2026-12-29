@@ -1,16 +1,16 @@
 {
-  "updatedAt": "2026-12-29T17:07:43Z",
+  "updatedAt": "2026-12-29T17:15:55Z",
   "signingCertSha256": "C9:96:D1:51:67:3F:B9:01:27:1D:2F:F8:3D:DD:F1:87:95:55:2E:86:08:BC:83:11:DF:41:DA:4A:90:88:AA:2A",
   "apps": {
     "navdeck": {
       "name": "NavDeck",
       "packageId": "com.turantoprak.navdeck",
-      "version": "2.5.3",
-      "versionCode": 20503,
-      "apkUrl": "https://github.com/turantoprakbilge/DeckApps/releases/latest/download/NavDeck-v2.5.3-release.apk",
-      "apkSha256": "e5e13c45b26d39d4ad4d7286c0fba1b0d79382e196db9cd33fafb32a7cd6ab28",
+      "version": "2.5.4",
+      "versionCode": 20504,
+      "apkUrl": "https://github.com/turantoprakbilge/DeckApps/releases/latest/download/NavDeck-v2.5.4-release.apk",
+      "apkSha256": "2c4c4080ff05cde540a6aaa3f93131b93fb315763513f56074d2f87d5bb62f94",
       "releaseUrl": "https://github.com/turantoprakbilge/DeckApps/releases/latest",
-      "notes": "5-Agent uctan uca E2E QA + gorsel screenshot dogrulamasi: tum 13 uygulama bug fixleri, UI/mobil duzeltmeleri ve guvenlik/senkron iyilestirmeleri."
+      "notes": "Live Gemini API balance auto-refresh (20s foreground/dialog polling, batch pending flush, smart USD formatting)"
     },
     "careerdeck": {
       "name": "CareerDeck",
@@ -124,12 +124,12 @@
     "deckapps": {
       "name": "DeckApps",
       "packageId": "com.turantoprak.deckapps",
-      "version": "1.3.1",
-      "versionCode": 10301,
-      "apkUrl": "https://github.com/turantoprakbilge/DeckApps/releases/latest/download/DeckApps-v1.3.1-release.apk",
-      "apkSha256": "cb481eaf510eef13f4dd2ed7c6262f2939abaab12f3c7c7e03e9a55eda9bcf28",
+      "version": "1.3.2",
+      "versionCode": 10302,
+      "apkUrl": "https://github.com/turantoprakbilge/DeckApps/releases/latest/download/DeckApps-v1.3.2-release.apk",
+      "apkSha256": "1bd31faf7abbcd8860b1cf5c5d12890ad29924eb6bb3d5bdb9aa3633f3ae0589",
       "releaseUrl": "https://github.com/turantoprakbilge/DeckApps/releases/latest",
-      "notes": "5-Agent uctan uca E2E QA + gorsel screenshot dogrulamasi: tum 13 uygulama bug fixleri, UI/mobil duzeltmeleri ve guvenlik/senkron iyilestirmeleri."
+      "notes": "Live Gemini API balance auto-refresh (20s foreground/dialog polling, batch pending flush, smart USD formatting)"
     },
     "findeck": {
       "name": "FinDeck",
