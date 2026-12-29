@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-29T18:52:03Z",
+  "updatedAt": "2026-12-29T18:53:26Z",
   "signingCertSha256": "C9:96:D1:51:67:3F:B9:01:27:1D:2F:F8:3D:DD:F1:87:95:55:2E:86:08:BC:83:11:DF:41:DA:4A:90:88:AA:2A",
   "apps": {
     "navdeck": {
@@ -20,16 +20,16 @@
       "apkUrl": "https://github.com/turantoprakbilge/DeckApps/releases/latest/download/CareerDeck-v1.7.0-release.apk",
       "apkSha256": "0c0d03e6ac35b30663cd6ca7eeeb77bf1801589c17576374b71ccffa8d3503d5",
       "releaseUrl": "https://github.com/turantoprakbilge/DeckApps/releases/latest",
-      "notes": "Multi-user Google Sign-In + isolated per-account cloud sync (Cloudflare KV + central Google Drive 'DeckApps Cloud Storage' backup) across all 9 Deck Series apps. Owner-only AI key, FinDeck PSD2 & quota ledger remain strictly locked.",
+      "notes": "Non-blocking docked AI side/bottom panes (zero blur, zero scrim) with live screen context.",
       "mac": {
         "version": "1.2.0",
         "arm64DmgUrl": "https://github.com/turantoprakbilge/DeckApps/releases/latest/download/CareerDeck-v1.2.0-mac-arm64.dmg",
         "x64DmgUrl": "https://github.com/turantoprakbilge/DeckApps/releases/latest/download/CareerDeck-v1.2.0-mac-x64.dmg"
       },
       "minNativeVersionCode": 10700,
-      "webVersion": "1.7.0",
+      "webVersion": "1.7.1",
       "webBundleUrl": "https://github.com/turantoprakbilge/DeckApps/releases/latest/download/CareerDeck-web.zip",
-      "webBundleSha256": "6c2fca22e70fe391fc36c283847544e0505ca597a6a17a865c6f2f25f03d1897"
+      "webBundleSha256": "98a78586391caaefe6a22793052c1289b19ce1201434102ae6161084769f5e54"
     },
     "deutschdeck": {
       "name": "DeutschDeck",
@@ -39,16 +39,16 @@
       "apkUrl": "https://github.com/turantoprakbilge/DeckApps/releases/latest/download/DeutschDeck-v1.7.0-release.apk",
       "apkSha256": "d977d839a244eb4c01162a5d0c6c7c86d8f058dfdc1861fbf511990f445ed153",
       "releaseUrl": "https://github.com/turantoprakbilge/DeckApps/releases/latest",
-      "notes": "Multi-user Google Sign-In + isolated per-account cloud sync (Cloudflare KV + central Google Drive 'DeckApps Cloud Storage' backup) across all 9 Deck Series apps. Owner-only AI key, FinDeck PSD2 & quota ledger remain strictly locked.",
+      "notes": "Non-blocking docked AI side/bottom panes (zero blur, zero scrim) with live screen context.",
       "mac": {
         "version": "1.2.0",
         "arm64DmgUrl": "https://github.com/turantoprakbilge/DeckApps/releases/latest/download/DeutschDeck-v1.2.0-mac-arm64.dmg",
         "x64DmgUrl": "https://github.com/turantoprakbilge/DeckApps/releases/latest/download/DeutschDeck-v1.2.0-mac-x64.dmg"
       },
       "minNativeVersionCode": 10700,
-      "webVersion": "1.7.0",
+      "webVersion": "1.7.1",
       "webBundleUrl": "https://github.com/turantoprakbilge/DeckApps/releases/latest/download/DeutschDeck-web.zip",
-      "webBundleSha256": "bd6530faf789e144c1ec4ea8d6e5ed26364b23f24f3f83c2f791fc6735c7d34d"
+      "webBundleSha256": "e86b3e3c8d816608e0ebf851c223c77386dc20f66fbca74548c6dee7703cc689"
     },
     "schnappdeck": {
       "name": "SchnappDeck",
@@ -58,16 +58,16 @@
       "apkUrl": "https://github.com/turantoprakbilge/DeckApps/releases/latest/download/SchnappDeck-v1.8.0-release.apk",
       "apkSha256": "649fda9f8fe2d2b839ad357bd420ad7abae76dc7262bd5eadb76d1a9d6aafc45",
       "releaseUrl": "https://github.com/turantoprakbilge/DeckApps/releases/latest",
-      "notes": "Multi-user Google Sign-In + isolated per-account cloud sync (Cloudflare KV + central Google Drive 'DeckApps Cloud Storage' backup) across all 9 Deck Series apps. Owner-only AI key, FinDeck PSD2 & quota ledger remain strictly locked.",
+      "notes": "Non-blocking docked AI side/bottom panes (zero blur, zero scrim) with live screen context.",
       "mac": {
         "version": "1.4.0",
         "arm64DmgUrl": "https://github.com/turantoprakbilge/DeckApps/releases/latest/download/SchnappDeck-v1.4.0-mac-arm64.dmg",
         "x64DmgUrl": "https://github.com/turantoprakbilge/DeckApps/releases/latest/download/SchnappDeck-v1.4.0-mac-x64.dmg"
       },
       "minNativeVersionCode": 10800,
-      "webVersion": "1.8.0",
+      "webVersion": "1.8.1",
       "webBundleUrl": "https://github.com/turantoprakbilge/DeckApps/releases/latest/download/SchnappDeck-web.zip",
-      "webBundleSha256": "77b8d644172908e4381f2026d601c47bd274bf8be266f8fed57b0e6e2a98f6a4"
+      "webBundleSha256": "f459d29f292ae9192690c61daa7a19c6d26ff0a334b19c86784c5485541c892a"
     },
     "signaldeck": {
       "name": "SignalDeck",
@@ -77,16 +77,16 @@
       "apkUrl": "https://github.com/turantoprakbilge/DeckApps/releases/latest/download/SignalDeck-v1.5.0-release.apk",
       "apkSha256": "3bd0ae4afdf1a5eaa0f7535a0600c5e3647091602f58ea85fa179c6e9fdd5b7d",
       "releaseUrl": "https://github.com/turantoprakbilge/DeckApps/releases/latest",
-      "notes": "Multi-user Google Sign-In + isolated per-account cloud sync (Cloudflare KV + central Google Drive 'DeckApps Cloud Storage' backup) across all 9 Deck Series apps. Owner-only AI key, FinDeck PSD2 & quota ledger remain strictly locked.",
+      "notes": "Non-blocking docked AI side/bottom panes (zero blur, zero scrim) with live screen context.",
       "mac": {
         "version": "1.2.0",
         "arm64DmgUrl": "https://github.com/turantoprakbilge/DeckApps/releases/latest/download/SignalDeck-v1.2.0-mac-arm64.dmg",
         "x64DmgUrl": "https://github.com/turantoprakbilge/DeckApps/releases/latest/download/SignalDeck-v1.2.0-mac-x64.dmg"
       },
       "minNativeVersionCode": 10500,
-      "webVersion": "1.5.0",
+      "webVersion": "1.5.1",
       "webBundleUrl": "https://github.com/turantoprakbilge/DeckApps/releases/latest/download/SignalDeck-web.zip",
-      "webBundleSha256": "4bf1b863f6bb996aad065fc43f7b09bfa95da346ffb327afb189f2a8b17011b5"
+      "webBundleSha256": "e23e1c58187bb8517e3b283357071e0adb9aa87749661e6c469c2349f808d0aa"
     },
     "vitaldeck": {
       "name": "VitalDeck",
@@ -96,16 +96,16 @@
       "apkUrl": "https://github.com/turantoprakbilge/DeckApps/releases/latest/download/VitalDeck-v1.8.0-release.apk",
       "apkSha256": "130458bd2ef065b44b7f5668e1359c783a27a4986eeabb87fc699bec1bd4b929",
       "releaseUrl": "https://github.com/turantoprakbilge/DeckApps/releases/latest",
-      "notes": "Multi-user Google Sign-In + isolated per-account cloud sync (Cloudflare KV + central Google Drive 'DeckApps Cloud Storage' backup) across all 9 Deck Series apps. Owner-only AI key, FinDeck PSD2 & quota ledger remain strictly locked.",
+      "notes": "Non-blocking docked AI side/bottom panes (zero blur, zero scrim) with live screen context.",
       "mac": {
         "version": "1.4.0",
         "arm64DmgUrl": "https://github.com/turantoprakbilge/DeckApps/releases/latest/download/VitalDeck-v1.4.0-mac-arm64.dmg",
         "x64DmgUrl": "https://github.com/turantoprakbilge/DeckApps/releases/latest/download/VitalDeck-v1.4.0-mac-x64.dmg"
       },
       "minNativeVersionCode": 10800,
-      "webVersion": "1.8.0",
+      "webVersion": "1.8.1",
       "webBundleUrl": "https://github.com/turantoprakbilge/DeckApps/releases/latest/download/VitalDeck-web.zip",
-      "webBundleSha256": "320753c5c2b95d0b76c897e278fea54521a0af8875ee260d3242475f981398b2"
+      "webBundleSha256": "26edf199a703e67712a885cdcd6b696e4847a3d27b676a5a699522885a72b1c2"
     },
     "voyagedeck": {
       "name": "VoyageDeck",
@@ -115,11 +115,11 @@
       "apkUrl": "https://github.com/turantoprakbilge/DeckApps/releases/latest/download/VoyageDeck-v2.8.0-release.apk",
       "apkSha256": "8f6a7540f3f05db1c2da4c1ed30d409cd2bb10df854a7de3acc2961d4577b201",
       "releaseUrl": "https://github.com/turantoprakbilge/DeckApps/releases/latest",
-      "notes": "Multi-user Google Sign-In + isolated per-account cloud sync (Cloudflare KV + central Google Drive 'DeckApps Cloud Storage' backup) across all 9 Deck Series apps. Owner-only AI key, FinDeck PSD2 & quota ledger remain strictly locked.",
+      "notes": "Non-blocking docked AI side/bottom panes (zero blur, zero scrim) with live screen context.",
       "minNativeVersionCode": 20800,
-      "webVersion": "2.8.0",
+      "webVersion": "2.8.1",
       "webBundleUrl": "https://github.com/turantoprakbilge/DeckApps/releases/latest/download/VoyageDeck-web.zip",
-      "webBundleSha256": "59c726273f042ecac4ec7aa1c4a4f9a1e89bfcc317f4b39157fcaa3857517c7b"
+      "webBundleSha256": "ed99e501acd94ac789962b6245fcbc5ea9219051c5745ea1c270319a06e64199"
     },
     "deckapps": {
       "name": "DeckApps",
@@ -139,11 +139,11 @@
       "apkUrl": "https://github.com/turantoprakbilge/DeckApps/releases/latest/download/FinDeck-v1.3.0-release.apk",
       "apkSha256": "feff0993657078c0e79e4961ea8d29524f552866f1d398ed5d829302938bda73",
       "releaseUrl": "https://github.com/turantoprakbilge/DeckApps/releases/latest",
-      "notes": "Multi-user Google Sign-In + isolated per-account cloud sync (Cloudflare KV + central Google Drive 'DeckApps Cloud Storage' backup) across all 9 Deck Series apps. Owner-only AI key, FinDeck PSD2 & quota ledger remain strictly locked.",
+      "notes": "Non-blocking docked AI side/bottom panes (zero blur, zero scrim) with live screen context.",
       "minNativeVersionCode": 10300,
-      "webVersion": "1.3.0",
+      "webVersion": "1.3.1",
       "webBundleUrl": "https://github.com/turantoprakbilge/DeckApps/releases/latest/download/FinDeck-web.zip",
-      "webBundleSha256": "39b46d53a6dab42a57ba97c5a8b2d8988c26e3183457283e13eb9dcfeb572970"
+      "webBundleSha256": "d7f69c0f2f752e991deda85cfce22c37bf2ec6ba680050fe23997ee367c67ea8"
     }
   },
   "macosDesktopApps": {
