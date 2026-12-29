@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-29T01:17:33Z",
+  "updatedAt": "2026-12-29T02:14:37Z",
   "signingCertSha256": "C9:96:D1:51:67:3F:B9:01:27:1D:2F:F8:3D:DD:F1:87:95:55:2E:86:08:BC:83:11:DF:41:DA:4A:90:88:AA:2A",
   "apps": {
     "navdeck": {
@@ -134,16 +134,16 @@
     "findeck": {
       "name": "FinDeck",
       "packageId": "com.turantoprak.findeck",
-      "version": "1.0.0",
-      "versionCode": 10000,
-      "apkUrl": "https://github.com/turantoprakbilge/DeckApps/releases/latest/download/FinDeck-v1.0.0-release.apk",
-      "apkSha256": "80d35772c6cc13a504766e041e61fa1f0bfeadbf60b3e13da63e5d9555ca9261",
+      "version": "1.1.0",
+      "versionCode": 10100,
+      "apkUrl": "https://github.com/turantoprakbilge/DeckApps/releases/latest/download/FinDeck-v1.1.0-release.apk",
+      "apkSha256": "f658c665dce8f20971216a03b71ec6f5a1c19e5a6e8c5802482cd9b78b4d786b",
       "releaseUrl": "https://github.com/turantoprakbilge/DeckApps/releases/latest",
-      "notes": "Mobil UI gorsel (screenshot) QA duzeltmeleri: CareerDeck toast & sekme sigdirma, VoyageDeck toast/hint-pill boslugu, FinDeck tek satir ticker + FinDeck Android v1.0.0.",
+      "notes": "FinDeck Mobil v1.1.0: Canli Enable Banking PSD2 banka senkronizasyonu (N26 & Revolut), Android DeckSecureVault otomatik AI kilidi acma, canli Gemini AI Copilot & CFO Briefing, Life sekmesi ve 1-tik Google Vault girisi.",
       "minNativeVersionCode": 10000,
-      "webVersion": "1.0.0",
+      "webVersion": "1.1.0",
       "webBundleUrl": "https://github.com/turantoprakbilge/DeckApps/releases/latest/download/FinDeck-web.zip",
-      "webBundleSha256": "c3e22b6a94d0e6e0284a69431f61be237f18389f4e16aa380193e555b61f6310"
+      "webBundleSha256": "0cb0f0a9a682299b324377e4164b803902460e326b2dc88293a8d5822b9eddbc"
     }
   },
   "macosDesktopApps": {
