@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-29T01:10:55Z",
+  "updatedAt": "2026-12-29T01:17:33Z",
   "signingCertSha256": "C9:96:D1:51:67:3F:B9:01:27:1D:2F:F8:3D:DD:F1:87:95:55:2E:86:08:BC:83:11:DF:41:DA:4A:90:88:AA:2A",
   "apps": {
     "navdeck": {
@@ -18,9 +18,9 @@
       "version": "1.5.1",
       "versionCode": 10501,
       "apkUrl": "https://github.com/turantoprakbilge/DeckApps/releases/latest/download/CareerDeck-v1.5.1-release.apk",
-      "apkSha256": "0adf7d53579e7aec5465d6540b33eb8a7f880b7a8dcc9eb4ba993d59fe7f92a6",
+      "apkSha256": "09de5ba37176c16abe6be5c416ece6819a1caa9f234ec88544fa42a88fe90582",
       "releaseUrl": "https://github.com/turantoprakbilge/DeckApps/releases/latest",
-      "notes": "Mobil UI overlap duzeltmeleri (tum 8 uygulama: safe-area, bottom-nav, header, popover/FAB) + FinDeck Android v1.0.0 ilk mobil yayini.",
+      "notes": "Mobil UI gorsel (screenshot) QA duzeltmeleri: CareerDeck toast & sekme sigdirma, VoyageDeck toast/hint-pill boslugu, FinDeck tek satir ticker + FinDeck Android v1.0.0.",
       "mac": {
         "version": "1.2.0",
         "arm64DmgUrl": "https://github.com/turantoprakbilge/DeckApps/releases/latest/download/CareerDeck-v1.2.0-mac-arm64.dmg",
@@ -29,7 +29,7 @@
       "minNativeVersionCode": 10301,
       "webVersion": "1.5.1",
       "webBundleUrl": "https://github.com/turantoprakbilge/DeckApps/releases/latest/download/CareerDeck-web.zip",
-      "webBundleSha256": "13f73d049a7d994652547f2c5609ffccbad49165676463fb368ad47e293ce5c6"
+      "webBundleSha256": "23b2f43322b09e3835cbb6ca3284c12cefafddcc2ac3cc326deda762f0c536e9"
     },
     "deutschdeck": {
       "name": "DeutschDeck",
@@ -113,13 +113,13 @@
       "version": "2.7.1",
       "versionCode": 20701,
       "apkUrl": "https://github.com/turantoprakbilge/DeckApps/releases/latest/download/VoyageDeck-v2.7.1-release.apk",
-      "apkSha256": "b384b813a800006a4ffb70e787de3d0d0aa7ac162843f0d16d66ec35a2c3b327",
+      "apkSha256": "5a865da5adac9176c5869c977f6c0421ea7dc107fd1354fbed3f956646842902",
       "releaseUrl": "https://github.com/turantoprakbilge/DeckApps/releases/latest",
-      "notes": "Mobil UI overlap duzeltmeleri (tum 8 uygulama: safe-area, bottom-nav, header, popover/FAB) + FinDeck Android v1.0.0 ilk mobil yayini.",
+      "notes": "Mobil UI gorsel (screenshot) QA duzeltmeleri: CareerDeck toast & sekme sigdirma, VoyageDeck toast/hint-pill boslugu, FinDeck tek satir ticker + FinDeck Android v1.0.0.",
       "minNativeVersionCode": 20401,
       "webVersion": "2.7.1",
       "webBundleUrl": "https://github.com/turantoprakbilge/DeckApps/releases/latest/download/VoyageDeck-web.zip",
-      "webBundleSha256": "a6bccfdc55bf01d4c02d7c659e52b3bd32cd200d31b725faf10a03411055e753"
+      "webBundleSha256": "9dfc5df192095d7a6af83b9aaa07655f035ae18f20ab53ed3e70ee9dab9ec6f6"
     },
     "deckapps": {
       "name": "DeckApps",
@@ -137,13 +137,13 @@
       "version": "1.0.0",
       "versionCode": 10000,
       "apkUrl": "https://github.com/turantoprakbilge/DeckApps/releases/latest/download/FinDeck-v1.0.0-release.apk",
-      "apkSha256": "40752bbd44490a026fc886b45ba3b944b66cb088f3ff31dce35a43ca688f027a",
+      "apkSha256": "80d35772c6cc13a504766e041e61fa1f0bfeadbf60b3e13da63e5d9555ca9261",
       "releaseUrl": "https://github.com/turantoprakbilge/DeckApps/releases/latest",
-      "notes": "Mobil UI overlap duzeltmeleri (tum 8 uygulama: safe-area, bottom-nav, header, popover/FAB) + FinDeck Android v1.0.0 ilk mobil yayini.",
+      "notes": "Mobil UI gorsel (screenshot) QA duzeltmeleri: CareerDeck toast & sekme sigdirma, VoyageDeck toast/hint-pill boslugu, FinDeck tek satir ticker + FinDeck Android v1.0.0.",
       "minNativeVersionCode": 10000,
       "webVersion": "1.0.0",
       "webBundleUrl": "https://github.com/turantoprakbilge/DeckApps/releases/latest/download/FinDeck-web.zip",
-      "webBundleSha256": "1e48ab6ab5ee0aa8c085cbc7e8f0ca7af32f7e944e2913cbf8018115098b8860"
+      "webBundleSha256": "c3e22b6a94d0e6e0284a69431f61be237f18389f4e16aa380193e555b61f6310"
     }
   },
   "macosDesktopApps": {
