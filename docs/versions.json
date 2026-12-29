@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-29T03:30:10Z",
+  "updatedAt": "2026-12-29T11:02:12Z",
   "signingCertSha256": "C9:96:D1:51:67:3F:B9:01:27:1D:2F:F8:3D:DD:F1:87:95:55:2E:86:08:BC:83:11:DF:41:DA:4A:90:88:AA:2A",
   "apps": {
     "navdeck": {
@@ -39,16 +39,16 @@
       "apkUrl": "https://github.com/turantoprakbilge/DeckApps/releases/latest/download/DeutschDeck-v1.4.2-release.apk",
       "apkSha256": "3d3faade2b011545a7d471e213d6437a6bedbb463869b1eead0ed1620387bc91",
       "releaseUrl": "https://github.com/turantoprakbilge/DeckApps/releases/latest",
-      "notes": "AI Tutor kaydirma/tablo kirpilma duzeltmesi + tum soru tipleri icin 364 ogrenme gorseli (sinav sadakati korunarak) + Masaustu & Android arayuz optimizasyonu (v1.4.2 Gemini Kota senkronu dahil).",
+      "notes": "DeutschDeck v1.6.0: Bilimsel telc B1 Hazirlik KPI'lari (Bayesian + cift %60 gecme olasiligi + ROI) ve 130 hazir Gemini 3.8 TTS dinleme sesi (sifir bekleme).",
       "mac": {
         "version": "1.2.0",
         "arm64DmgUrl": "https://github.com/turantoprakbilge/DeckApps/releases/latest/download/DeutschDeck-v1.2.0-mac-arm64.dmg",
         "x64DmgUrl": "https://github.com/turantoprakbilge/DeckApps/releases/latest/download/DeutschDeck-v1.2.0-mac-x64.dmg"
       },
       "minNativeVersionCode": 10301,
-      "webVersion": "1.5.0",
+      "webVersion": "1.6.0",
       "webBundleUrl": "https://github.com/turantoprakbilge/DeckApps/releases/latest/download/DeutschDeck-web.zip",
-      "webBundleSha256": "72ecac168f3084351b38aa3bf7ba2c94957dca15dd85684cb73fca993f5637c6"
+      "webBundleSha256": "96ec25bad262d4a9675bbcaccb5e257cc52c2f92624106350687806aae91842c"
     },
     "schnappdeck": {
       "name": "SchnappDeck",
