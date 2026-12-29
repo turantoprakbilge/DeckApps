@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Privacy Policy — CareerDeck Companion</title>
+  <meta name="color-scheme" content="light dark" />
+  <style>
+    :root { color-scheme: light dark; --bg: light-dark(#f4efe6, #141311); --surface: light-dark(#fffdf8, #1d1b18); --ink: light-dark(#171512, #f5f1e9); --muted: light-dark(#565047, #b5aea1); --rule: light-dark(rgba(23,21,18,.14), rgba(245,241,233,.14)); --accent: #ff4d1c; }
+    body { margin: 0; font-family: system-ui, -apple-system, "Segoe UI", sans-serif; background: var(--bg); color: var(--ink); line-height: 1.65; }
+    main { max-width: 780px; margin: 32px auto; padding: 28px 24px; background: var(--surface); border: 1px solid var(--rule); border-top: 4px solid var(--accent); border-radius: 10px; }
+    h1, h2 { font-family: Georgia, serif; }
+    .meta { font-family: ui-monospace, Consolas, monospace; font-size: 13px; color: var(--muted); }
+    a { color: var(--accent); }
+    code { font-family: ui-monospace, Consolas, monospace; font-size: 0.92em; }
+  </style>
+</head>
+<body>
+  <main>
+    <p class="meta"><a href="../">← Back to DeckApps</a> · Effective Date: 2026-12-29</p>
+    <h1>Privacy Policy — CareerDeck Companion</h1>
+    <p class="meta">Browser Extension (Manifest V3) · Developer: Turan Toprak Bilge</p>
+
+    <h2>1. Overview</h2>
+    <p><strong>CareerDeck Companion</strong> is a local-only browser companion for the CareerDeck desktop application. We do not operate any developer-owned remote servers, cloud databases, analytics pipelines, or advertising networks. Your data never leaves your computer.</p>
+
+    <h2>2. What Data the Extension Reads</h2>
+    <p>Only on supported job portals, employer career sites, and Gmail when open in your browser, the extension reads visible page information needed for CareerDeck:</p>
+    <ul>
+      <li><strong>Job listings:</strong> visible job titles, company names, locations, short descriptions, and listing URLs on supported job boards.</li>
+      <li><strong>Application email updates:</strong> sender, subject line, date, and short snippet only for job-application-related messages visible in your open Gmail inbox (non-job and promotional messages are skipped).</li>
+      <li><strong>Portal sign-in indicator:</strong> whether a supported career portal tab appears signed in or shows a login prompt. <strong>Passwords, cookies, session tokens, and payment information are never read or stored.</strong></li>
+      <li><strong>1-click autofill:</strong> when you explicitly click "Aktif Formu Doldur" in the extension popup, it fetches your own profile fields from your local CareerDeck desktop app and fills empty matching form inputs on the active tab.</li>
+    </ul>
+
+    <h2>3. How Data Is Stored and Transmitted</h2>
+    <ul>
+      <li><strong>Local desktop transfer only:</strong> collected items are sent strictly over localhost to <code>http://127.0.0.1:3849</code> (your local CareerDeck desktop app running on the same machine).</li>
+      <li><strong>Local browser storage only:</strong> the extension stores last-sync timestamps and item counts locally in browser extension storage (it does <strong>not</strong> use cloud-synced browser storage).</li>
+      <li><strong>Zero remote transmission:</strong> no data is sent to the developer, external APIs, or third-party servers.</li>
+    </ul>
+
+    <h2>4. Data Sharing &amp; Limited Use</h2>
+    <ul>
+      <li>Data is <strong>NOT</strong> sold or transferred to third parties.</li>
+      <li>Data is <strong>NOT</strong> used for advertising, profiling, or purposes unrelated to syncing with your local CareerDeck desktop app.</li>
+      <li>Data is <strong>NOT</strong> used for creditworthiness or lending purposes.</li>
+    </ul>
+
+    <h2>5. Permissions Explained</h2>
+    <ul>
+      <li><strong>Alarms:</strong> checks local desktop connection status every 2 minutes and refreshes supported open job/mail tabs every 10 minutes.</li>
+      <li><strong>Storage:</strong> keeps local sync timestamps and summary counts on your device.</li>
+      <li><strong>Tabs:</strong> checks open tab URLs to match supported job boards, employer portals, and Gmail.</li>
+      <li><strong>Scripting:</strong> reads visible job cards, application email snippets, and login status on supported tabs, and fills empty application fields when triggered from the popup.</li>
+      <li><strong>Active Tab:</strong> allows user-initiated 1-click form autofill on the currently active tab.</li>
+      <li><strong>Site Access (Host Permissions):</strong> scoped strictly to localhost (<code>127.0.0.1:3849</code>), Gmail, and the specific supported job boards and employer career platforms listed in the extension manifest.</li>
+    </ul>
+
+    <h2>6. Data Retention, Deletion &amp; Contact</h2>
+    <p>Uninstalling the extension immediately deletes its local browser storage. Synced entries in your local CareerDeck desktop app can be deleted at any time inside CareerDeck or by removing its local database file. For privacy questions or support, please contact the developer via <a href="https://github.com/turantoprakbilge/DeckApps/issues">GitHub Issues</a> or by email at <a href="mailto:bilgeturantoprak@gmail.com">bilgeturantoprak@gmail.com</a>.</p>
+  </main>
+</body>
+</html>
