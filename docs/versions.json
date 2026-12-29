@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-29T16:55:49Z",
+  "updatedAt": "2026-12-29T16:56:45Z",
   "signingCertSha256": "C9:96:D1:51:67:3F:B9:01:27:1D:2F:F8:3D:DD:F1:87:95:55:2E:86:08:BC:83:11:DF:41:DA:4A:90:88:AA:2A",
   "apps": {
     "navdeck": {
@@ -39,16 +39,16 @@
       "apkUrl": "https://github.com/turantoprakbilge/DeckApps/releases/latest/download/DeutschDeck-v1.6.1-release.apk",
       "apkSha256": "e6d63df8fb8b55d9ea399d7725920a9ee5d6b8b7c6c671666821ee0287929dfd",
       "releaseUrl": "https://github.com/turantoprakbilge/DeckApps/releases/latest",
-      "notes": "Mobil kaydirma & AI sohbet performans duzeltmeleri: backdrop-filter blur/mask kaldirildi, SchnappDeck content-visibility + ticker duraklatma, FinDeck fixed-bg duzeltildi, tum 7 uygulamada AI chat flex-shrink/min-height/touch-action ve klavye scroll duzeltmeleri.",
+      "notes": "v1.6.3: Latest avatar & speaking studio updates (AvatarStage, SpeakingStudio, wav2arkit client/bridge).",
       "mac": {
         "version": "1.2.0",
         "arm64DmgUrl": "https://github.com/turantoprakbilge/DeckApps/releases/latest/download/DeutschDeck-v1.2.0-mac-arm64.dmg",
         "x64DmgUrl": "https://github.com/turantoprakbilge/DeckApps/releases/latest/download/DeutschDeck-v1.2.0-mac-x64.dmg"
       },
       "minNativeVersionCode": 10301,
-      "webVersion": "1.6.2",
+      "webVersion": "1.6.3",
       "webBundleUrl": "https://github.com/turantoprakbilge/DeckApps/releases/latest/download/DeutschDeck-web.zip",
-      "webBundleSha256": "6487e712e8240efdc3f57128171d104fbc55fe676617b2440be36aaffedbe13b"
+      "webBundleSha256": "12286eb1cdb6176a187617fe8564b68922204db9ea77fc6c57183199a70c4844"
     },
     "schnappdeck": {
       "name": "SchnappDeck",
