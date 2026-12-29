@@ -1,149 +1,149 @@
 {
-  "updatedAt": "2026-12-29T11:02:12Z",
+  "updatedAt": "2026-12-29T11:18:30Z",
   "signingCertSha256": "C9:96:D1:51:67:3F:B9:01:27:1D:2F:F8:3D:DD:F1:87:95:55:2E:86:08:BC:83:11:DF:41:DA:4A:90:88:AA:2A",
   "apps": {
     "navdeck": {
       "name": "NavDeck",
       "packageId": "com.turantoprak.navdeck",
-      "version": "2.5.2",
-      "versionCode": 20502,
-      "apkUrl": "https://github.com/turantoprakbilge/DeckApps/releases/latest/download/NavDeck-v2.5.2-release.apk",
-      "apkSha256": "8eb79849cb3dd3770adcccd9ddfdbbe49f39658b978d9e9e2c11e3620f86a4a6",
+      "version": "2.5.3",
+      "versionCode": 20503,
+      "apkUrl": "https://github.com/turantoprakbilge/DeckApps/releases/latest/download/NavDeck-v2.5.3-release.apk",
+      "apkSha256": "e5e13c45b26d39d4ad4d7286c0fba1b0d79382e196db9cd33fafb32a7cd6ab28",
       "releaseUrl": "https://github.com/turantoprakbilge/DeckApps/releases/latest",
-      "notes": "Canli bulut Gemini API Kota & Kredi senkronu (Desktop + Android ortak $40/ay AI Ultra takibi + gercek Gemini 4/TTS fiyatlandirma)"
+      "notes": "5-Agent uctan uca E2E QA + gorsel screenshot dogrulamasi: tum 13 uygulama bug fixleri, UI/mobil duzeltmeleri ve guvenlik/senkron iyilestirmeleri."
     },
     "careerdeck": {
       "name": "CareerDeck",
       "packageId": "com.turantoprak.careerdeck",
-      "version": "1.5.2",
-      "versionCode": 10502,
-      "apkUrl": "https://github.com/turantoprakbilge/DeckApps/releases/latest/download/CareerDeck-v1.5.2-release.apk",
-      "apkSha256": "3918ea5a39ce6ef8a00af8ba0d1af6ea28ca9e2f0e778deca7d92eb965b9c35c",
+      "version": "1.5.3",
+      "versionCode": 10503,
+      "apkUrl": "https://github.com/turantoprakbilge/DeckApps/releases/latest/download/CareerDeck-v1.5.3-release.apk",
+      "apkSha256": "9761639fdaad40acc35fd533e64cc1b5c426a7b7cf2c468b5fe0ba45dd63b794",
       "releaseUrl": "https://github.com/turantoprakbilge/DeckApps/releases/latest",
-      "notes": "Canli bulut Gemini API Kota & Kredi senkronu (Desktop + Android ortak $40/ay AI Ultra takibi + gercek Gemini 4/TTS fiyatlandirma)",
+      "notes": "5-Agent uctan uca E2E QA + gorsel screenshot dogrulamasi: tum 13 uygulama bug fixleri, UI/mobil duzeltmeleri ve guvenlik/senkron iyilestirmeleri.",
       "mac": {
         "version": "1.2.0",
         "arm64DmgUrl": "https://github.com/turantoprakbilge/DeckApps/releases/latest/download/CareerDeck-v1.2.0-mac-arm64.dmg",
         "x64DmgUrl": "https://github.com/turantoprakbilge/DeckApps/releases/latest/download/CareerDeck-v1.2.0-mac-x64.dmg"
       },
       "minNativeVersionCode": 10301,
-      "webVersion": "1.5.2",
+      "webVersion": "1.5.3",
       "webBundleUrl": "https://github.com/turantoprakbilge/DeckApps/releases/latest/download/CareerDeck-web.zip",
-      "webBundleSha256": "a56b86a9b943b862bf66b239922c326a6ba2d0c1927584ff411fb442faaa4663"
+      "webBundleSha256": "5cb993823c1404147553549ee026e972cd92bfa5859082264667ccc0f9e6a42b"
     },
     "deutschdeck": {
       "name": "DeutschDeck",
       "packageId": "com.turantoprak.deutschdeck",
-      "version": "1.4.2",
-      "versionCode": 10402,
-      "apkUrl": "https://github.com/turantoprakbilge/DeckApps/releases/latest/download/DeutschDeck-v1.4.2-release.apk",
-      "apkSha256": "3d3faade2b011545a7d471e213d6437a6bedbb463869b1eead0ed1620387bc91",
+      "version": "1.6.1",
+      "versionCode": 10601,
+      "apkUrl": "https://github.com/turantoprakbilge/DeckApps/releases/latest/download/DeutschDeck-v1.6.1-release.apk",
+      "apkSha256": "e6d63df8fb8b55d9ea399d7725920a9ee5d6b8b7c6c671666821ee0287929dfd",
       "releaseUrl": "https://github.com/turantoprakbilge/DeckApps/releases/latest",
-      "notes": "DeutschDeck v1.6.0: Bilimsel telc B1 Hazirlik KPI'lari (Bayesian + cift %60 gecme olasiligi + ROI) ve 130 hazir Gemini 3.8 TTS dinleme sesi (sifir bekleme).",
+      "notes": "5-Agent uctan uca E2E QA + gorsel screenshot dogrulamasi: tum 13 uygulama bug fixleri, UI/mobil duzeltmeleri ve guvenlik/senkron iyilestirmeleri.",
       "mac": {
         "version": "1.2.0",
         "arm64DmgUrl": "https://github.com/turantoprakbilge/DeckApps/releases/latest/download/DeutschDeck-v1.2.0-mac-arm64.dmg",
         "x64DmgUrl": "https://github.com/turantoprakbilge/DeckApps/releases/latest/download/DeutschDeck-v1.2.0-mac-x64.dmg"
       },
       "minNativeVersionCode": 10301,
-      "webVersion": "1.6.0",
+      "webVersion": "1.6.1",
       "webBundleUrl": "https://github.com/turantoprakbilge/DeckApps/releases/latest/download/DeutschDeck-web.zip",
-      "webBundleSha256": "96ec25bad262d4a9675bbcaccb5e257cc52c2f92624106350687806aae91842c"
+      "webBundleSha256": "38c782dfeeced8c4891751bdf4c5f4de059e159d1ef2a35c2b03083df213c81e"
     },
     "schnappdeck": {
       "name": "SchnappDeck",
       "packageId": "com.turantoprak.schnappdeck",
-      "version": "1.7.2",
-      "versionCode": 10702,
-      "apkUrl": "https://github.com/turantoprakbilge/DeckApps/releases/latest/download/SchnappDeck-v1.7.2-release.apk",
-      "apkSha256": "b1a47cf85770f62aac432a6c6c42362813a45c80126da173a3a861bd92683837",
+      "version": "1.7.3",
+      "versionCode": 10703,
+      "apkUrl": "https://github.com/turantoprakbilge/DeckApps/releases/latest/download/SchnappDeck-v1.7.3-release.apk",
+      "apkSha256": "3bf77f1b777358d28f7acbd2f3c054410e1169ed9a5c7ecaef0d1964aba4fa47",
       "releaseUrl": "https://github.com/turantoprakbilge/DeckApps/releases/latest",
-      "notes": "Canli bulut Gemini API Kota & Kredi senkronu (Desktop + Android ortak $40/ay AI Ultra takibi + gercek Gemini 4/TTS fiyatlandirma)",
+      "notes": "5-Agent uctan uca E2E QA + gorsel screenshot dogrulamasi: tum 13 uygulama bug fixleri, UI/mobil duzeltmeleri ve guvenlik/senkron iyilestirmeleri.",
       "mac": {
         "version": "1.4.0",
         "arm64DmgUrl": "https://github.com/turantoprakbilge/DeckApps/releases/latest/download/SchnappDeck-v1.4.0-mac-arm64.dmg",
         "x64DmgUrl": "https://github.com/turantoprakbilge/DeckApps/releases/latest/download/SchnappDeck-v1.4.0-mac-x64.dmg"
       },
       "minNativeVersionCode": 10501,
-      "webVersion": "1.7.2",
+      "webVersion": "1.7.3",
       "webBundleUrl": "https://github.com/turantoprakbilge/DeckApps/releases/latest/download/SchnappDeck-web.zip",
-      "webBundleSha256": "1941c0b13e16cd62ea7eaa4a9fd76d1f27f4baca1c6ce476bfffb1c72e47deeb"
+      "webBundleSha256": "7930dc6867f561692aed8f59684fb36fa59d45b166383dec28f27b17032e7b76"
     },
     "signaldeck": {
       "name": "SignalDeck",
       "packageId": "com.turantoprak.signaldeck",
-      "version": "1.4.2",
-      "versionCode": 10402,
-      "apkUrl": "https://github.com/turantoprakbilge/DeckApps/releases/latest/download/SignalDeck-v1.4.2-release.apk",
-      "apkSha256": "643e0958a85c7f4de73b30ccbc258e0e639cac9e49a3b556ce4d5f8360054d13",
+      "version": "1.4.3",
+      "versionCode": 10403,
+      "apkUrl": "https://github.com/turantoprakbilge/DeckApps/releases/latest/download/SignalDeck-v1.4.3-release.apk",
+      "apkSha256": "5b31212f69fc9657e02342736c08376c3979d399e0baec9ab6cbeaa6ae699cf7",
       "releaseUrl": "https://github.com/turantoprakbilge/DeckApps/releases/latest",
-      "notes": "Canli bulut Gemini API Kota & Kredi senkronu (Desktop + Android ortak $40/ay AI Ultra takibi + gercek Gemini 4/TTS fiyatlandirma)",
+      "notes": "5-Agent uctan uca E2E QA + gorsel screenshot dogrulamasi: tum 13 uygulama bug fixleri, UI/mobil duzeltmeleri ve guvenlik/senkron iyilestirmeleri.",
       "mac": {
         "version": "1.2.0",
         "arm64DmgUrl": "https://github.com/turantoprakbilge/DeckApps/releases/latest/download/SignalDeck-v1.2.0-mac-arm64.dmg",
         "x64DmgUrl": "https://github.com/turantoprakbilge/DeckApps/releases/latest/download/SignalDeck-v1.2.0-mac-x64.dmg"
       },
       "minNativeVersionCode": 10301,
-      "webVersion": "1.4.2",
+      "webVersion": "1.4.3",
       "webBundleUrl": "https://github.com/turantoprakbilge/DeckApps/releases/latest/download/SignalDeck-web.zip",
-      "webBundleSha256": "9ec7c6e3c2df654382e135dd556fd3b115bc097a847cfd7c4156cfc5c6a5f006"
+      "webBundleSha256": "be2da4c8881fb41bb71f17e021106996016a2f93e5ba7f7ab09835c5eeefef54"
     },
     "vitaldeck": {
       "name": "VitalDeck",
       "packageId": "com.turantoprak.vitaldeck",
-      "version": "1.6.2",
-      "versionCode": 10602,
-      "apkUrl": "https://github.com/turantoprakbilge/DeckApps/releases/latest/download/VitalDeck-v1.6.2-release.apk",
-      "apkSha256": "70f32bcaf73f6dad915a3f63f8807a78620eb6b97df2264b030239179890f049",
+      "version": "1.6.3",
+      "versionCode": 10603,
+      "apkUrl": "https://github.com/turantoprakbilge/DeckApps/releases/latest/download/VitalDeck-v1.6.3-release.apk",
+      "apkSha256": "74dd3257dbef9e0ddece61837fe8f563783dbfce6c18061f0c532579cc44922a",
       "releaseUrl": "https://github.com/turantoprakbilge/DeckApps/releases/latest",
-      "notes": "Canli bulut Gemini API Kota & Kredi senkronu (Desktop + Android ortak $40/ay AI Ultra takibi + gercek Gemini 4/TTS fiyatlandirma)",
+      "notes": "5-Agent uctan uca E2E QA + gorsel screenshot dogrulamasi: tum 13 uygulama bug fixleri, UI/mobil duzeltmeleri ve guvenlik/senkron iyilestirmeleri.",
       "mac": {
         "version": "1.4.0",
         "arm64DmgUrl": "https://github.com/turantoprakbilge/DeckApps/releases/latest/download/VitalDeck-v1.4.0-mac-arm64.dmg",
         "x64DmgUrl": "https://github.com/turantoprakbilge/DeckApps/releases/latest/download/VitalDeck-v1.4.0-mac-x64.dmg"
       },
       "minNativeVersionCode": 10501,
-      "webVersion": "1.6.2",
+      "webVersion": "1.6.3",
       "webBundleUrl": "https://github.com/turantoprakbilge/DeckApps/releases/latest/download/VitalDeck-web.zip",
-      "webBundleSha256": "0ea77a9a65d8cb4fc5b51ef09c31b3eff54120f708ecb8b879712055309f9fb4"
+      "webBundleSha256": "1dae7c6e20b8b006b553918e709aa305ed436b8e93452263f7d8345cbf11b098"
     },
     "voyagedeck": {
       "name": "VoyageDeck",
       "packageId": "com.turantoprak.voyagedeck",
-      "version": "2.7.2",
-      "versionCode": 20702,
-      "apkUrl": "https://github.com/turantoprakbilge/DeckApps/releases/latest/download/VoyageDeck-v2.7.2-release.apk",
-      "apkSha256": "1844c8d971a98ef838e80c4b805ecd30dbc4487a83e40e0f20a4e311176cf500",
+      "version": "2.7.3",
+      "versionCode": 20703,
+      "apkUrl": "https://github.com/turantoprakbilge/DeckApps/releases/latest/download/VoyageDeck-v2.7.3-release.apk",
+      "apkSha256": "afd807c08ec10f06d059c34e7396ae99cc099b8c833052c76a40b019b39da4fa",
       "releaseUrl": "https://github.com/turantoprakbilge/DeckApps/releases/latest",
-      "notes": "Canli bulut Gemini API Kota & Kredi senkronu (Desktop + Android ortak $40/ay AI Ultra takibi + gercek Gemini 4/TTS fiyatlandirma)",
+      "notes": "5-Agent uctan uca E2E QA + gorsel screenshot dogrulamasi: tum 13 uygulama bug fixleri, UI/mobil duzeltmeleri ve guvenlik/senkron iyilestirmeleri.",
       "minNativeVersionCode": 20401,
-      "webVersion": "2.7.2",
+      "webVersion": "2.7.3",
       "webBundleUrl": "https://github.com/turantoprakbilge/DeckApps/releases/latest/download/VoyageDeck-web.zip",
-      "webBundleSha256": "7a9841f8c4b722eb8a696f466159af10369d119eab3134b072c000b72ead0738"
+      "webBundleSha256": "793c43d3cd9db347e1f0e41283d84f0acf26862d567f21876bbe4e64598346fa"
     },
     "deckapps": {
       "name": "DeckApps",
       "packageId": "com.turantoprak.deckapps",
-      "version": "1.3.0",
-      "versionCode": 10300,
-      "apkUrl": "https://github.com/turantoprakbilge/DeckApps/releases/latest/download/DeckApps-v1.3.0-release.apk",
-      "apkSha256": "536da93a4aee549f783d3303cc886cafeca82d938c0d6608a43f4397726c411f",
+      "version": "1.3.1",
+      "versionCode": 10301,
+      "apkUrl": "https://github.com/turantoprakbilge/DeckApps/releases/latest/download/DeckApps-v1.3.1-release.apk",
+      "apkSha256": "cb481eaf510eef13f4dd2ed7c6262f2939abaab12f3c7c7e03e9a55eda9bcf28",
       "releaseUrl": "https://github.com/turantoprakbilge/DeckApps/releases/latest",
-      "notes": "Canli bulut Gemini API Kota & Kredi senkronu (Desktop + Android ortak $40/ay AI Ultra takibi + gercek Gemini 4/TTS fiyatlandirma)"
+      "notes": "5-Agent uctan uca E2E QA + gorsel screenshot dogrulamasi: tum 13 uygulama bug fixleri, UI/mobil duzeltmeleri ve guvenlik/senkron iyilestirmeleri."
     },
     "findeck": {
       "name": "FinDeck",
       "packageId": "com.turantoprak.findeck",
-      "version": "1.2.0",
-      "versionCode": 10200,
-      "apkUrl": "https://github.com/turantoprakbilge/DeckApps/releases/latest/download/FinDeck-v1.2.0-release.apk",
-      "apkSha256": "17d1388077c2c04fa1e26e13647e135bf7410760b5a1bf6429907fee5b93f619",
+      "version": "1.2.1",
+      "versionCode": 10201,
+      "apkUrl": "https://github.com/turantoprakbilge/DeckApps/releases/latest/download/FinDeck-v1.2.1-release.apk",
+      "apkSha256": "ea1752bd4b02b0bfb30dcf7a547a75eaa3a0c6a7fc7b79600b2f41de90353051",
       "releaseUrl": "https://github.com/turantoprakbilge/DeckApps/releases/latest",
-      "notes": "Canli bulut Gemini API Kota & Kredi senkronu (Desktop + Android ortak $40/ay AI Ultra takibi + gercek Gemini 4/TTS fiyatlandirma)",
+      "notes": "5-Agent uctan uca E2E QA + gorsel screenshot dogrulamasi: tum 13 uygulama bug fixleri, UI/mobil duzeltmeleri ve guvenlik/senkron iyilestirmeleri.",
       "minNativeVersionCode": 10000,
-      "webVersion": "1.2.0",
+      "webVersion": "1.2.1",
       "webBundleUrl": "https://github.com/turantoprakbilge/DeckApps/releases/latest/download/FinDeck-web.zip",
-      "webBundleSha256": "50884bf8762f179c301eb9252044e1e86149c4725408df342ece3f1146982e1a"
+      "webBundleSha256": "43853ce54b74a61731bd510da1b6dd145ab15abd90e1c34c13c970d4c31999f9"
     }
   },
   "macosDesktopApps": {
