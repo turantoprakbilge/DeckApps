@@ -1,16 +1,16 @@
 {
-  "updatedAt": "2026-12-29T18:22:04Z",
+  "updatedAt": "2026-12-29T18:52:03Z",
   "signingCertSha256": "C9:96:D1:51:67:3F:B9:01:27:1D:2F:F8:3D:DD:F1:87:95:55:2E:86:08:BC:83:11:DF:41:DA:4A:90:88:AA:2A",
   "apps": {
     "navdeck": {
       "name": "NavDeck",
       "packageId": "com.turantoprak.navdeck",
-      "version": "2.6.0",
-      "versionCode": 20600,
-      "apkUrl": "https://github.com/turantoprakbilge/DeckApps/releases/latest/download/NavDeck-v2.6.0-release.apk",
-      "apkSha256": "94ef442b5373aca8874510a038e178ceb8a93796aaacff1feea273dc90b3297b",
+      "version": "2.6.1",
+      "versionCode": 20601,
+      "apkUrl": "https://github.com/turantoprakbilge/DeckApps/releases/latest/download/NavDeck-v2.6.1-release.apk",
+      "apkSha256": "e5bcbaf6026664683d0ee6f951d21b110db26fbd60ea4188ea6f858f9ccf31d9",
       "releaseUrl": "https://github.com/turantoprakbilge/DeckApps/releases/latest",
-      "notes": "Multi-user Google Sign-In + isolated per-account cloud sync (Cloudflare KV + central Google Drive 'DeckApps Cloud Storage' backup) across all 9 Deck Series apps. Owner-only AI key, FinDeck PSD2 & quota ledger remain strictly locked."
+      "notes": "Non-blocking inline AI split pane (zero blur/scrim), live tab context, and visible-viewport page reader."
     },
     "careerdeck": {
       "name": "CareerDeck",
