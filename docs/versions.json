@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-29T11:18:30Z",
+  "updatedAt": "2026-12-29T15:59:08Z",
   "signingCertSha256": "C9:96:D1:51:67:3F:B9:01:27:1D:2F:F8:3D:DD:F1:87:95:55:2E:86:08:BC:83:11:DF:41:DA:4A:90:88:AA:2A",
   "apps": {
     "navdeck": {
@@ -20,16 +20,16 @@
       "apkUrl": "https://github.com/turantoprakbilge/DeckApps/releases/latest/download/CareerDeck-v1.5.3-release.apk",
       "apkSha256": "9761639fdaad40acc35fd533e64cc1b5c426a7b7cf2c468b5fe0ba45dd63b794",
       "releaseUrl": "https://github.com/turantoprakbilge/DeckApps/releases/latest",
-      "notes": "5-Agent uctan uca E2E QA + gorsel screenshot dogrulamasi: tum 13 uygulama bug fixleri, UI/mobil duzeltmeleri ve guvenlik/senkron iyilestirmeleri.",
+      "notes": "v1.6.0: Live Data & IT Market Trends Studio (5 sub-tabs, 24 AI/IT/Software/Data roles, 44 skills, Hiring Lab/FRED/Eurostat/ECB/HN live feeds, 12M Holt damped forecasts, correlations, emerging vs declining skills & markets, AI futures simulator).",
       "mac": {
         "version": "1.2.0",
         "arm64DmgUrl": "https://github.com/turantoprakbilge/DeckApps/releases/latest/download/CareerDeck-v1.2.0-mac-arm64.dmg",
         "x64DmgUrl": "https://github.com/turantoprakbilge/DeckApps/releases/latest/download/CareerDeck-v1.2.0-mac-x64.dmg"
       },
       "minNativeVersionCode": 10301,
-      "webVersion": "1.5.3",
+      "webVersion": "1.6.0",
       "webBundleUrl": "https://github.com/turantoprakbilge/DeckApps/releases/latest/download/CareerDeck-web.zip",
-      "webBundleSha256": "5cb993823c1404147553549ee026e972cd92bfa5859082264667ccc0f9e6a42b"
+      "webBundleSha256": "66a873a5dbe568bbb23672f46e2f40cf779a2221187470f8149665ea2d99e7b6"
     },
     "deutschdeck": {
       "name": "DeutschDeck",
