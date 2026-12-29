@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-29T16:07:22Z",
+  "updatedAt": "2026-12-29T16:21:31Z",
   "signingCertSha256": "C9:96:D1:51:67:3F:B9:01:27:1D:2F:F8:3D:DD:F1:87:95:55:2E:86:08:BC:83:11:DF:41:DA:4A:90:88:AA:2A",
   "apps": {
     "navdeck": {
@@ -20,16 +20,16 @@
       "apkUrl": "https://github.com/turantoprakbilge/DeckApps/releases/latest/download/CareerDeck-v1.5.3-release.apk",
       "apkSha256": "9761639fdaad40acc35fd533e64cc1b5c426a7b7cf2c468b5fe0ba45dd63b794",
       "releaseUrl": "https://github.com/turantoprakbilge/DeckApps/releases/latest",
-      "notes": "v1.6.0: Live Data & IT Market Trends Studio (5 sub-tabs, 24 AI/IT/Software/Data roles, 44 skills, Hiring Lab/FRED/Eurostat/ECB/HN live feeds, 12M Holt damped forecasts, correlations, emerging vs declining skills & markets, AI futures simulator).",
+      "notes": "Mobil kaydirma & AI sohbet performans duzeltmeleri: backdrop-filter blur/mask kaldirildi, SchnappDeck content-visibility + ticker duraklatma, FinDeck fixed-bg duzeltildi, tum 7 uygulamada AI chat flex-shrink/min-height/touch-action ve klavye scroll duzeltmeleri.",
       "mac": {
         "version": "1.2.0",
         "arm64DmgUrl": "https://github.com/turantoprakbilge/DeckApps/releases/latest/download/CareerDeck-v1.2.0-mac-arm64.dmg",
         "x64DmgUrl": "https://github.com/turantoprakbilge/DeckApps/releases/latest/download/CareerDeck-v1.2.0-mac-x64.dmg"
       },
       "minNativeVersionCode": 10301,
-      "webVersion": "1.6.0",
+      "webVersion": "1.6.1",
       "webBundleUrl": "https://github.com/turantoprakbilge/DeckApps/releases/latest/download/CareerDeck-web.zip",
-      "webBundleSha256": "66a873a5dbe568bbb23672f46e2f40cf779a2221187470f8149665ea2d99e7b6"
+      "webBundleSha256": "eac039a98035230fd12eb8a6d103c5ff2d832b81d33f1fc6f3ca88e8121689f1"
     },
     "deutschdeck": {
       "name": "DeutschDeck",
@@ -39,16 +39,16 @@
       "apkUrl": "https://github.com/turantoprakbilge/DeckApps/releases/latest/download/DeutschDeck-v1.6.1-release.apk",
       "apkSha256": "e6d63df8fb8b55d9ea399d7725920a9ee5d6b8b7c6c671666821ee0287929dfd",
       "releaseUrl": "https://github.com/turantoprakbilge/DeckApps/releases/latest",
-      "notes": "5-Agent uctan uca E2E QA + gorsel screenshot dogrulamasi: tum 13 uygulama bug fixleri, UI/mobil duzeltmeleri ve guvenlik/senkron iyilestirmeleri.",
+      "notes": "Mobil kaydirma & AI sohbet performans duzeltmeleri: backdrop-filter blur/mask kaldirildi, SchnappDeck content-visibility + ticker duraklatma, FinDeck fixed-bg duzeltildi, tum 7 uygulamada AI chat flex-shrink/min-height/touch-action ve klavye scroll duzeltmeleri.",
       "mac": {
         "version": "1.2.0",
         "arm64DmgUrl": "https://github.com/turantoprakbilge/DeckApps/releases/latest/download/DeutschDeck-v1.2.0-mac-arm64.dmg",
         "x64DmgUrl": "https://github.com/turantoprakbilge/DeckApps/releases/latest/download/DeutschDeck-v1.2.0-mac-x64.dmg"
       },
       "minNativeVersionCode": 10301,
-      "webVersion": "1.6.1",
+      "webVersion": "1.6.2",
       "webBundleUrl": "https://github.com/turantoprakbilge/DeckApps/releases/latest/download/DeutschDeck-web.zip",
-      "webBundleSha256": "38c782dfeeced8c4891751bdf4c5f4de059e159d1ef2a35c2b03083df213c81e"
+      "webBundleSha256": "6487e712e8240efdc3f57128171d104fbc55fe676617b2440be36aaffedbe13b"
     },
     "schnappdeck": {
       "name": "SchnappDeck",
@@ -58,16 +58,16 @@
       "apkUrl": "https://github.com/turantoprakbilge/DeckApps/releases/latest/download/SchnappDeck-v1.7.3-release.apk",
       "apkSha256": "3bf77f1b777358d28f7acbd2f3c054410e1169ed9a5c7ecaef0d1964aba4fa47",
       "releaseUrl": "https://github.com/turantoprakbilge/DeckApps/releases/latest",
-      "notes": "5-Agent uctan uca E2E QA + gorsel screenshot dogrulamasi: tum 13 uygulama bug fixleri, UI/mobil duzeltmeleri ve guvenlik/senkron iyilestirmeleri.",
+      "notes": "Mobil kaydirma & AI sohbet performans duzeltmeleri: backdrop-filter blur/mask kaldirildi, SchnappDeck content-visibility + ticker duraklatma, FinDeck fixed-bg duzeltildi, tum 7 uygulamada AI chat flex-shrink/min-height/touch-action ve klavye scroll duzeltmeleri.",
       "mac": {
         "version": "1.4.0",
         "arm64DmgUrl": "https://github.com/turantoprakbilge/DeckApps/releases/latest/download/SchnappDeck-v1.4.0-mac-arm64.dmg",
         "x64DmgUrl": "https://github.com/turantoprakbilge/DeckApps/releases/latest/download/SchnappDeck-v1.4.0-mac-x64.dmg"
       },
       "minNativeVersionCode": 10501,
-      "webVersion": "1.7.3",
+      "webVersion": "1.7.4",
       "webBundleUrl": "https://github.com/turantoprakbilge/DeckApps/releases/latest/download/SchnappDeck-web.zip",
-      "webBundleSha256": "7930dc6867f561692aed8f59684fb36fa59d45b166383dec28f27b17032e7b76"
+      "webBundleSha256": "2842782e1372927b3fe340957b0921718968497064ec0c4c065f811396643d8c"
     },
     "signaldeck": {
       "name": "SignalDeck",
@@ -77,16 +77,16 @@
       "apkUrl": "https://github.com/turantoprakbilge/DeckApps/releases/latest/download/SignalDeck-v1.4.3-release.apk",
       "apkSha256": "5b31212f69fc9657e02342736c08376c3979d399e0baec9ab6cbeaa6ae699cf7",
       "releaseUrl": "https://github.com/turantoprakbilge/DeckApps/releases/latest",
-      "notes": "v1.4.4: Arena.ai Cross-Check adds WebDev & Agent boards, HF/Sync freshness timestamps, persistent board selection, and full mobile HF pagination.",
+      "notes": "Mobil kaydirma & AI sohbet performans duzeltmeleri: backdrop-filter blur/mask kaldirildi, SchnappDeck content-visibility + ticker duraklatma, FinDeck fixed-bg duzeltildi, tum 7 uygulamada AI chat flex-shrink/min-height/touch-action ve klavye scroll duzeltmeleri.",
       "mac": {
         "version": "1.2.0",
         "arm64DmgUrl": "https://github.com/turantoprakbilge/DeckApps/releases/latest/download/SignalDeck-v1.2.0-mac-arm64.dmg",
         "x64DmgUrl": "https://github.com/turantoprakbilge/DeckApps/releases/latest/download/SignalDeck-v1.2.0-mac-x64.dmg"
       },
       "minNativeVersionCode": 10301,
-      "webVersion": "1.4.4",
+      "webVersion": "1.4.5",
       "webBundleUrl": "https://github.com/turantoprakbilge/DeckApps/releases/latest/download/SignalDeck-web.zip",
-      "webBundleSha256": "b78e3b7619604276935e5cb990f96513fa34027f167d2aa89a503e5ff1807213"
+      "webBundleSha256": "424e12dd393ec45271e2822efde0f677a007866b324c7384c4b17a771a319779"
     },
     "vitaldeck": {
       "name": "VitalDeck",
@@ -96,16 +96,16 @@
       "apkUrl": "https://github.com/turantoprakbilge/DeckApps/releases/latest/download/VitalDeck-v1.6.3-release.apk",
       "apkSha256": "74dd3257dbef9e0ddece61837fe8f563783dbfce6c18061f0c532579cc44922a",
       "releaseUrl": "https://github.com/turantoprakbilge/DeckApps/releases/latest",
-      "notes": "5-Agent uctan uca E2E QA + gorsel screenshot dogrulamasi: tum 13 uygulama bug fixleri, UI/mobil duzeltmeleri ve guvenlik/senkron iyilestirmeleri.",
+      "notes": "Mobil kaydirma & AI sohbet performans duzeltmeleri: backdrop-filter blur/mask kaldirildi, SchnappDeck content-visibility + ticker duraklatma, FinDeck fixed-bg duzeltildi, tum 7 uygulamada AI chat flex-shrink/min-height/touch-action ve klavye scroll duzeltmeleri.",
       "mac": {
         "version": "1.4.0",
         "arm64DmgUrl": "https://github.com/turantoprakbilge/DeckApps/releases/latest/download/VitalDeck-v1.4.0-mac-arm64.dmg",
         "x64DmgUrl": "https://github.com/turantoprakbilge/DeckApps/releases/latest/download/VitalDeck-v1.4.0-mac-x64.dmg"
       },
       "minNativeVersionCode": 10501,
-      "webVersion": "1.6.3",
+      "webVersion": "1.7.1",
       "webBundleUrl": "https://github.com/turantoprakbilge/DeckApps/releases/latest/download/VitalDeck-web.zip",
-      "webBundleSha256": "1dae7c6e20b8b006b553918e709aa305ed436b8e93452263f7d8345cbf11b098"
+      "webBundleSha256": "7ae11143941b8c1f1d206d9be86a249069acc712a316cbe72335d680653e48cd"
     },
     "voyagedeck": {
       "name": "VoyageDeck",
@@ -115,11 +115,11 @@
       "apkUrl": "https://github.com/turantoprakbilge/DeckApps/releases/latest/download/VoyageDeck-v2.7.3-release.apk",
       "apkSha256": "afd807c08ec10f06d059c34e7396ae99cc099b8c833052c76a40b019b39da4fa",
       "releaseUrl": "https://github.com/turantoprakbilge/DeckApps/releases/latest",
-      "notes": "5-Agent uctan uca E2E QA + gorsel screenshot dogrulamasi: tum 13 uygulama bug fixleri, UI/mobil duzeltmeleri ve guvenlik/senkron iyilestirmeleri.",
+      "notes": "Mobil kaydirma & AI sohbet performans duzeltmeleri: backdrop-filter blur/mask kaldirildi, SchnappDeck content-visibility + ticker duraklatma, FinDeck fixed-bg duzeltildi, tum 7 uygulamada AI chat flex-shrink/min-height/touch-action ve klavye scroll duzeltmeleri.",
       "minNativeVersionCode": 20401,
-      "webVersion": "2.7.3",
+      "webVersion": "2.7.4",
       "webBundleUrl": "https://github.com/turantoprakbilge/DeckApps/releases/latest/download/VoyageDeck-web.zip",
-      "webBundleSha256": "793c43d3cd9db347e1f0e41283d84f0acf26862d567f21876bbe4e64598346fa"
+      "webBundleSha256": "ed69b2c57e2e4986e7d2cd2818e9c75fec1190be6c222e659bbe8be2ded8b8db"
     },
     "deckapps": {
       "name": "DeckApps",
@@ -139,11 +139,11 @@
       "apkUrl": "https://github.com/turantoprakbilge/DeckApps/releases/latest/download/FinDeck-v1.2.1-release.apk",
       "apkSha256": "ea1752bd4b02b0bfb30dcf7a547a75eaa3a0c6a7fc7b79600b2f41de90353051",
       "releaseUrl": "https://github.com/turantoprakbilge/DeckApps/releases/latest",
-      "notes": "5-Agent uctan uca E2E QA + gorsel screenshot dogrulamasi: tum 13 uygulama bug fixleri, UI/mobil duzeltmeleri ve guvenlik/senkron iyilestirmeleri.",
+      "notes": "Mobil kaydirma & AI sohbet performans duzeltmeleri: backdrop-filter blur/mask kaldirildi, SchnappDeck content-visibility + ticker duraklatma, FinDeck fixed-bg duzeltildi, tum 7 uygulamada AI chat flex-shrink/min-height/touch-action ve klavye scroll duzeltmeleri.",
       "minNativeVersionCode": 10000,
-      "webVersion": "1.2.1",
+      "webVersion": "1.2.2",
       "webBundleUrl": "https://github.com/turantoprakbilge/DeckApps/releases/latest/download/FinDeck-web.zip",
-      "webBundleSha256": "43853ce54b74a61731bd510da1b6dd145ab15abd90e1c34c13c970d4c31999f9"
+      "webBundleSha256": "6b8bc1e55dda9bbc13b65c50134fa6bd0336e2ace5c85a92f5ac4807c53e6659"
     }
   },
   "macosDesktopApps": {
