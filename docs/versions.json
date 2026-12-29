@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-29T16:21:31Z",
+  "updatedAt": "2026-12-29T16:55:49Z",
   "signingCertSha256": "C9:96:D1:51:67:3F:B9:01:27:1D:2F:F8:3D:DD:F1:87:95:55:2E:86:08:BC:83:11:DF:41:DA:4A:90:88:AA:2A",
   "apps": {
     "navdeck": {
@@ -91,12 +91,12 @@
     "vitaldeck": {
       "name": "VitalDeck",
       "packageId": "com.turantoprak.vitaldeck",
-      "version": "1.6.3",
-      "versionCode": 10603,
-      "apkUrl": "https://github.com/turantoprakbilge/DeckApps/releases/latest/download/VitalDeck-v1.6.3-release.apk",
-      "apkSha256": "74dd3257dbef9e0ddece61837fe8f563783dbfce6c18061f0c532579cc44922a",
+      "version": "1.7.1",
+      "versionCode": 10701,
+      "apkUrl": "https://github.com/turantoprakbilge/DeckApps/releases/latest/download/VitalDeck-v1.7.1-release.apk",
+      "apkSha256": "7a83bd1fc6fe863c70b5708a84af369f562844f3605653d0aa8fbad64576b3b9",
       "releaseUrl": "https://github.com/turantoprakbilge/DeckApps/releases/latest",
-      "notes": "Mobil kaydirma & AI sohbet performans duzeltmeleri: backdrop-filter blur/mask kaldirildi, SchnappDeck content-visibility + ticker duraklatma, FinDeck fixed-bg duzeltildi, tum 7 uygulamada AI chat flex-shrink/min-height/touch-action ve klavye scroll duzeltmeleri.",
+      "notes": "v1.7.1: Full native APK + Web OTA sync including Wear OS / Watch companion bridge (from v1.7.0) and latest web updates.",
       "mac": {
         "version": "1.4.0",
         "arm64DmgUrl": "https://github.com/turantoprakbilge/DeckApps/releases/latest/download/VitalDeck-v1.4.0-mac-arm64.dmg",
@@ -105,7 +105,7 @@
       "minNativeVersionCode": 10501,
       "webVersion": "1.7.1",
       "webBundleUrl": "https://github.com/turantoprakbilge/DeckApps/releases/latest/download/VitalDeck-web.zip",
-      "webBundleSha256": "7ae11143941b8c1f1d206d9be86a249069acc712a316cbe72335d680653e48cd"
+      "webBundleSha256": "e45dc58726f10437e2708185bc9b849fa8171495dcdf529a9ef063b22f53a735"
     },
     "voyagedeck": {
       "name": "VoyageDeck",
