@@ -1,135 +1,149 @@
 {
-  "updatedAt": "2026-12-27T22:49:37Z",
+  "updatedAt": "2026-12-29T01:10:55Z",
   "signingCertSha256": "C9:96:D1:51:67:3F:B9:01:27:1D:2F:F8:3D:DD:F1:87:95:55:2E:86:08:BC:83:11:DF:41:DA:4A:90:88:AA:2A",
   "apps": {
     "navdeck": {
       "name": "NavDeck",
       "packageId": "com.turantoprak.navdeck",
-      "version": "2.5.0",
-      "versionCode": 20500,
-      "apkUrl": "https://github.com/turantoprakbilge/DeckApps/releases/latest/download/NavDeck-v2.5.0-release.apk",
-      "apkSha256": "0259796e19610a04742f4d6fa5d7243871264f9d8f04112372d1cc85bf1e1e6e",
+      "version": "2.5.1",
+      "versionCode": 20501,
+      "apkUrl": "https://github.com/turantoprakbilge/DeckApps/releases/latest/download/NavDeck-v2.5.1-release.apk",
+      "apkSha256": "8b7c2d55890af38b8a108c8260c9b4e6a3b5cbbc76eacbc77f1f180b71c649be",
       "releaseUrl": "https://github.com/turantoprakbilge/DeckApps/releases/latest",
-      "notes": "AI & Google Giris kesin duzeltmesi: Direct Gemini API onceligi + otomatik fallback, VitalDeck CORS fix, NavDeck harici tarayici OAuth, deep-link uygulamaya otomatik donus ve 8-uygulama anlik kasa yayini (v2)."
+      "notes": "Mobil UI overlap duzeltmeleri (tum 8 uygulama: safe-area, bottom-nav, header, popover/FAB) + FinDeck Android v1.0.0 ilk mobil yayini."
     },
     "careerdeck": {
       "name": "CareerDeck",
       "packageId": "com.turantoprak.careerdeck",
-      "version": "1.5.0",
-      "versionCode": 10500,
-      "apkUrl": "https://github.com/turantoprakbilge/DeckApps/releases/latest/download/CareerDeck-v1.5.0-release.apk",
-      "apkSha256": "1ca83d715479923d4dfd09c3ba7fe6ef01e44ed1a012aa42786e8d5686bb295f",
+      "version": "1.5.1",
+      "versionCode": 10501,
+      "apkUrl": "https://github.com/turantoprakbilge/DeckApps/releases/latest/download/CareerDeck-v1.5.1-release.apk",
+      "apkSha256": "0adf7d53579e7aec5465d6540b33eb8a7f880b7a8dcc9eb4ba993d59fe7f92a6",
       "releaseUrl": "https://github.com/turantoprakbilge/DeckApps/releases/latest",
-      "notes": "115+ doğrulanmış ATS panosu (53 GH, 33 Ashby, 14 SR, 6 Personio, 5 Lever, 4 Workday) + Arbeitnow 3 sayfa + GermanTechJobs/SwissDevJobs/DevITJobs/Himalayas/LandingJobs/HN/WWR/Jobicy/Amazon/Microsoft/Gemini Search, çapraz kaynak & AI tekrar birleştirme ve canlı Gemini kota/kredi göstergesi.",
+      "notes": "Mobil UI overlap duzeltmeleri (tum 8 uygulama: safe-area, bottom-nav, header, popover/FAB) + FinDeck Android v1.0.0 ilk mobil yayini.",
       "mac": {
         "version": "1.2.0",
         "arm64DmgUrl": "https://github.com/turantoprakbilge/DeckApps/releases/latest/download/CareerDeck-v1.2.0-mac-arm64.dmg",
         "x64DmgUrl": "https://github.com/turantoprakbilge/DeckApps/releases/latest/download/CareerDeck-v1.2.0-mac-x64.dmg"
       },
       "minNativeVersionCode": 10301,
-      "webVersion": "1.5.0",
+      "webVersion": "1.5.1",
       "webBundleUrl": "https://github.com/turantoprakbilge/DeckApps/releases/latest/download/CareerDeck-web.zip",
-      "webBundleSha256": "f64cb46fe365655eda6e8f73296f040d363b88d0097b607ef643b77de235cc4e"
+      "webBundleSha256": "13f73d049a7d994652547f2c5609ffccbad49165676463fb368ad47e293ce5c6"
     },
     "deutschdeck": {
       "name": "DeutschDeck",
       "packageId": "com.turantoprak.deutschdeck",
-      "version": "1.4.0",
-      "versionCode": 10400,
-      "apkUrl": "https://github.com/turantoprakbilge/DeckApps/releases/latest/download/DeutschDeck-v1.4.0-release.apk",
-      "apkSha256": "0d5f712a824e3981d488c97125cd86fe63d4b41d06aa3cd14d89cbcf34c87d78",
+      "version": "1.4.1",
+      "versionCode": 10401,
+      "apkUrl": "https://github.com/turantoprakbilge/DeckApps/releases/latest/download/DeutschDeck-v1.4.1-release.apk",
+      "apkSha256": "6335c98afe7f14ffd3d806ed20a37e252752676498799cd34f6278923c313ae4",
       "releaseUrl": "https://github.com/turantoprakbilge/DeckApps/releases/latest",
-      "notes": "AI & Google Giris kesin duzeltmesi: Direct Gemini API onceligi + otomatik fallback, VitalDeck CORS fix, NavDeck harici tarayici OAuth, deep-link uygulamaya otomatik donus ve 8-uygulama anlik kasa yayini (v2).",
+      "notes": "Mobil UI overlap duzeltmeleri (tum 8 uygulama: safe-area, bottom-nav, header, popover/FAB) + FinDeck Android v1.0.0 ilk mobil yayini.",
       "mac": {
         "version": "1.2.0",
         "arm64DmgUrl": "https://github.com/turantoprakbilge/DeckApps/releases/latest/download/DeutschDeck-v1.2.0-mac-arm64.dmg",
         "x64DmgUrl": "https://github.com/turantoprakbilge/DeckApps/releases/latest/download/DeutschDeck-v1.2.0-mac-x64.dmg"
       },
       "minNativeVersionCode": 10301,
-      "webVersion": "1.4.0",
+      "webVersion": "1.4.1",
       "webBundleUrl": "https://github.com/turantoprakbilge/DeckApps/releases/latest/download/DeutschDeck-web.zip",
-      "webBundleSha256": "c5ab3965251682deda4bfb22abda84709e9d7766e71816fcdd5cd3b950908a25"
+      "webBundleSha256": "a8cb16b128744107f3d81f493137c2027875b714c625d0f04d7d466cbcc8ee43"
     },
     "schnappdeck": {
       "name": "SchnappDeck",
       "packageId": "com.turantoprak.schnappdeck",
-      "version": "1.7.0",
-      "versionCode": 10700,
-      "apkUrl": "https://github.com/turantoprakbilge/DeckApps/releases/latest/download/SchnappDeck-v1.7.0-release.apk",
-      "apkSha256": "b1c7ce347dad3fa33126ef97808d0c54cd41db1557a07d1d0d552cfc8e0e1124",
+      "version": "1.7.1",
+      "versionCode": 10701,
+      "apkUrl": "https://github.com/turantoprakbilge/DeckApps/releases/latest/download/SchnappDeck-v1.7.1-release.apk",
+      "apkSha256": "47498701dce5d740e8c2a933d56d3f01a3cdafda587594828a1233e2da74a43a",
       "releaseUrl": "https://github.com/turantoprakbilge/DeckApps/releases/latest",
-      "notes": "Çoklu kaynak genişletme (Epic Games Free, GOG DE, Heise Top 10, MyDealz Gutscheine, Apple Refurb, Euronics, Teufel, Thomann, CheapShark, GamerPower, 14 RSS/Atom, 24+ TopCashback, Idealo+Billiger+Heise), çapraz kaynak & AI tekrar temizleme ve canlı Gemini kota/kredi göstergesi.",
+      "notes": "Mobil UI overlap duzeltmeleri (tum 8 uygulama: safe-area, bottom-nav, header, popover/FAB) + FinDeck Android v1.0.0 ilk mobil yayini.",
       "mac": {
         "version": "1.4.0",
         "arm64DmgUrl": "https://github.com/turantoprakbilge/DeckApps/releases/latest/download/SchnappDeck-v1.4.0-mac-arm64.dmg",
         "x64DmgUrl": "https://github.com/turantoprakbilge/DeckApps/releases/latest/download/SchnappDeck-v1.4.0-mac-x64.dmg"
       },
       "minNativeVersionCode": 10501,
-      "webVersion": "1.7.0",
+      "webVersion": "1.7.1",
       "webBundleUrl": "https://github.com/turantoprakbilge/DeckApps/releases/latest/download/SchnappDeck-web.zip",
-      "webBundleSha256": "d7530dac870154583313361d20a045c56a672a36ae6a20b7ec98a4b299bdda9e"
+      "webBundleSha256": "cf08f648265f4ea4943d670a830b94980faa2b497a28715ac6c1f49fe6b76cab"
     },
     "signaldeck": {
       "name": "SignalDeck",
       "packageId": "com.turantoprak.signaldeck",
-      "version": "1.4.0",
-      "versionCode": 10400,
-      "apkUrl": "https://github.com/turantoprakbilge/DeckApps/releases/latest/download/SignalDeck-v1.4.0-release.apk",
-      "apkSha256": "ce103d4532597071ec24c9d262700b336371ec9b3bbeb6553c1f62dad19a6590",
+      "version": "1.4.1",
+      "versionCode": 10401,
+      "apkUrl": "https://github.com/turantoprakbilge/DeckApps/releases/latest/download/SignalDeck-v1.4.1-release.apk",
+      "apkSha256": "4449ea0fe2e7d0a54720e59e7f692ce42c90bad13f8912e22a9b00e3e18eec5f",
       "releaseUrl": "https://github.com/turantoprakbilge/DeckApps/releases/latest",
-      "notes": "AI & Google Giris kesin duzeltmesi: Direct Gemini API onceligi + otomatik fallback, VitalDeck CORS fix, NavDeck harici tarayici OAuth, deep-link uygulamaya otomatik donus ve 8-uygulama anlik kasa yayini (v2).",
+      "notes": "Mobil UI overlap duzeltmeleri (tum 8 uygulama: safe-area, bottom-nav, header, popover/FAB) + FinDeck Android v1.0.0 ilk mobil yayini.",
       "mac": {
         "version": "1.2.0",
         "arm64DmgUrl": "https://github.com/turantoprakbilge/DeckApps/releases/latest/download/SignalDeck-v1.2.0-mac-arm64.dmg",
         "x64DmgUrl": "https://github.com/turantoprakbilge/DeckApps/releases/latest/download/SignalDeck-v1.2.0-mac-x64.dmg"
       },
       "minNativeVersionCode": 10301,
-      "webVersion": "1.4.0",
+      "webVersion": "1.4.1",
       "webBundleUrl": "https://github.com/turantoprakbilge/DeckApps/releases/latest/download/SignalDeck-web.zip",
-      "webBundleSha256": "9c8b1e492570f1a131f8afbc3d64a534f1f44184aa1c766e8487c4a48519770c"
+      "webBundleSha256": "84dbea8fd9fac790f3c1f1903602d37d88d8897d1d3a64015aaeac7427c30829"
     },
     "vitaldeck": {
       "name": "VitalDeck",
       "packageId": "com.turantoprak.vitaldeck",
-      "version": "1.6.0",
-      "versionCode": 10600,
-      "apkUrl": "https://github.com/turantoprakbilge/DeckApps/releases/latest/download/VitalDeck-v1.6.0-release.apk",
-      "apkSha256": "c6e82c15e1a6d2903fd0a776e3fa6e6854787fa4b99e569946bc118b78f467e1",
+      "version": "1.6.1",
+      "versionCode": 10601,
+      "apkUrl": "https://github.com/turantoprakbilge/DeckApps/releases/latest/download/VitalDeck-v1.6.1-release.apk",
+      "apkSha256": "ce67aead55667616b54f12450049b4fea3569ad0ea5ad32fcfc91c5a419041e1",
       "releaseUrl": "https://github.com/turantoprakbilge/DeckApps/releases/latest",
-      "notes": "AI & Google Giris kesin duzeltmesi: Direct Gemini API onceligi + otomatik fallback, VitalDeck CORS fix, NavDeck harici tarayici OAuth, deep-link uygulamaya otomatik donus ve 8-uygulama anlik kasa yayini (v2).",
+      "notes": "Mobil UI overlap duzeltmeleri (tum 8 uygulama: safe-area, bottom-nav, header, popover/FAB) + FinDeck Android v1.0.0 ilk mobil yayini.",
       "mac": {
         "version": "1.4.0",
         "arm64DmgUrl": "https://github.com/turantoprakbilge/DeckApps/releases/latest/download/VitalDeck-v1.4.0-mac-arm64.dmg",
         "x64DmgUrl": "https://github.com/turantoprakbilge/DeckApps/releases/latest/download/VitalDeck-v1.4.0-mac-x64.dmg"
       },
       "minNativeVersionCode": 10501,
-      "webVersion": "1.6.0",
+      "webVersion": "1.6.1",
       "webBundleUrl": "https://github.com/turantoprakbilge/DeckApps/releases/latest/download/VitalDeck-web.zip",
-      "webBundleSha256": "2e4125ec3cc94d0202c96647492165192252d39516669ee6160b9328c2d8ebe2"
+      "webBundleSha256": "968ad832987260548d549e8c478fba86c275a7f481bbcfff69be34a72b5ee44c"
     },
     "voyagedeck": {
       "name": "VoyageDeck",
       "packageId": "com.turantoprak.voyagedeck",
-      "version": "2.7.0",
-      "versionCode": 20700,
-      "apkUrl": "https://github.com/turantoprakbilge/DeckApps/releases/latest/download/VoyageDeck-v2.7.0-release.apk",
-      "apkSha256": "986ca5d13de1b6cd7100d9dc95e556b08dfc9e7d3ba83983da75ea84b47ba3b7",
+      "version": "2.7.1",
+      "versionCode": 20701,
+      "apkUrl": "https://github.com/turantoprakbilge/DeckApps/releases/latest/download/VoyageDeck-v2.7.1-release.apk",
+      "apkSha256": "b384b813a800006a4ffb70e787de3d0d0aa7ac162843f0d16d66ec35a2c3b327",
       "releaseUrl": "https://github.com/turantoprakbilge/DeckApps/releases/latest",
-      "notes": "Xotelo canlı çoklu OTA otel fiyatları (87 şehir), FlixBus/FlixTrain/OSRM/SBB UIC/Ryanair Explore, 9 seyahat fırsatı RSS, Tiqets, Auswärtiges Amt, Nager.Date, Open ER-API (166 kur), Wikivoyage, Google Maps/Search ayrımı düzeltmesi, çapraz kaynak & AI tekrar birleştirme ve canlı Gemini kota/kredi göstergesi.",
+      "notes": "Mobil UI overlap duzeltmeleri (tum 8 uygulama: safe-area, bottom-nav, header, popover/FAB) + FinDeck Android v1.0.0 ilk mobil yayini.",
       "minNativeVersionCode": 20401,
-      "webVersion": "2.7.0",
+      "webVersion": "2.7.1",
       "webBundleUrl": "https://github.com/turantoprakbilge/DeckApps/releases/latest/download/VoyageDeck-web.zip",
-      "webBundleSha256": "95d353d97f35eedbe5012fabcb27679d659dad7fcb0afca5fe70d45eff23ddd3"
+      "webBundleSha256": "a6bccfdc55bf01d4c02d7c659e52b3bd32cd200d31b725faf10a03411055e753"
     },
     "deckapps": {
       "name": "DeckApps",
       "packageId": "com.turantoprak.deckapps",
-      "version": "1.1.0",
-      "versionCode": 10100,
-      "apkUrl": "https://github.com/turantoprakbilge/DeckApps/releases/latest/download/DeckApps-v1.1.0-release.apk",
-      "apkSha256": "dbcae779df84eeac6ba33ecbc2d9ad38286deedfea6518e4cdb03c97e4d38a0b",
+      "version": "1.2.0",
+      "versionCode": 10200,
+      "apkUrl": "https://github.com/turantoprakbilge/DeckApps/releases/latest/download/DeckApps-v1.2.0-release.apk",
+      "apkSha256": "e2bb59661ac66f8de1c5e4d734ac65c60b80924569d149be146ce332e42ac7ab",
       "releaseUrl": "https://github.com/turantoprakbilge/DeckApps/releases/latest",
-      "notes": "AI & Google Giris kesin duzeltmesi: Direct Gemini API onceligi + otomatik fallback, VitalDeck CORS fix, NavDeck harici tarayici OAuth, deep-link uygulamaya otomatik donus ve 8-uygulama anlik kasa yayini (v2)."
+      "notes": "Mobil UI overlap duzeltmeleri (tum 8 uygulama: safe-area, bottom-nav, header, popover/FAB) + FinDeck Android v1.0.0 ilk mobil yayini."
+    },
+    "findeck": {
+      "name": "FinDeck",
+      "packageId": "com.turantoprak.findeck",
+      "version": "1.0.0",
+      "versionCode": 10000,
+      "apkUrl": "https://github.com/turantoprakbilge/DeckApps/releases/latest/download/FinDeck-v1.0.0-release.apk",
+      "apkSha256": "40752bbd44490a026fc886b45ba3b944b66cb088f3ff31dce35a43ca688f027a",
+      "releaseUrl": "https://github.com/turantoprakbilge/DeckApps/releases/latest",
+      "notes": "Mobil UI overlap duzeltmeleri (tum 8 uygulama: safe-area, bottom-nav, header, popover/FAB) + FinDeck Android v1.0.0 ilk mobil yayini.",
+      "minNativeVersionCode": 10000,
+      "webVersion": "1.0.0",
+      "webBundleUrl": "https://github.com/turantoprakbilge/DeckApps/releases/latest/download/FinDeck-web.zip",
+      "webBundleSha256": "1e48ab6ab5ee0aa8c085cbc7e8f0ca7af32f7e944e2913cbf8018115098b8860"
     }
   },
   "macosDesktopApps": {

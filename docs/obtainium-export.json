@@ -48,6 +48,13 @@
       "author": "Turan Toprak Bilge",
       "name": "VoyageDeck",
       "additionalSettings": "{\"apkFilterRegEx\":\"VoyageDeck-.*-release\\\\.apk$\",\"includePrereleases\":false}"
+    },
+    {
+      "id": "com.turantoprak.findeck",
+      "url": "https://github.com/turantoprakbilge/DeckApps",
+      "author": "Turan Toprak Bilge",
+      "name": "FinDeck",
+      "additionalSettings": "{\"apkFilterRegEx\":\"FinDeck-.*-release\\\\.apk$\",\"includePrereleases\":false}"
     }
   ]
 }
