@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-29T03:13:19Z",
+  "updatedAt": "2026-12-29T03:16:45Z",
   "signingCertSha256": "C9:96:D1:51:67:3F:B9:01:27:1D:2F:F8:3D:DD:F1:87:95:55:2E:86:08:BC:83:11:DF:41:DA:4A:90:88:AA:2A",
   "apps": {
     "navdeck": {
@@ -34,21 +34,21 @@
     "deutschdeck": {
       "name": "DeutschDeck",
       "packageId": "com.turantoprak.deutschdeck",
-      "version": "1.4.1",
-      "versionCode": 10401,
-      "apkUrl": "https://github.com/turantoprakbilge/DeckApps/releases/latest/download/DeutschDeck-v1.4.1-release.apk",
-      "apkSha256": "6335c98afe7f14ffd3d806ed20a37e252752676498799cd34f6278923c313ae4",
+      "version": "1.4.2",
+      "versionCode": 10402,
+      "apkUrl": "https://github.com/turantoprakbilge/DeckApps/releases/latest/download/DeutschDeck-v1.4.2-release.apk",
+      "apkSha256": "3d3faade2b011545a7d471e213d6437a6bedbb463869b1eead0ed1620387bc91",
       "releaseUrl": "https://github.com/turantoprakbilge/DeckApps/releases/latest",
-      "notes": "Mobil UI overlap duzeltmeleri (tum 8 uygulama: safe-area, bottom-nav, header, popover/FAB) + FinDeck Android v1.0.0 ilk mobil yayini.",
+      "notes": "DeutschDeck v1.4.2: Canli bulut Gemini API Kota & Kredi senkronu (Desktop + Android ortak $40/ay AI Ultra takibi + TTS fiyatlandirma)",
       "mac": {
         "version": "1.2.0",
         "arm64DmgUrl": "https://github.com/turantoprakbilge/DeckApps/releases/latest/download/DeutschDeck-v1.2.0-mac-arm64.dmg",
         "x64DmgUrl": "https://github.com/turantoprakbilge/DeckApps/releases/latest/download/DeutschDeck-v1.2.0-mac-x64.dmg"
       },
       "minNativeVersionCode": 10301,
-      "webVersion": "1.4.1",
+      "webVersion": "1.4.2",
       "webBundleUrl": "https://github.com/turantoprakbilge/DeckApps/releases/latest/download/DeutschDeck-web.zip",
-      "webBundleSha256": "a8cb16b128744107f3d81f493137c2027875b714c625d0f04d7d466cbcc8ee43"
+      "webBundleSha256": "e973755d8df6bf70d46e1e68026083eb6fdbae51e417a05ffc4f28c59a19a163"
     },
     "schnappdeck": {
       "name": "SchnappDeck",
