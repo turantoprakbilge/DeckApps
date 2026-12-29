@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-29T15:59:08Z",
+  "updatedAt": "2026-12-29T16:07:22Z",
   "signingCertSha256": "C9:96:D1:51:67:3F:B9:01:27:1D:2F:F8:3D:DD:F1:87:95:55:2E:86:08:BC:83:11:DF:41:DA:4A:90:88:AA:2A",
   "apps": {
     "navdeck": {
@@ -77,16 +77,16 @@
       "apkUrl": "https://github.com/turantoprakbilge/DeckApps/releases/latest/download/SignalDeck-v1.4.3-release.apk",
       "apkSha256": "5b31212f69fc9657e02342736c08376c3979d399e0baec9ab6cbeaa6ae699cf7",
       "releaseUrl": "https://github.com/turantoprakbilge/DeckApps/releases/latest",
-      "notes": "5-Agent uctan uca E2E QA + gorsel screenshot dogrulamasi: tum 13 uygulama bug fixleri, UI/mobil duzeltmeleri ve guvenlik/senkron iyilestirmeleri.",
+      "notes": "v1.4.4: Arena.ai Cross-Check adds WebDev & Agent boards, HF/Sync freshness timestamps, persistent board selection, and full mobile HF pagination.",
       "mac": {
         "version": "1.2.0",
         "arm64DmgUrl": "https://github.com/turantoprakbilge/DeckApps/releases/latest/download/SignalDeck-v1.2.0-mac-arm64.dmg",
         "x64DmgUrl": "https://github.com/turantoprakbilge/DeckApps/releases/latest/download/SignalDeck-v1.2.0-mac-x64.dmg"
       },
       "minNativeVersionCode": 10301,
-      "webVersion": "1.4.3",
+      "webVersion": "1.4.4",
       "webBundleUrl": "https://github.com/turantoprakbilge/DeckApps/releases/latest/download/SignalDeck-web.zip",
-      "webBundleSha256": "be2da4c8881fb41bb71f17e021106996016a2f93e5ba7f7ab09835c5eeefef54"
+      "webBundleSha256": "b78e3b7619604276935e5cb990f96513fa34027f167d2aa89a503e5ff1807213"
     },
     "vitaldeck": {
       "name": "VitalDeck",
