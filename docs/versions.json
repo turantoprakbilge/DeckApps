@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-29T16:56:45Z",
+  "updatedAt": "2026-12-29T17:07:43Z",
   "signingCertSha256": "C9:96:D1:51:67:3F:B9:01:27:1D:2F:F8:3D:DD:F1:87:95:55:2E:86:08:BC:83:11:DF:41:DA:4A:90:88:AA:2A",
   "apps": {
     "navdeck": {
@@ -20,16 +20,16 @@
       "apkUrl": "https://github.com/turantoprakbilge/DeckApps/releases/latest/download/CareerDeck-v1.5.3-release.apk",
       "apkSha256": "9761639fdaad40acc35fd533e64cc1b5c426a7b7cf2c468b5fe0ba45dd63b794",
       "releaseUrl": "https://github.com/turantoprakbilge/DeckApps/releases/latest",
-      "notes": "Mobil kaydirma & AI sohbet performans duzeltmeleri: backdrop-filter blur/mask kaldirildi, SchnappDeck content-visibility + ticker duraklatma, FinDeck fixed-bg duzeltildi, tum 7 uygulamada AI chat flex-shrink/min-height/touch-action ve klavye scroll duzeltmeleri.",
+      "notes": "Live Gemini API balance auto-sync across all apps (25s/focus polling, FinDeck schema fix, unsyncedCalls queue, flash-lite-tts pricing)",
       "mac": {
         "version": "1.2.0",
         "arm64DmgUrl": "https://github.com/turantoprakbilge/DeckApps/releases/latest/download/CareerDeck-v1.2.0-mac-arm64.dmg",
         "x64DmgUrl": "https://github.com/turantoprakbilge/DeckApps/releases/latest/download/CareerDeck-v1.2.0-mac-x64.dmg"
       },
       "minNativeVersionCode": 10301,
-      "webVersion": "1.6.1",
+      "webVersion": "1.6.2",
       "webBundleUrl": "https://github.com/turantoprakbilge/DeckApps/releases/latest/download/CareerDeck-web.zip",
-      "webBundleSha256": "eac039a98035230fd12eb8a6d103c5ff2d832b81d33f1fc6f3ca88e8121689f1"
+      "webBundleSha256": "f493abc45924ddd2ad5c199da387d910b502ff9e34eb5d0b5ea7b98dde14a6f1"
     },
     "deutschdeck": {
       "name": "DeutschDeck",
@@ -39,16 +39,16 @@
       "apkUrl": "https://github.com/turantoprakbilge/DeckApps/releases/latest/download/DeutschDeck-v1.6.1-release.apk",
       "apkSha256": "e6d63df8fb8b55d9ea399d7725920a9ee5d6b8b7c6c671666821ee0287929dfd",
       "releaseUrl": "https://github.com/turantoprakbilge/DeckApps/releases/latest",
-      "notes": "v1.6.3: Latest avatar & speaking studio updates (AvatarStage, SpeakingStudio, wav2arkit client/bridge).",
+      "notes": "Live Gemini API balance auto-sync across all apps (25s/focus polling, FinDeck schema fix, unsyncedCalls queue, flash-lite-tts pricing)",
       "mac": {
         "version": "1.2.0",
         "arm64DmgUrl": "https://github.com/turantoprakbilge/DeckApps/releases/latest/download/DeutschDeck-v1.2.0-mac-arm64.dmg",
         "x64DmgUrl": "https://github.com/turantoprakbilge/DeckApps/releases/latest/download/DeutschDeck-v1.2.0-mac-x64.dmg"
       },
       "minNativeVersionCode": 10301,
-      "webVersion": "1.6.3",
+      "webVersion": "1.6.4",
       "webBundleUrl": "https://github.com/turantoprakbilge/DeckApps/releases/latest/download/DeutschDeck-web.zip",
-      "webBundleSha256": "12286eb1cdb6176a187617fe8564b68922204db9ea77fc6c57183199a70c4844"
+      "webBundleSha256": "cb46a84b05324511bb0c996d4f34cf9d54d671981ac7c00f8079d26ded78f900"
     },
     "schnappdeck": {
       "name": "SchnappDeck",
@@ -58,16 +58,16 @@
       "apkUrl": "https://github.com/turantoprakbilge/DeckApps/releases/latest/download/SchnappDeck-v1.7.3-release.apk",
       "apkSha256": "3bf77f1b777358d28f7acbd2f3c054410e1169ed9a5c7ecaef0d1964aba4fa47",
       "releaseUrl": "https://github.com/turantoprakbilge/DeckApps/releases/latest",
-      "notes": "Mobil kaydirma & AI sohbet performans duzeltmeleri: backdrop-filter blur/mask kaldirildi, SchnappDeck content-visibility + ticker duraklatma, FinDeck fixed-bg duzeltildi, tum 7 uygulamada AI chat flex-shrink/min-height/touch-action ve klavye scroll duzeltmeleri.",
+      "notes": "Live Gemini API balance auto-sync across all apps (25s/focus polling, FinDeck schema fix, unsyncedCalls queue, flash-lite-tts pricing)",
       "mac": {
         "version": "1.4.0",
         "arm64DmgUrl": "https://github.com/turantoprakbilge/DeckApps/releases/latest/download/SchnappDeck-v1.4.0-mac-arm64.dmg",
         "x64DmgUrl": "https://github.com/turantoprakbilge/DeckApps/releases/latest/download/SchnappDeck-v1.4.0-mac-x64.dmg"
       },
       "minNativeVersionCode": 10501,
-      "webVersion": "1.7.4",
+      "webVersion": "1.7.5",
       "webBundleUrl": "https://github.com/turantoprakbilge/DeckApps/releases/latest/download/SchnappDeck-web.zip",
-      "webBundleSha256": "2842782e1372927b3fe340957b0921718968497064ec0c4c065f811396643d8c"
+      "webBundleSha256": "9d3a5bb92f7244e844146208394d8b13d67361dbe409a036e2fc66be681cd90a"
     },
     "signaldeck": {
       "name": "SignalDeck",
@@ -77,16 +77,16 @@
       "apkUrl": "https://github.com/turantoprakbilge/DeckApps/releases/latest/download/SignalDeck-v1.4.3-release.apk",
       "apkSha256": "5b31212f69fc9657e02342736c08376c3979d399e0baec9ab6cbeaa6ae699cf7",
       "releaseUrl": "https://github.com/turantoprakbilge/DeckApps/releases/latest",
-      "notes": "Mobil kaydirma & AI sohbet performans duzeltmeleri: backdrop-filter blur/mask kaldirildi, SchnappDeck content-visibility + ticker duraklatma, FinDeck fixed-bg duzeltildi, tum 7 uygulamada AI chat flex-shrink/min-height/touch-action ve klavye scroll duzeltmeleri.",
+      "notes": "Live Gemini API balance auto-sync across all apps (25s/focus polling, FinDeck schema fix, unsyncedCalls queue, flash-lite-tts pricing)",
       "mac": {
         "version": "1.2.0",
         "arm64DmgUrl": "https://github.com/turantoprakbilge/DeckApps/releases/latest/download/SignalDeck-v1.2.0-mac-arm64.dmg",
         "x64DmgUrl": "https://github.com/turantoprakbilge/DeckApps/releases/latest/download/SignalDeck-v1.2.0-mac-x64.dmg"
       },
       "minNativeVersionCode": 10301,
-      "webVersion": "1.4.5",
+      "webVersion": "1.4.6",
       "webBundleUrl": "https://github.com/turantoprakbilge/DeckApps/releases/latest/download/SignalDeck-web.zip",
-      "webBundleSha256": "424e12dd393ec45271e2822efde0f677a007866b324c7384c4b17a771a319779"
+      "webBundleSha256": "3c2c1c6afb0b74f455158987b7f7c75e1e163ae300e31a08c699a5d29631b32a"
     },
     "vitaldeck": {
       "name": "VitalDeck",
@@ -96,16 +96,16 @@
       "apkUrl": "https://github.com/turantoprakbilge/DeckApps/releases/latest/download/VitalDeck-v1.7.1-release.apk",
       "apkSha256": "7a83bd1fc6fe863c70b5708a84af369f562844f3605653d0aa8fbad64576b3b9",
       "releaseUrl": "https://github.com/turantoprakbilge/DeckApps/releases/latest",
-      "notes": "v1.7.1: Full native APK + Web OTA sync including Wear OS / Watch companion bridge (from v1.7.0) and latest web updates.",
+      "notes": "Live Gemini API balance auto-sync across all apps (25s/focus polling, FinDeck schema fix, unsyncedCalls queue, flash-lite-tts pricing)",
       "mac": {
         "version": "1.4.0",
         "arm64DmgUrl": "https://github.com/turantoprakbilge/DeckApps/releases/latest/download/VitalDeck-v1.4.0-mac-arm64.dmg",
         "x64DmgUrl": "https://github.com/turantoprakbilge/DeckApps/releases/latest/download/VitalDeck-v1.4.0-mac-x64.dmg"
       },
       "minNativeVersionCode": 10501,
-      "webVersion": "1.7.1",
+      "webVersion": "1.7.2",
       "webBundleUrl": "https://github.com/turantoprakbilge/DeckApps/releases/latest/download/VitalDeck-web.zip",
-      "webBundleSha256": "e45dc58726f10437e2708185bc9b849fa8171495dcdf529a9ef063b22f53a735"
+      "webBundleSha256": "fd23d3ef3b298af44e8d62874408a0141172164dedffb7b21bcab6a0c5303b3e"
     },
     "voyagedeck": {
       "name": "VoyageDeck",
@@ -115,11 +115,11 @@
       "apkUrl": "https://github.com/turantoprakbilge/DeckApps/releases/latest/download/VoyageDeck-v2.7.3-release.apk",
       "apkSha256": "afd807c08ec10f06d059c34e7396ae99cc099b8c833052c76a40b019b39da4fa",
       "releaseUrl": "https://github.com/turantoprakbilge/DeckApps/releases/latest",
-      "notes": "Mobil kaydirma & AI sohbet performans duzeltmeleri: backdrop-filter blur/mask kaldirildi, SchnappDeck content-visibility + ticker duraklatma, FinDeck fixed-bg duzeltildi, tum 7 uygulamada AI chat flex-shrink/min-height/touch-action ve klavye scroll duzeltmeleri.",
+      "notes": "Live Gemini API balance auto-sync across all apps (25s/focus polling, FinDeck schema fix, unsyncedCalls queue, flash-lite-tts pricing)",
       "minNativeVersionCode": 20401,
-      "webVersion": "2.7.4",
+      "webVersion": "2.7.5",
       "webBundleUrl": "https://github.com/turantoprakbilge/DeckApps/releases/latest/download/VoyageDeck-web.zip",
-      "webBundleSha256": "ed69b2c57e2e4986e7d2cd2818e9c75fec1190be6c222e659bbe8be2ded8b8db"
+      "webBundleSha256": "95cddce3e781f8b83f8584ba0803e90c3c5af374c8bafd6fd5ce04554982cf77"
     },
     "deckapps": {
       "name": "DeckApps",
@@ -139,11 +139,11 @@
       "apkUrl": "https://github.com/turantoprakbilge/DeckApps/releases/latest/download/FinDeck-v1.2.1-release.apk",
       "apkSha256": "ea1752bd4b02b0bfb30dcf7a547a75eaa3a0c6a7fc7b79600b2f41de90353051",
       "releaseUrl": "https://github.com/turantoprakbilge/DeckApps/releases/latest",
-      "notes": "Mobil kaydirma & AI sohbet performans duzeltmeleri: backdrop-filter blur/mask kaldirildi, SchnappDeck content-visibility + ticker duraklatma, FinDeck fixed-bg duzeltildi, tum 7 uygulamada AI chat flex-shrink/min-height/touch-action ve klavye scroll duzeltmeleri.",
+      "notes": "Live Gemini API balance auto-sync across all apps (25s/focus polling, FinDeck schema fix, unsyncedCalls queue, flash-lite-tts pricing)",
       "minNativeVersionCode": 10000,
-      "webVersion": "1.2.2",
+      "webVersion": "1.2.3",
       "webBundleUrl": "https://github.com/turantoprakbilge/DeckApps/releases/latest/download/FinDeck-web.zip",
-      "webBundleSha256": "6b8bc1e55dda9bbc13b65c50134fa6bd0336e2ace5c85a92f5ac4807c53e6659"
+      "webBundleSha256": "3347b9dd28c3e36a7a13533a6b4965363f935be154cefd3a10e528f4ceb96858"
     }
   },
   "macosDesktopApps": {
