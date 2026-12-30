@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-29T18:53:26Z",
+  "updatedAt": "2026-12-30T13:54:42Z",
   "signingCertSha256": "C9:96:D1:51:67:3F:B9:01:27:1D:2F:F8:3D:DD:F1:87:95:55:2E:86:08:BC:83:11:DF:41:DA:4A:90:88:AA:2A",
   "apps": {
     "navdeck": {
@@ -91,21 +91,21 @@
     "vitaldeck": {
       "name": "VitalDeck",
       "packageId": "com.turantoprak.vitaldeck",
-      "version": "1.8.0",
-      "versionCode": 10800,
-      "apkUrl": "https://github.com/turantoprakbilge/DeckApps/releases/latest/download/VitalDeck-v1.8.0-release.apk",
-      "apkSha256": "130458bd2ef065b44b7f5668e1359c783a27a4986eeabb87fc699bec1bd4b929",
+      "version": "2.1.0",
+      "versionCode": 20100,
+      "apkUrl": "https://github.com/turantoprakbilge/DeckApps/releases/latest/download/VitalDeck-v2.1.0-release.apk",
+      "apkSha256": "747e416a71b6b9b3b09249b4385034e9353ba390ebc3756801c50e19a8d213a2",
       "releaseUrl": "https://github.com/turantoprakbilge/DeckApps/releases/latest",
-      "notes": "Non-blocking docked AI side/bottom panes (zero blur, zero scrim) with live screen context.",
+      "notes": "Direct 30s raw ECG_RAW_PRO trigger & waveform preview, PPG vascular morphology (Crest Time & Reflection Index), and Vascular/BP Risk Awareness panel.",
       "mac": {
         "version": "1.4.0",
         "arm64DmgUrl": "https://github.com/turantoprakbilge/DeckApps/releases/latest/download/VitalDeck-v1.4.0-mac-arm64.dmg",
         "x64DmgUrl": "https://github.com/turantoprakbilge/DeckApps/releases/latest/download/VitalDeck-v1.4.0-mac-x64.dmg"
       },
-      "minNativeVersionCode": 10800,
-      "webVersion": "1.8.1",
+      "minNativeVersionCode": 20100,
+      "webVersion": "2.1.0",
       "webBundleUrl": "https://github.com/turantoprakbilge/DeckApps/releases/latest/download/VitalDeck-web.zip",
-      "webBundleSha256": "26edf199a703e67712a885cdcd6b696e4847a3d27b676a5a699522885a72b1c2"
+      "webBundleSha256": "7e3601fbb24f0a0265b32bb022b813974b8a079b3500116f40af853a166acd7e"
     },
     "voyagedeck": {
       "name": "VoyageDeck",
