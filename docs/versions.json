@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-01T14:49:01Z",
+  "updatedAt": "2027-01-01T14:52:00Z",
   "signingCertSha256": "C9:96:D1:51:67:3F:B9:01:27:1D:2F:F8:3D:DD:F1:87:95:55:2E:86:08:BC:83:11:DF:41:DA:4A:90:88:AA:2A",
   "apps": {
     "navdeck": {
@@ -158,12 +158,12 @@
     "commanddeck": {
       "name": "CommandDeck",
       "packageId": "com.turantoprak.commanddeck",
-      "version": "1.0.0",
-      "versionCode": 10000,
-      "apkUrl": "https://github.com/turantoprakbilge/DeckApps/releases/latest/download/CommandDeck-v1.0.0-release.apk",
-      "apkSha256": "c28af555ff47e5e717ad5cbb94ae49cd1c09a7eeea24eee89e733ed704e4e9cd",
+      "version": "1.0.1",
+      "versionCode": 10001,
+      "apkUrl": "https://github.com/turantoprakbilge/DeckApps/releases/latest/download/CommandDeck-v1.0.1-release.apk",
+      "apkSha256": "53d5994d0372ceac348f4ab0543288e4d325c6c482c924013ba61224af36fb57",
       "releaseUrl": "https://github.com/turantoprakbilge/DeckApps/releases/latest",
-      "notes": "Initial Android standalone release: 16 personalized agents, touch-enabled 3D Atlas, Today briefing canvas, Gemini 3.8 TTS studio podcasts, and DeckSecureVault peer sync."
+      "notes": "Fixes Android black-screen startup hang by moving DeckSecureVault peer sync off the JS startup thread, switching Vite build to relative ./assets paths (es2020), adding dark/v27 Android styles, and adding a visible startup error/watchdog screen."
     }
   },
   "macosDesktopApps": {
