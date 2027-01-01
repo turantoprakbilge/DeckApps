@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-01T19:30:00Z",
+  "updatedAt": "2027-01-01T19:31:53Z",
   "signingCertSha256": "C9:96:D1:51:67:3F:B9:01:27:1D:2F:F8:3D:DD:F1:87:95:55:2E:86:08:BC:83:11:DF:41:DA:4A:90:88:AA:2A",
   "apps": {
     "navdeck": {
@@ -106,16 +106,16 @@
       "apkUrl": "https://github.com/turantoprakbilge/DeckApps/releases/latest/download/VitalDeck-v2.2.1-release.apk",
       "apkSha256": "a52b363b57d95907a1c57ce544d44c4ad77ed17ce02b8350d6d80329577fbf9b",
       "releaseUrl": "https://github.com/turantoprakbilge/DeckApps/releases/latest",
-      "notes": "Synced live Google AI Ultra (5x) quota & credits ($20.98 / $40.00 = 52.5% left, bilgeturantoprak97@gmail.com) with accurate custom Free-tier rate limits (RPM 5, TPM 250k, RPD 20, Grounding 0). Preserves groundingRpd: 0 and fixes 0/0 -> 100% percentage edge cases.",
+      "notes": "v2.3.0: Calm Editorial Wellness redesign (Light & Dark), plain-language sensor storytelling, SleepArc & range strips, fixed stretched FAB / mobile header overflow / Sleep trend legend & empty slot, sleep-window lux & chronotype reliability guards.",
       "mac": {
         "version": "1.4.0",
         "arm64DmgUrl": "https://github.com/turantoprakbilge/DeckApps/releases/latest/download/VitalDeck-v1.4.0-mac-arm64.dmg",
         "x64DmgUrl": "https://github.com/turantoprakbilge/DeckApps/releases/latest/download/VitalDeck-v1.4.0-mac-x64.dmg"
       },
       "minNativeVersionCode": 20201,
-      "webVersion": "2.2.2",
+      "webVersion": "2.3.0",
       "webBundleUrl": "https://github.com/turantoprakbilge/DeckApps/releases/latest/download/VitalDeck-web.zip",
-      "webBundleSha256": "46e2cf8b73ab847de6140e80f564b7ca9932af7e5e7e144873f10a93f934fdee"
+      "webBundleSha256": "7d2167657cbb0aeb79da6c55e703d8ef3fd247ba0f15aa349abde325448ed1cf"
     },
     "voyagedeck": {
       "name": "VoyageDeck",
