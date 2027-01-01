@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-01T13:19:00Z",
+  "updatedAt": "2027-01-01T13:22:42Z",
   "signingCertSha256": "C9:96:D1:51:67:3F:B9:01:27:1D:2F:F8:3D:DD:F1:87:95:55:2E:86:08:BC:83:11:DF:41:DA:4A:90:88:AA:2A",
   "apps": {
     "navdeck": {
@@ -106,16 +106,16 @@
       "apkUrl": "https://github.com/turantoprakbilge/DeckApps/releases/latest/download/VitalDeck-v2.1.0-release.apk",
       "apkSha256": "747e416a71b6b9b3b09249b4385034e9353ba390ebc3756801c50e19a8d213a2",
       "releaseUrl": "https://github.com/turantoprakbilge/DeckApps/releases/latest",
-      "notes": "Direct 30s raw ECG_RAW_PRO trigger & waveform preview, PPG vascular morphology (Crest Time & Reflection Index), and Vascular/BP Risk Awareness panel.",
+      "notes": "v2.2.0: Compact science-based redesign, executive 7/14/30d reports with sparklines & Markdown/PDF export, Banister CTL/ATL/TSB + 80/20 zone split, RecoveryView crash fix, WCAG AA+ Light Mode, mobile modal fix, and de-jargonized plain UI (verified by E2E UAT).",
       "mac": {
         "version": "1.4.0",
         "arm64DmgUrl": "https://github.com/turantoprakbilge/DeckApps/releases/latest/download/VitalDeck-v1.4.0-mac-arm64.dmg",
         "x64DmgUrl": "https://github.com/turantoprakbilge/DeckApps/releases/latest/download/VitalDeck-v1.4.0-mac-x64.dmg"
       },
       "minNativeVersionCode": 20100,
-      "webVersion": "2.1.0",
+      "webVersion": "2.2.0",
       "webBundleUrl": "https://github.com/turantoprakbilge/DeckApps/releases/latest/download/VitalDeck-web.zip",
-      "webBundleSha256": "7e3601fbb24f0a0265b32bb022b813974b8a079b3500116f40af853a166acd7e"
+      "webBundleSha256": "49e2bfd629059d8d7e78385a3b54dce1b5fbcf5c40bc808d8a578793694a3501"
     },
     "voyagedeck": {
       "name": "VoyageDeck",
