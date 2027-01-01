@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-01T20:01:54Z",
+  "updatedAt": "2027-01-01T20:06:23Z",
   "signingCertSha256": "C9:96:D1:51:67:3F:B9:01:27:1D:2F:F8:3D:DD:F1:87:95:55:2E:86:08:BC:83:11:DF:41:DA:4A:90:88:AA:2A",
   "apps": {
     "navdeck": {
@@ -44,21 +44,21 @@
     "deutschdeck": {
       "name": "DeutschDeck",
       "packageId": "com.turantoprak.deutschdeck",
-      "version": "1.7.2",
-      "versionCode": 10702,
-      "apkUrl": "https://github.com/turantoprakbilge/DeckApps/releases/latest/download/DeutschDeck-v1.7.2-release.apk",
-      "apkSha256": "f71222dccab72a879b66a5cb633f13a7a83b960ebbe3de008644967d5e033350",
+      "version": "1.8.4",
+      "versionCode": 10804,
+      "apkUrl": "https://github.com/turantoprakbilge/DeckApps/releases/latest/download/DeutschDeck-v1.8.4-release.apk",
+      "apkSha256": "98f19cba22b327bc53eabec3f39a1a50f9bb2e9216c6a5a37e7a52acf90065d7",
       "releaseUrl": "https://github.com/turantoprakbilge/DeckApps/releases/latest",
-      "notes": "Show Gemini API Free/Paid/Legacy tier badges + dynamic per-model effort dropdowns across all Deck apps",
+      "notes": "Fix Android microphone permissions (RECORD_AUDIO + MODIFY_AUDIO_SETTINGS) and add native Android German speech dictation bridge",
       "mac": {
         "version": "1.2.0",
         "arm64DmgUrl": "https://github.com/turantoprakbilge/DeckApps/releases/latest/download/DeutschDeck-v1.2.0-mac-arm64.dmg",
         "x64DmgUrl": "https://github.com/turantoprakbilge/DeckApps/releases/latest/download/DeutschDeck-v1.2.0-mac-x64.dmg"
       },
       "minNativeVersionCode": 10702,
-      "webVersion": "1.8.3",
+      "webVersion": "1.8.4",
       "webBundleUrl": "https://github.com/turantoprakbilge/DeckApps/releases/latest/download/DeutschDeck-web.zip",
-      "webBundleSha256": "e3b5cdb8c99e371c4fb2689b4eefae3abcf57cf153b4dc5d749c74cf18553546"
+      "webBundleSha256": "10d106830c3813437b6429eb330ce784c4376d5b8e177a878a12a156b0a41291"
     },
     "schnappdeck": {
       "name": "SchnappDeck",
