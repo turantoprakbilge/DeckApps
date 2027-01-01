@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-01T13:08:00Z",
+  "updatedAt": "2027-01-01T13:19:00Z",
   "signingCertSha256": "C9:96:D1:51:67:3F:B9:01:27:1D:2F:F8:3D:DD:F1:87:95:55:2E:86:08:BC:83:11:DF:41:DA:4A:90:88:AA:2A",
   "apps": {
     "navdeck": {
@@ -134,12 +134,12 @@
     "deckapps": {
       "name": "DeckApps",
       "packageId": "com.turantoprak.deckapps",
-      "version": "1.4.0",
-      "versionCode": 10400,
-      "apkUrl": "https://github.com/turantoprakbilge/DeckApps/releases/latest/download/DeckApps-v1.4.0-release.apk",
-      "apkSha256": "5560ef813aca4eedf100fc1260712d2527ade1f67920e623af1dac58567e8ef1",
+      "version": "1.5.0",
+      "versionCode": 10500,
+      "apkUrl": "https://github.com/turantoprakbilge/DeckApps/releases/latest/download/DeckApps-v1.5.0-release.apk",
+      "apkSha256": "15dc80f0dff6b40c3828276ce3830295237270eb6cd4cde1d2e7676fff082890",
       "releaseUrl": "https://github.com/turantoprakbilge/DeckApps/releases/latest",
-      "notes": "Multi-user Google Sign-In + isolated per-account cloud sync (Cloudflare KV + central Google Drive 'DeckApps Cloud Storage' backup) across all 9 Deck Series apps. Owner-only AI key, FinDeck PSD2 & quota ledger remain strictly locked."
+      "notes": "Adds CommandDeck v1.0.0 to the native DeckApps Control catalog, DeckSecureVault peer sync, and 9-app Gemini credit ledger."
     },
     "findeck": {
       "name": "FinDeck",
