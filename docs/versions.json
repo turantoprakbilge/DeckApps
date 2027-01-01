@@ -1,16 +1,16 @@
 {
-  "updatedAt": "2027-01-01T20:11:50Z",
+  "updatedAt": "2027-01-01T20:13:24Z",
   "signingCertSha256": "C9:96:D1:51:67:3F:B9:01:27:1D:2F:F8:3D:DD:F1:87:95:55:2E:86:08:BC:83:11:DF:41:DA:4A:90:88:AA:2A",
   "apps": {
     "navdeck": {
       "name": "NavDeck",
       "packageId": "com.turantoprak.navdeck",
-      "version": "2.8.4",
-      "versionCode": 20804,
-      "apkUrl": "https://github.com/turantoprakbilge/DeckApps/releases/latest/download/NavDeck-v2.8.4-release.apk",
-      "apkSha256": "1d0920f5e1675ffbed37e7343482b5f3c7847b467f753ce6f2462b8c8c32d04c",
+      "version": "2.8.5",
+      "versionCode": 20805,
+      "apkUrl": "https://github.com/turantoprakbilge/DeckApps/releases/latest/download/NavDeck-v2.8.5-release.apk",
+      "apkSha256": "95ee1093d32a01b95a22cfe2570ada0f88bc02e772b8f12cce2dd00a6987fafc",
       "releaseUrl": "https://github.com/turantoprakbilge/DeckApps/releases/latest",
-      "notes": "Fix Ctrl+F find-in-page when WebView2 page has focus.",
+      "notes": "Add small crisp logos, icons, and visual shapes across buttons, tabs, quick actions, filters, KPIs, and vault/OTA cards to make labels self-explanatory.",
       "windows": {
         "version": "2.5.5",
         "x64ZipUrl": "https://github.com/turantoprakbilge/DeckApps/releases/latest/download/NavDeck-v2.5.5-win-x64.zip",
@@ -134,12 +134,12 @@
     "deckapps": {
       "name": "DeckApps",
       "packageId": "com.turantoprak.deckapps",
-      "version": "1.6.2",
-      "versionCode": 10602,
-      "apkUrl": "https://github.com/turantoprakbilge/DeckApps/releases/latest/download/DeckApps-v1.6.2-release.apk",
-      "apkSha256": "8f03c327619be642bf5b7c876e15d420339eb44ac7a3b22717852b1c1e534877",
+      "version": "1.6.3",
+      "versionCode": 10603,
+      "apkUrl": "https://github.com/turantoprakbilge/DeckApps/releases/latest/download/DeckApps-v1.6.3-release.apk",
+      "apkSha256": "48e0cafa49e9cc1d0e4f9794d86997dda58f2f99410aa1d597ef3f471e1685c7",
       "releaseUrl": "https://github.com/turantoprakbilge/DeckApps/releases/latest",
-      "notes": "UI polish release: Gemini API Credits card now clearly distinguishes monthly vs. all-time spend/calls per app, adds Grounding 0/0 and active tier label to the rate-limits line, fixes the red \"Last error: null\" bug on the Google Drive Central Storage card, and syncs live Google AI Ultra 5x balance ($20.98 / $40.00, 52.5% left)."
+      "notes": "Add small crisp logos, icons, and visual shapes across buttons, tabs, quick actions, filters, KPIs, and vault/OTA cards to make labels self-explanatory."
     },
     "findeck": {
       "name": "FinDeck",
