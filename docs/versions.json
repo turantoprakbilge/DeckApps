@@ -1,16 +1,16 @@
 {
-    "updatedAt":  "2027-01-01T18:40:50Z",
+    "updatedAt":  "2027-01-01T18:45:12Z",
     "signingCertSha256":  "C9:96:D1:51:67:3F:B9:01:27:1D:2F:F8:3D:DD:F1:87:95:55:2E:86:08:BC:83:11:DF:41:DA:4A:90:88:AA:2A",
     "apps":  {
                  "navdeck":  {
                                  "name":  "NavDeck",
                                  "packageId":  "com.turantoprak.navdeck",
-                                 "version":  "2.8.1",
-                                 "versionCode":  20801,
-                                 "apkUrl":  "https://github.com/turantoprakbilge/DeckApps/releases/latest/download/NavDeck-v2.8.1-release.apk",
-                                 "apkSha256":  "7bbf3892bb063908ed00c646b5f2374505d649fa85d05ddfdabfad02622abb00",
+                                 "version":  "2.8.2",
+                                 "versionCode":  20802,
+                                 "apkUrl":  "https://github.com/turantoprakbilge/DeckApps/releases/latest/download/NavDeck-v2.8.2-release.apk",
+                                 "apkSha256":  "56029b232516a05a68aee297c7c567b93ed053a3346463358f853c5c71d05386",
                                  "releaseUrl":  "https://github.com/turantoprakbilge/DeckApps/releases/latest",
-                                 "notes":  "Windows v2.5.1: fixed off-center tab loading spinner geometry and added lightweight, compositor-only animations across desktop chrome (hover/press, popups, omnibox focus ring, tabs, FindBar, BookmarksBar, SidePanel, progress bar), YouTube/HTML5 fullscreen transitions with exit hint pill, and internal UI views/dialogs/toasts (zero idle GPU overhead, respects reduced-motion).",
+                                 "notes":  "Android v2.8.2 + Windows v2.5.1: Instant auto-translation on text highlight with zero extra steps — native floating translation card on desktop (smart EN/TR/DE flipping, Google GTX + MyMemory cache, Copy/Studio/Ask AI, live mirror into Translate Studio, skips password/OTP/card fields) and docked bottom ActionMode translation bar on Android (live handle-drag updates, Google GTX + cache, EN/TR/DE chips, Copy/Speak/Save B1/Studio/Gemini, Settings toggle). Also includes Windows v2.5.1 spinner geometry fix and compositor-only UI animations.",
                                  "windows":  {
                                                  "version":  "2.5.1",
                                                  "x64ZipUrl":  "https://github.com/turantoprakbilge/DeckApps/releases/latest/download/NavDeck-v2.5.1-win-x64.zip",
