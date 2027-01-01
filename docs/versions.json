@@ -1,24 +1,24 @@
 {
-    "updatedAt":  "2027-01-01T19:12:02Z",
+    "updatedAt":  "2027-01-01T19:29:19Z",
     "signingCertSha256":  "C9:96:D1:51:67:3F:B9:01:27:1D:2F:F8:3D:DD:F1:87:95:55:2E:86:08:BC:83:11:DF:41:DA:4A:90:88:AA:2A",
     "apps":  {
                  "navdeck":  {
                                  "name":  "NavDeck",
                                  "packageId":  "com.turantoprak.navdeck",
-                                 "version":  "2.8.3",
-                                 "versionCode":  20803,
-                                 "apkUrl":  "https://github.com/turantoprakbilge/DeckApps/releases/latest/download/NavDeck-v2.8.3-release.apk",
-                                 "apkSha256":  "5e7bec9b1a4e6980752894ba964ef31ff29f3bf8eb6499dfe5d31e0ef3558091",
+                                 "version":  "2.8.4",
+                                 "versionCode":  20804,
+                                 "apkUrl":  "https://github.com/turantoprakbilge/DeckApps/releases/latest/download/NavDeck-v2.8.4-release.apk",
+                                 "apkSha256":  "1d0920f5e1675ffbed37e7343482b5f3c7847b467f753ce6f2462b8c8c32d04c",
                                  "releaseUrl":  "https://github.com/turantoprakbilge/DeckApps/releases/latest",
-                                 "notes":  "Windows v2.5.2: Fixed Windows Hello WinRT ABI crash and added re-entrancy guard; added Chrome/Brave-style inline omnibox autocomplete, host-prefix \u0026 domain-rollup ranking, open-tab switching, and cached history/bookmarks/top-sites; fixed CS8602 warning in DeckAccountClient. Android v2.8.3: Upgraded omnibox ranking with host-prefix priority, domain rollup, open-tab switching, and guarded focus/text updates.",
+                                 "notes":  "Auto-key NavVault from the 24-word Sync Chain on Windows \u0026 Android (no separate master password prompt).",
                                  "windows":  {
-                                                 "version":  "2.5.2",
-                                                 "x64ZipUrl":  "https://github.com/turantoprakbilge/DeckApps/releases/latest/download/NavDeck-v2.5.2-win-x64.zip",
-                                                 "arm64ZipUrl":  "https://github.com/turantoprakbilge/DeckApps/releases/latest/download/NavDeck-v2.5.2-win-arm64.zip",
-                                                 "x86ZipUrl":  "https://github.com/turantoprakbilge/DeckApps/releases/latest/download/NavDeck-v2.5.2-win-x86.zip",
-                                                 "x64StandaloneZipUrl":  "https://github.com/turantoprakbilge/DeckApps/releases/latest/download/NavDeck-v2.5.2-win-x64-standalone.zip",
-                                                 "arm64StandaloneZipUrl":  "https://github.com/turantoprakbilge/DeckApps/releases/latest/download/NavDeck-v2.5.2-win-arm64-standalone.zip",
-                                                 "x86StandaloneZipUrl":  "https://github.com/turantoprakbilge/DeckApps/releases/latest/download/NavDeck-v2.5.2-win-x86-standalone.zip",
+                                                 "version":  "2.5.3",
+                                                 "x64ZipUrl":  "https://github.com/turantoprakbilge/DeckApps/releases/latest/download/NavDeck-v2.5.3-win-x64.zip",
+                                                 "arm64ZipUrl":  "https://github.com/turantoprakbilge/DeckApps/releases/latest/download/NavDeck-v2.5.3-win-arm64.zip",
+                                                 "x86ZipUrl":  "https://github.com/turantoprakbilge/DeckApps/releases/latest/download/NavDeck-v2.5.3-win-x86.zip",
+                                                 "x64StandaloneZipUrl":  "https://github.com/turantoprakbilge/DeckApps/releases/latest/download/NavDeck-v2.5.3-win-x64-standalone.zip",
+                                                 "arm64StandaloneZipUrl":  "https://github.com/turantoprakbilge/DeckApps/releases/latest/download/NavDeck-v2.5.3-win-arm64-standalone.zip",
+                                                 "x86StandaloneZipUrl":  "https://github.com/turantoprakbilge/DeckApps/releases/latest/download/NavDeck-v2.5.3-win-x86-standalone.zip",
                                                  "checksumsUrl":  "https://github.com/turantoprakbilge/DeckApps/releases/latest/download/SHA256SUMS-navdeck-win.txt"
                                              }
                              },
