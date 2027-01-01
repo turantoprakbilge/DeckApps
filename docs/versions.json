@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-01T19:50:30Z",
+  "updatedAt": "2027-01-01T20:01:54Z",
   "signingCertSha256": "C9:96:D1:51:67:3F:B9:01:27:1D:2F:F8:3D:DD:F1:87:95:55:2E:86:08:BC:83:11:DF:41:DA:4A:90:88:AA:2A",
   "apps": {
     "navdeck": {
@@ -30,16 +30,16 @@
       "apkUrl": "https://github.com/turantoprakbilge/DeckApps/releases/latest/download/CareerDeck-v1.7.2-release.apk",
       "apkSha256": "1edde9a5fa9a0b86ea38425e82a8c81bb7c87fcf595974214ddf4e73e92d8d55",
       "releaseUrl": "https://github.com/turantoprakbilge/DeckApps/releases/latest",
-      "notes": "Fix mobile chat window height/layout + auto-retry Gemini API 429 quota errors (google_search grounding & model fallback)",
+      "notes": "Show Gemini API Free/Paid/Legacy tier badges + dynamic per-model effort dropdowns across all Deck apps",
       "mac": {
         "version": "1.2.0",
         "arm64DmgUrl": "https://github.com/turantoprakbilge/DeckApps/releases/latest/download/CareerDeck-v1.2.0-mac-arm64.dmg",
         "x64DmgUrl": "https://github.com/turantoprakbilge/DeckApps/releases/latest/download/CareerDeck-v1.2.0-mac-x64.dmg"
       },
       "minNativeVersionCode": 10702,
-      "webVersion": "1.7.4",
+      "webVersion": "1.7.5",
       "webBundleUrl": "https://github.com/turantoprakbilge/DeckApps/releases/latest/download/CareerDeck-web.zip",
-      "webBundleSha256": "37f77e4e33129818fc6c8e95ce9c823d2e03a7565c5a8fbe4d8979a07daeddaa"
+      "webBundleSha256": "6541cff4f0588cd0cc84a90625c29faa7830ed77a0e131a8b7729dc4120cc325"
     },
     "deutschdeck": {
       "name": "DeutschDeck",
@@ -49,16 +49,16 @@
       "apkUrl": "https://github.com/turantoprakbilge/DeckApps/releases/latest/download/DeutschDeck-v1.7.2-release.apk",
       "apkSha256": "f71222dccab72a879b66a5cb633f13a7a83b960ebbe3de008644967d5e033350",
       "releaseUrl": "https://github.com/turantoprakbilge/DeckApps/releases/latest",
-      "notes": "Fix mobile chat window height/layout + auto-retry Gemini API 429 quota errors (google_search grounding & model fallback)",
+      "notes": "Show Gemini API Free/Paid/Legacy tier badges + dynamic per-model effort dropdowns across all Deck apps",
       "mac": {
         "version": "1.2.0",
         "arm64DmgUrl": "https://github.com/turantoprakbilge/DeckApps/releases/latest/download/DeutschDeck-v1.2.0-mac-arm64.dmg",
         "x64DmgUrl": "https://github.com/turantoprakbilge/DeckApps/releases/latest/download/DeutschDeck-v1.2.0-mac-x64.dmg"
       },
       "minNativeVersionCode": 10702,
-      "webVersion": "1.8.2",
+      "webVersion": "1.8.3",
       "webBundleUrl": "https://github.com/turantoprakbilge/DeckApps/releases/latest/download/DeutschDeck-web.zip",
-      "webBundleSha256": "ed2b724cc3bf061713c119f9a0dbd9ff50634cb214e23ad6d419fa5d7569bd6e"
+      "webBundleSha256": "e3b5cdb8c99e371c4fb2689b4eefae3abcf57cf153b4dc5d749c74cf18553546"
     },
     "schnappdeck": {
       "name": "SchnappDeck",
@@ -68,16 +68,16 @@
       "apkUrl": "https://github.com/turantoprakbilge/DeckApps/releases/latest/download/SchnappDeck-v1.8.2-release.apk",
       "apkSha256": "540fc081690481287cb6fcd4684ff039595b8e3b73b84f520b8f676cf2eccdc2",
       "releaseUrl": "https://github.com/turantoprakbilge/DeckApps/releases/latest",
-      "notes": "Fix mobile chat window height/layout + auto-retry Gemini API 429 quota errors (google_search grounding & model fallback)",
+      "notes": "Show Gemini API Free/Paid/Legacy tier badges + dynamic per-model effort dropdowns across all Deck apps",
       "mac": {
         "version": "1.4.0",
         "arm64DmgUrl": "https://github.com/turantoprakbilge/DeckApps/releases/latest/download/SchnappDeck-v1.4.0-mac-arm64.dmg",
         "x64DmgUrl": "https://github.com/turantoprakbilge/DeckApps/releases/latest/download/SchnappDeck-v1.4.0-mac-x64.dmg"
       },
       "minNativeVersionCode": 10802,
-      "webVersion": "1.8.6",
+      "webVersion": "1.8.7",
       "webBundleUrl": "https://github.com/turantoprakbilge/DeckApps/releases/latest/download/SchnappDeck-web.zip",
-      "webBundleSha256": "74a883ec72b7ad38b9a6d3b82d7295e3ba5db6e3d8c17cad33cf099e9b133782"
+      "webBundleSha256": "9f791c971517b9177c9cab9edbaef119cda8d0aad55ed805bf3673374db58e6f"
     },
     "signaldeck": {
       "name": "SignalDeck",
@@ -87,16 +87,16 @@
       "apkUrl": "https://github.com/turantoprakbilge/DeckApps/releases/latest/download/SignalDeck-v1.5.2-release.apk",
       "apkSha256": "f1d74be7acfe5c68f776352782bb674fb3eedcf77eb73ad6146b4667a6c49e25",
       "releaseUrl": "https://github.com/turantoprakbilge/DeckApps/releases/latest",
-      "notes": "Fix mobile chat window height/layout + auto-retry Gemini API 429 quota errors (google_search grounding & model fallback)",
+      "notes": "Show Gemini API Free/Paid/Legacy tier badges + dynamic per-model effort dropdowns across all Deck apps",
       "mac": {
         "version": "1.2.0",
         "arm64DmgUrl": "https://github.com/turantoprakbilge/DeckApps/releases/latest/download/SignalDeck-v1.2.0-mac-arm64.dmg",
         "x64DmgUrl": "https://github.com/turantoprakbilge/DeckApps/releases/latest/download/SignalDeck-v1.2.0-mac-x64.dmg"
       },
       "minNativeVersionCode": 10502,
-      "webVersion": "1.5.4",
+      "webVersion": "1.5.5",
       "webBundleUrl": "https://github.com/turantoprakbilge/DeckApps/releases/latest/download/SignalDeck-web.zip",
-      "webBundleSha256": "88e2ace26cf833f7c0f3a81919f407ddd39287ab2b6ea0f8b25216910a6a5b9b"
+      "webBundleSha256": "1442614ad9bc372823cb5418d98e012ccd4201a076d14fd8389843399ca11270"
     },
     "vitaldeck": {
       "name": "VitalDeck",
@@ -106,16 +106,16 @@
       "apkUrl": "https://github.com/turantoprakbilge/DeckApps/releases/latest/download/VitalDeck-v2.2.1-release.apk",
       "apkSha256": "a52b363b57d95907a1c57ce544d44c4ad77ed17ce02b8350d6d80329577fbf9b",
       "releaseUrl": "https://github.com/turantoprakbilge/DeckApps/releases/latest",
-      "notes": "Fix mobile chat window height/layout + auto-retry Gemini API 429 quota errors (google_search grounding & model fallback)",
+      "notes": "Show Gemini API Free/Paid/Legacy tier badges + dynamic per-model effort dropdowns across all Deck apps",
       "mac": {
         "version": "1.4.0",
         "arm64DmgUrl": "https://github.com/turantoprakbilge/DeckApps/releases/latest/download/VitalDeck-v1.4.0-mac-arm64.dmg",
         "x64DmgUrl": "https://github.com/turantoprakbilge/DeckApps/releases/latest/download/VitalDeck-v1.4.0-mac-x64.dmg"
       },
       "minNativeVersionCode": 20201,
-      "webVersion": "2.3.1",
+      "webVersion": "2.3.2",
       "webBundleUrl": "https://github.com/turantoprakbilge/DeckApps/releases/latest/download/VitalDeck-web.zip",
-      "webBundleSha256": "b98a33c64d3d671c732ab57b46c87dac12cc32d36b4888aa095903b857f734c3"
+      "webBundleSha256": "191ead8fdab5b6610c6ff93abbaf803644a374d90816fef6aa3d04601564cee0"
     },
     "voyagedeck": {
       "name": "VoyageDeck",
@@ -125,11 +125,11 @@
       "apkUrl": "https://github.com/turantoprakbilge/DeckApps/releases/latest/download/VoyageDeck-v2.8.2-release.apk",
       "apkSha256": "11be638f4ca6fbe9dad3427a16eca741667b99bae5dc0c1977a8a5a430ee4fc6",
       "releaseUrl": "https://github.com/turantoprakbilge/DeckApps/releases/latest",
-      "notes": "Fix mobile chat window height/layout + auto-retry Gemini API 429 quota errors (google_search grounding & model fallback)",
+      "notes": "Show Gemini API Free/Paid/Legacy tier badges + dynamic per-model effort dropdowns across all Deck apps",
       "minNativeVersionCode": 20802,
-      "webVersion": "2.8.4",
+      "webVersion": "2.8.5",
       "webBundleUrl": "https://github.com/turantoprakbilge/DeckApps/releases/latest/download/VoyageDeck-web.zip",
-      "webBundleSha256": "fa5fb050707f62bf8f0ab7e943a9bb2546a539308fa339cb81d3742dc1a05aa1"
+      "webBundleSha256": "c1de496f46fda82057b2d9e7cdbbfb13836047df0bac2c4ffa73abc3fe483a28"
     },
     "deckapps": {
       "name": "DeckApps",
@@ -149,11 +149,11 @@
       "apkUrl": "https://github.com/turantoprakbilge/DeckApps/releases/latest/download/FinDeck-v1.3.2-release.apk",
       "apkSha256": "85207891000a47228de737ff980e130d1d0ff93b232dda3c960b6dcb211d439c",
       "releaseUrl": "https://github.com/turantoprakbilge/DeckApps/releases/latest",
-      "notes": "Fix mobile chat window height/layout + auto-retry Gemini API 429 quota errors (google_search grounding & model fallback)",
+      "notes": "Show Gemini API Free/Paid/Legacy tier badges + dynamic per-model effort dropdowns across all Deck apps",
       "minNativeVersionCode": 10302,
-      "webVersion": "1.4.2",
+      "webVersion": "1.4.3",
       "webBundleUrl": "https://github.com/turantoprakbilge/DeckApps/releases/latest/download/FinDeck-web.zip",
-      "webBundleSha256": "53c8aa35b4150fb3df4cefadaec65f97a859f5c4868f6815f375f004381df8c4"
+      "webBundleSha256": "966e8104a8394c439afa0be312401b69cd83cfc709c8b3d0f6240ecaef20d84d"
     },
     "commanddeck": {
       "name": "CommandDeck",
@@ -163,11 +163,11 @@
       "apkUrl": "https://github.com/turantoprakbilge/DeckApps/releases/latest/download/CommandDeck-v2.1.0-release.apk",
       "apkSha256": "80a14b1a85bdcaa293132f246681309ba7e2d81ada191413b4b6c09a8f673387",
       "releaseUrl": "https://github.com/turantoprakbilge/DeckApps/releases/latest",
-      "notes": "Fix mobile chat window height/layout + auto-retry Gemini API 429 quota errors (google_search grounding & model fallback)",
+      "notes": "Show Gemini API Free/Paid/Legacy tier badges + dynamic per-model effort dropdowns across all Deck apps",
       "minNativeVersionCode": 20001,
-      "webVersion": "2.1.1",
+      "webVersion": "2.1.2",
       "webBundleUrl": "https://github.com/turantoprakbilge/DeckApps/releases/latest/download/CommandDeck-web.zip",
-      "webBundleSha256": "db191262fcb2d5ca1cccc332a986785bff8dbd11ad159840bce4c588d7120924"
+      "webBundleSha256": "ede17fa67f24e18d1ac00317d6685daa555647d246f2ef89aaa00d00766ed7ef"
     }
   },
   "macosDesktopApps": {
