@@ -270,6 +270,20 @@
       color: var(--muted);
     }
 
+    .ota-badge {
+      display: inline-block;
+      margin-left: 6px;
+      padding: 1px 7px;
+      border-radius: 999px;
+      font-size: 10.5px;
+      font-weight: 700;
+      vertical-align: middle;
+      color: var(--accent);
+      background: color-mix(in srgb, var(--accent) 13%, transparent);
+      border: 1px solid color-mix(in srgb, var(--accent) 34%, transparent);
+      white-space: nowrap;
+    }
+
     .desc {
       margin: 0;
       color: var(--muted);
@@ -469,7 +483,7 @@
             <img class="app-icon" src="./icons/deckapps.png" width="68" height="68" alt="DeckApps Control Center icon" />
             <div>
               <h2 class="app-title">DeckApps Control Center</h2>
-              <div class="app-meta">v1.5.0 · com.turantoprak.deckapps · Android</div>
+              <div class="app-meta">v1.6.0 · com.turantoprak.deckapps · Android</div>
             </div>
           </div>
           <p class="desc">
@@ -482,8 +496,8 @@
             <li>GOOGLE SIGN-IN</li>
           </ul>
           <div class="card-actions">
-            <a class="btn btn-primary" href="./downloads/DeckApps-v1.5.0-release.apk" download="DeckApps-v1.5.0-release.apk" data-deck-apk="DeckApps-v1.5.0-release.apk" data-deck-slug="deckapps" data-deck-worker="https://deck-ai-vault.turantoprakbilge.workers.dev/dl/DeckApps-v1.5.0-release.apk">Download Control Center APK</a>
-            <a class="btn" href="https://deck-ai-vault.turantoprakbilge.workers.dev/dl/DeckApps-v1.5.0-release.apk?wrap=zip" download="DeckApps-v1.5.0-release-apk.zip">ZIP Bypass (Brave)</a>
+            <a class="btn btn-primary" href="./downloads/DeckApps-v1.6.0-release.apk" download="DeckApps-v1.6.0-release.apk" data-deck-apk="DeckApps-v1.6.0-release.apk" data-deck-slug="deckapps" data-deck-worker="https://deck-ai-vault.turantoprakbilge.workers.dev/dl/DeckApps-v1.6.0-release.apk">Download Control Center APK</a>
+            <a class="btn" href="https://deck-ai-vault.turantoprakbilge.workers.dev/dl/DeckApps-v1.6.0-release.apk?wrap=zip" download="DeckApps-v1.6.0-release-apk.zip">ZIP Bypass (Brave)</a>
             <a class="btn" href="./get.html">Brave İndirme Sayfası</a>
           </div>
         </article>
@@ -623,7 +637,7 @@
             <img class="app-icon" src="./icons/vitaldeck.png" width="68" height="68" alt="VitalDeck icon" />
             <div>
               <h2 class="app-title">VitalDeck</h2>
-              <div class="app-meta">v2.1.0 · com.turantoprak.vitaldeck · Android + macOS v1.4.0</div>
+              <div class="app-meta">v2.1.0 · com.turantoprak.vitaldeck · Android + macOS v1.4.0<span class="ota-badge" data-deck-ota="vitaldeck">Web OTA v2.2.0</span></div>
             </div>
           </div>
           <p class="desc">
@@ -833,6 +847,36 @@
         }
         return manifestPromise;
       };
+      const cmpSemver = (a, b) => {
+        const parse = (v) => String(v || '0.0.0').trim().replace(/^v/i, '').split(/[-+]/)[0].split('.').map((x) => Number(x) || 0);
+        const pa = parse(a);
+        const pb = parse(b);
+        for (let i = 0; i < 3; i++) {
+          if ((pa[i] || 0) !== (pb[i] || 0)) return (pa[i] || 0) - (pb[i] || 0);
+        }
+        return 0;
+      };
+      getManifest().then((manifest) => {
+        if (!manifest?.apps) return;
+        document.querySelectorAll('a[data-deck-slug]').forEach((link) => {
+          const slug = link.getAttribute('data-deck-slug');
+          const app = manifest.apps[slug];
+          const meta = link.closest('.card')?.querySelector('.app-meta');
+          if (!app || !meta) return;
+          const existing = meta.querySelector('.ota-badge');
+          if (existing) existing.remove();
+          if (app.version && app.packageId && meta.firstChild?.nodeType === Node.TEXT_NODE) {
+            meta.firstChild.nodeValue = meta.firstChild.nodeValue.replace(/^v[0-9]+\.[0-9]+\.[0-9]+ · /, `v${app.version} · `);
+          }
+          if (app.webVersion && cmpSemver(app.webVersion, app.version) > 0) {
+            const badge = document.createElement('span');
+            badge.className = 'ota-badge';
+            badge.setAttribute('data-deck-ota', slug);
+            badge.textContent = `Web OTA v${app.webVersion}`;
+            meta.appendChild(badge);
+          }
+        });
+      });
       const fmtMB = (b) => `${(b / (1024 * 1024)).toFixed(2)} MB`;
       const ensureStatusBox = (card) => {
         let box = card.querySelector('.dl-status');

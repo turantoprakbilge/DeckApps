@@ -491,7 +491,19 @@
         elIcon.src = `./icons/${info.slug}.png`;
         elIcon.alt = `${info.name} simgesi`;
         elName.textContent = info.name;
-        elMeta.textContent = `v${info.version} · ${info.packageId}`;
+        const cmpSemver = (a, b) => {
+          const parse = (v) => String(v || "0.0.0").trim().replace(/^v/i, "").split(/[-+]/)[0].split(".").map((x) => Number(x) || 0);
+          const pa = parse(a);
+          const pb = parse(b);
+          for (let i = 0; i < 3; i++) {
+            if ((pa[i] || 0) !== (pb[i] || 0)) return (pa[i] || 0) - (pb[i] || 0);
+          }
+          return 0;
+        };
+        const otaSuffix = info.webVersion && cmpSemver(info.webVersion, info.version) > 0
+          ? ` · Web OTA v${info.webVersion}`
+          : "";
+        elMeta.textContent = `v${info.version} · ${info.packageId}${otaSuffix}`;
         elSha.textContent = info.apkSha256 ? `${info.apkSha256.slice(0, 12)}...` : "doğrulanıyor";
         elSize.textContent = info.sizeLabel || (LARGE_SLUGS.has(info.slug) ? "~69 MB" : "2–6 MB");
 
@@ -581,6 +593,7 @@
               name: pickedSlug === "deckapps" ? "DeckApps Control Center" : (picked.name || pickedSlug),
               packageId: picked.packageId || "",
               version: picked.version || "1.0.0",
+              webVersion: picked.webVersion || "",
               apkSha256: picked.apkSha256 || "",
               filename,
               sameOrigin: pickedSlug === "deckapps",

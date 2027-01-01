@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-01T13:22:42Z",
+  "updatedAt": "2027-01-01T14:49:01Z",
   "signingCertSha256": "C9:96:D1:51:67:3F:B9:01:27:1D:2F:F8:3D:DD:F1:87:95:55:2E:86:08:BC:83:11:DF:41:DA:4A:90:88:AA:2A",
   "apps": {
     "navdeck": {
@@ -134,12 +134,12 @@
     "deckapps": {
       "name": "DeckApps",
       "packageId": "com.turantoprak.deckapps",
-      "version": "1.5.0",
-      "versionCode": 10500,
-      "apkUrl": "https://github.com/turantoprakbilge/DeckApps/releases/latest/download/DeckApps-v1.5.0-release.apk",
-      "apkSha256": "15dc80f0dff6b40c3828276ce3830295237270eb6cd4cde1d2e7676fff082890",
+      "version": "1.6.0",
+      "versionCode": 10600,
+      "apkUrl": "https://github.com/turantoprakbilge/DeckApps/releases/latest/download/DeckApps-v1.6.0-release.apk",
+      "apkSha256": "da362939ca20bd173a731542fb6a70f7576ff15c434621f9a520ea2ac02d63db",
       "releaseUrl": "https://github.com/turantoprakbilge/DeckApps/releases/latest",
-      "notes": "Adds CommandDeck v1.0.0 to the native DeckApps Control catalog, DeckSecureVault peer sync, and 9-app Gemini credit ledger."
+      "notes": "Detects and displays Web OTA (webVersion) updates across all Deck apps alongside APK updates, with live webVersion hydration on the DeckApps Hub storefront."
     },
     "findeck": {
       "name": "FinDeck",
