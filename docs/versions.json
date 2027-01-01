@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-01T17:04:00Z",
+  "updatedAt": "2027-01-01T17:17:00Z",
   "signingCertSha256": "C9:96:D1:51:67:3F:B9:01:27:1D:2F:F8:3D:DD:F1:87:95:55:2E:86:08:BC:83:11:DF:41:DA:4A:90:88:AA:2A",
   "apps": {
     "navdeck": {
@@ -68,16 +68,16 @@
       "apkUrl": "https://github.com/turantoprakbilge/DeckApps/releases/latest/download/SchnappDeck-v1.8.2-release.apk",
       "apkSha256": "540fc081690481287cb6fcd4684ff039595b8e3b73b84f520b8f676cf2eccdc2",
       "releaseUrl": "https://github.com/turantoprakbilge/DeckApps/releases/latest",
-      "notes": "AI Subscriptions Tracker overhaul (v1.8.3 Web OTA): restored full regional AI subscription pricing on Android mobile via shared server/ai-pricing-core.mjs + compact localStorage cache + persistent tracking/overrides/history; expanded from 16 to all 28 AI services (dynamic OpenTheRank discovery + Midjourney + ElevenLabs Scale/Business + annual plans), 85 plans, 1,202 regional prices, and 214 Google Play range prices across 35 countries; added legacy Cursor/Grok App Store tables, Claude Google Play Pro comparison, annual/weekly billing cycle badges & monthly normalization, and fixed Argentina/Bolivia USD, Canada/Australia/Mexico $, Bulgaria EUR, South Korea won, and Hungary/Norway number parsing.",
+      "notes": "Full-app bug & parity overhaul (v1.8.4 Web OTA): closed 16+ Android mobile backend parity bugs (categories map fix, full tabs/filters/sorts, Atom RSS, Joybuy flash countdown schema, live Idealo metadata + local_history, Heise price history, watchlist apostrophe matching + matched_deal_id, non-mutating GET settings, missing health/joybuy/cashback/price-compare routes, AI track/untrack/refresh/verify tools, and partial AI cache recovery); added desktop cross-source dedup badges & apostrophe-safe watchlist matching; fixed Thomann relative .htm card parser (0 -> 16 audio/tech deals); marked discontinued HandyHase RSS feed as restricted; expanded Google Cloud Sync to include watchlist, settings, tracked AI subscriptions, and custom regional overrides. Includes v1.8.3 AI Subscriptions overhaul (28 services, 85 plans, 35 countries, 1,202 exact prices, 214 Google Play ranges).",
       "mac": {
         "version": "1.4.0",
         "arm64DmgUrl": "https://github.com/turantoprakbilge/DeckApps/releases/latest/download/SchnappDeck-v1.4.0-mac-arm64.dmg",
         "x64DmgUrl": "https://github.com/turantoprakbilge/DeckApps/releases/latest/download/SchnappDeck-v1.4.0-mac-x64.dmg"
       },
       "minNativeVersionCode": 10802,
-      "webVersion": "1.8.3",
+      "webVersion": "1.8.4",
       "webBundleUrl": "https://github.com/turantoprakbilge/DeckApps/releases/latest/download/SchnappDeck-web.zip",
-      "webBundleSha256": "88d6988fe47a91b6b888e9b5c88d0386a07d715459be19d12f51af1e7ce7b32c"
+      "webBundleSha256": "ba3aa55d5f1b04a2f3187a8b7f50575e37757647dab2c0e48fe290ef4e6498cf"
     },
     "signaldeck": {
       "name": "SignalDeck",
