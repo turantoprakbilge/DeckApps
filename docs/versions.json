@@ -1,198 +1,198 @@
 {
-    "updatedAt":  "2027-01-01T19:29:19Z",
-    "signingCertSha256":  "C9:96:D1:51:67:3F:B9:01:27:1D:2F:F8:3D:DD:F1:87:95:55:2E:86:08:BC:83:11:DF:41:DA:4A:90:88:AA:2A",
-    "apps":  {
-                 "navdeck":  {
-                                 "name":  "NavDeck",
-                                 "packageId":  "com.turantoprak.navdeck",
-                                 "version":  "2.8.4",
-                                 "versionCode":  20804,
-                                 "apkUrl":  "https://github.com/turantoprakbilge/DeckApps/releases/latest/download/NavDeck-v2.8.4-release.apk",
-                                 "apkSha256":  "1d0920f5e1675ffbed37e7343482b5f3c7847b467f753ce6f2462b8c8c32d04c",
-                                 "releaseUrl":  "https://github.com/turantoprakbilge/DeckApps/releases/latest",
-                                 "notes":  "Auto-key NavVault from the 24-word Sync Chain on Windows \u0026 Android (no separate master password prompt).",
-                                 "windows":  {
-                                                 "version":  "2.5.3",
-                                                 "x64ZipUrl":  "https://github.com/turantoprakbilge/DeckApps/releases/latest/download/NavDeck-v2.5.3-win-x64.zip",
-                                                 "arm64ZipUrl":  "https://github.com/turantoprakbilge/DeckApps/releases/latest/download/NavDeck-v2.5.3-win-arm64.zip",
-                                                 "x86ZipUrl":  "https://github.com/turantoprakbilge/DeckApps/releases/latest/download/NavDeck-v2.5.3-win-x86.zip",
-                                                 "x64StandaloneZipUrl":  "https://github.com/turantoprakbilge/DeckApps/releases/latest/download/NavDeck-v2.5.3-win-x64-standalone.zip",
-                                                 "arm64StandaloneZipUrl":  "https://github.com/turantoprakbilge/DeckApps/releases/latest/download/NavDeck-v2.5.3-win-arm64-standalone.zip",
-                                                 "x86StandaloneZipUrl":  "https://github.com/turantoprakbilge/DeckApps/releases/latest/download/NavDeck-v2.5.3-win-x86-standalone.zip",
-                                                 "checksumsUrl":  "https://github.com/turantoprakbilge/DeckApps/releases/latest/download/SHA256SUMS-navdeck-win.txt"
-                                             }
-                             },
-                 "careerdeck":  {
-                                    "name":  "CareerDeck",
-                                    "packageId":  "com.turantoprak.careerdeck",
-                                    "version":  "1.7.2",
-                                    "versionCode":  10702,
-                                    "apkUrl":  "https://github.com/turantoprakbilge/DeckApps/releases/latest/download/CareerDeck-v1.7.2-release.apk",
-                                    "apkSha256":  "1edde9a5fa9a0b86ea38425e82a8c81bb7c87fcf595974214ddf4e73e92d8d55",
-                                    "releaseUrl":  "https://github.com/turantoprakbilge/DeckApps/releases/latest",
-                                    "notes":  "Synced live Google AI Ultra (5x) quota \u0026 credits ($20.98 / $40.00 = 52.5% left, bilgeturantoprak97@gmail.com) with accurate custom Free-tier rate limits (RPM 5, TPM 250k, RPD 20, Grounding 0). Preserves groundingRpd: 0 and fixes 0/0 -\u003e 100% percentage edge cases.",
-                                    "mac":  {
-                                                "version":  "1.2.0",
-                                                "arm64DmgUrl":  "https://github.com/turantoprakbilge/DeckApps/releases/latest/download/CareerDeck-v1.2.0-mac-arm64.dmg",
-                                                "x64DmgUrl":  "https://github.com/turantoprakbilge/DeckApps/releases/latest/download/CareerDeck-v1.2.0-mac-x64.dmg"
-                                            },
-                                    "minNativeVersionCode":  10702,
-                                    "webVersion":  "1.7.3",
-                                    "webBundleUrl":  "https://github.com/turantoprakbilge/DeckApps/releases/latest/download/CareerDeck-web.zip",
-                                    "webBundleSha256":  "98504ac16c85c1c7f18158c2422b38d45abdf2514110e11e82ef896819703208"
-                                },
-                 "deutschdeck":  {
-                                     "name":  "DeutschDeck",
-                                     "packageId":  "com.turantoprak.deutschdeck",
-                                     "version":  "1.7.2",
-                                     "versionCode":  10702,
-                                     "apkUrl":  "https://github.com/turantoprakbilge/DeckApps/releases/latest/download/DeutschDeck-v1.7.2-release.apk",
-                                     "apkSha256":  "f71222dccab72a879b66a5cb633f13a7a83b960ebbe3de008644967d5e033350",
-                                     "releaseUrl":  "https://github.com/turantoprakbilge/DeckApps/releases/latest",
-                                     "notes":  "Synced live Google AI Ultra (5x) quota \u0026 credits ($20.98 / $40.00 = 52.5% left, bilgeturantoprak97@gmail.com) with accurate custom Free-tier rate limits (RPM 5, TPM 250k, RPD 20, Grounding 0). Preserves groundingRpd: 0 and fixes 0/0 -\u003e 100% percentage edge cases.",
-                                     "mac":  {
-                                                 "version":  "1.2.0",
-                                                 "arm64DmgUrl":  "https://github.com/turantoprakbilge/DeckApps/releases/latest/download/DeutschDeck-v1.2.0-mac-arm64.dmg",
-                                                 "x64DmgUrl":  "https://github.com/turantoprakbilge/DeckApps/releases/latest/download/DeutschDeck-v1.2.0-mac-x64.dmg"
-                                             },
-                                     "minNativeVersionCode":  10702,
-                                     "webVersion":  "1.8.0",
-                                     "webBundleUrl":  "https://github.com/turantoprakbilge/DeckApps/releases/latest/download/DeutschDeck-web.zip",
-                                     "webBundleSha256":  "05301d630dcfe6e5ac75ef19609de1a11588e7d2d3d63eb3f031f9d05e78fc53"
-                                 },
-                 "schnappdeck":  {
-                                     "name":  "SchnappDeck",
-                                     "packageId":  "com.turantoprak.schnappdeck",
-                                     "version":  "1.8.2",
-                                     "versionCode":  10802,
-                                     "apkUrl":  "https://github.com/turantoprakbilge/DeckApps/releases/latest/download/SchnappDeck-v1.8.2-release.apk",
-                                     "apkSha256":  "540fc081690481287cb6fcd4684ff039595b8e3b73b84f520b8f676cf2eccdc2",
-                                     "releaseUrl":  "https://github.com/turantoprakbilge/DeckApps/releases/latest",
-                                     "notes":  "Synced live Google AI Ultra (5x) quota \u0026 credits ($20.98 / $40.00 = 52.5% left, bilgeturantoprak97@gmail.com) with accurate custom Free-tier rate limits (RPM 5, TPM 250k, RPD 20, Grounding 0). Preserves groundingRpd: 0 and fixes 0/0 -\u003e 100% percentage edge cases.",
-                                     "mac":  {
-                                                 "version":  "1.4.0",
-                                                 "arm64DmgUrl":  "https://github.com/turantoprakbilge/DeckApps/releases/latest/download/SchnappDeck-v1.4.0-mac-arm64.dmg",
-                                                 "x64DmgUrl":  "https://github.com/turantoprakbilge/DeckApps/releases/latest/download/SchnappDeck-v1.4.0-mac-x64.dmg"
-                                             },
-                                     "minNativeVersionCode":  10802,
-                                     "webVersion":  "1.8.5",
-                                     "webBundleUrl":  "https://github.com/turantoprakbilge/DeckApps/releases/latest/download/SchnappDeck-web.zip",
-                                     "webBundleSha256":  "c6e474c07a80b52d27e35cefc0ecc61343ffd6bc1774af0be1f4dc53b3f051cd"
-                                 },
-                 "signaldeck":  {
-                                    "name":  "SignalDeck",
-                                    "packageId":  "com.turantoprak.signaldeck",
-                                    "version":  "1.5.2",
-                                    "versionCode":  10502,
-                                    "apkUrl":  "https://github.com/turantoprakbilge/DeckApps/releases/latest/download/SignalDeck-v1.5.2-release.apk",
-                                    "apkSha256":  "f1d74be7acfe5c68f776352782bb674fb3eedcf77eb73ad6146b4667a6c49e25",
-                                    "releaseUrl":  "https://github.com/turantoprakbilge/DeckApps/releases/latest",
-                                    "notes":  "Synced live Google AI Ultra (5x) quota \u0026 credits ($20.98 / $40.00 = 52.5% left, bilgeturantoprak97@gmail.com) with accurate custom Free-tier rate limits (RPM 5, TPM 250k, RPD 20, Grounding 0). Preserves groundingRpd: 0 and fixes 0/0 -\u003e 100% percentage edge cases.",
-                                    "mac":  {
-                                                "version":  "1.2.0",
-                                                "arm64DmgUrl":  "https://github.com/turantoprakbilge/DeckApps/releases/latest/download/SignalDeck-v1.2.0-mac-arm64.dmg",
-                                                "x64DmgUrl":  "https://github.com/turantoprakbilge/DeckApps/releases/latest/download/SignalDeck-v1.2.0-mac-x64.dmg"
-                                            },
-                                    "minNativeVersionCode":  10502,
-                                    "webVersion":  "1.5.3",
-                                    "webBundleUrl":  "https://github.com/turantoprakbilge/DeckApps/releases/latest/download/SignalDeck-web.zip",
-                                    "webBundleSha256":  "ec784ac3ebc39708c790a8661e4a088ebc6626ab9c183945e04e6a7d16609722"
-                                },
-                 "vitaldeck":  {
-                                   "name":  "VitalDeck",
-                                   "packageId":  "com.turantoprak.vitaldeck",
-                                   "version":  "2.2.1",
-                                   "versionCode":  20201,
-                                   "apkUrl":  "https://github.com/turantoprakbilge/DeckApps/releases/latest/download/VitalDeck-v2.2.1-release.apk",
-                                   "apkSha256":  "a52b363b57d95907a1c57ce544d44c4ad77ed17ce02b8350d6d80329577fbf9b",
-                                   "releaseUrl":  "https://github.com/turantoprakbilge/DeckApps/releases/latest",
-                                   "notes":  "Synced live Google AI Ultra (5x) quota \u0026 credits ($20.98 / $40.00 = 52.5% left, bilgeturantoprak97@gmail.com) with accurate custom Free-tier rate limits (RPM 5, TPM 250k, RPD 20, Grounding 0). Preserves groundingRpd: 0 and fixes 0/0 -\u003e 100% percentage edge cases.",
-                                   "mac":  {
-                                               "version":  "1.4.0",
-                                               "arm64DmgUrl":  "https://github.com/turantoprakbilge/DeckApps/releases/latest/download/VitalDeck-v1.4.0-mac-arm64.dmg",
-                                               "x64DmgUrl":  "https://github.com/turantoprakbilge/DeckApps/releases/latest/download/VitalDeck-v1.4.0-mac-x64.dmg"
-                                           },
-                                   "minNativeVersionCode":  20201,
-                                   "webVersion":  "2.2.2",
-                                   "webBundleUrl":  "https://github.com/turantoprakbilge/DeckApps/releases/latest/download/VitalDeck-web.zip",
-                                   "webBundleSha256":  "46e2cf8b73ab847de6140e80f564b7ca9932af7e5e7e144873f10a93f934fdee"
-                               },
-                 "voyagedeck":  {
-                                    "name":  "VoyageDeck",
-                                    "packageId":  "com.turantoprak.voyagedeck",
-                                    "version":  "2.8.2",
-                                    "versionCode":  20802,
-                                    "apkUrl":  "https://github.com/turantoprakbilge/DeckApps/releases/latest/download/VoyageDeck-v2.8.2-release.apk",
-                                    "apkSha256":  "11be638f4ca6fbe9dad3427a16eca741667b99bae5dc0c1977a8a5a430ee4fc6",
-                                    "releaseUrl":  "https://github.com/turantoprakbilge/DeckApps/releases/latest",
-                                    "notes":  "Synced live Google AI Ultra (5x) quota \u0026 credits ($20.98 / $40.00 = 52.5% left, bilgeturantoprak97@gmail.com) with accurate custom Free-tier rate limits (RPM 5, TPM 250k, RPD 20, Grounding 0). Preserves groundingRpd: 0 and fixes 0/0 -\u003e 100% percentage edge cases.",
-                                    "minNativeVersionCode":  20802,
-                                    "webVersion":  "2.8.3",
-                                    "webBundleUrl":  "https://github.com/turantoprakbilge/DeckApps/releases/latest/download/VoyageDeck-web.zip",
-                                    "webBundleSha256":  "898e6808e21d59e2f8ed13f1b3eb9f0b9c4ec1f0d0aaebe5f2d7520750454227"
-                                },
-                 "deckapps":  {
-                                  "name":  "DeckApps",
-                                  "packageId":  "com.turantoprak.deckapps",
-                                  "version":  "1.6.2",
-                                  "versionCode":  10602,
-                                  "apkUrl":  "https://github.com/turantoprakbilge/DeckApps/releases/latest/download/DeckApps-v1.6.2-release.apk",
-                                  "apkSha256":  "8f03c327619be642bf5b7c876e15d420339eb44ac7a3b22717852b1c1e534877",
-                                  "releaseUrl":  "https://github.com/turantoprakbilge/DeckApps/releases/latest",
-                                  "notes":  "UI polish release: Gemini API Credits card now clearly distinguishes monthly vs. all-time spend/calls per app, adds Grounding 0/0 and active tier label to the rate-limits line, fixes the red \"Last error: null\" bug on the Google Drive Central Storage card, and syncs live Google AI Ultra 5x balance ($20.98 / $40.00, 52.5% left)."
-                              },
-                 "findeck":  {
-                                 "name":  "FinDeck",
-                                 "packageId":  "com.turantoprak.findeck",
-                                 "version":  "1.3.2",
-                                 "versionCode":  10302,
-                                 "apkUrl":  "https://github.com/turantoprakbilge/DeckApps/releases/latest/download/FinDeck-v1.3.2-release.apk",
-                                 "apkSha256":  "85207891000a47228de737ff980e130d1d0ff93b232dda3c960b6dcb211d439c",
-                                 "releaseUrl":  "https://github.com/turantoprakbilge/DeckApps/releases/latest",
-                                 "notes":  "Synced live Google AI Ultra (5x) quota \u0026 credits ($20.98 / $40.00 = 52.5% left, bilgeturantoprak97@gmail.com) with accurate custom Free-tier rate limits (RPM 5, TPM 250k, RPD 20, Grounding 0). Preserves groundingRpd: 0 and fixes 0/0 -\u003e 100% percentage edge cases.",
-                                 "minNativeVersionCode":  10302,
-                                 "webVersion":  "1.4.1",
-                                 "webBundleUrl":  "https://github.com/turantoprakbilge/DeckApps/releases/latest/download/FinDeck-web.zip",
-                                 "webBundleSha256":  "c9cd08ef1f8ec08a189429839da558f6990d20b42b8f04e148c4d50980fb0a04"
-                             },
-                 "commanddeck":  {
-                                     "name":  "CommandDeck",
-                                     "packageId":  "com.turantoprak.commanddeck",
-                                     "version":  "2.1.0",
-                                     "versionCode":  20100,
-                                     "apkUrl":  "https://github.com/turantoprakbilge/DeckApps/releases/latest/download/CommandDeck-v2.1.0-release.apk",
-                                     "apkSha256":  "80a14b1a85bdcaa293132f246681309ba7e2d81ada191413b4b6c09a8f673387",
-                                     "releaseUrl":  "https://github.com/turantoprakbilge/DeckApps/releases/latest",
-                                     "notes":  "Live cloud sync \u0026 schema fixes for ALL 8 sibling Deck apps (CareerDeck, FinDeck PSD2 + returnsIntel/emailIntel, VoyageDeck, VitalDeck, SchnappDeck, DeutschDeck, SignalDeck + live HN), real per-app counts \u0026 live DeckAppBanner badges (CLOUD SYNCED / VAULT LOCKED / HTTP error), auto-refresh open panels on sync, no empty-cache 60s throttle, and mobile CareerDeck/Travel/Health/Inbox/Housing API parity.",
-                                     "minNativeVersionCode":  20001,
-                                     "webVersion":  "2.1.0",
-                                     "webBundleUrl":  "https://github.com/turantoprakbilge/DeckApps/releases/latest/download/CommandDeck-web.zip",
-                                     "webBundleSha256":  "3682cf169573a8fecb3568d91ab6771799d2745258a61e7ae251468fb2d0386c"
-                                 }
-             },
-    "macosDesktopApps":  {
-                             "agydeck":  {
-                                             "name":  "AgyDeck",
-                                             "version":  "1.1.0",
-                                             "arch":  "universal",
-                                             "dmgUrl":  "https://github.com/turantoprakbilge/DeckApps/releases/latest/download/AgyDeck-v1.1.0-mac-universal.dmg",
-                                             "repoUrl":  "https://github.com/turantoprakbilge/AgyDeck"
-                                         },
-                             "sysdeck":  {
-                                             "name":  "SysDeck",
-                                             "version":  "1.2.0",
-                                             "arch":  "universal",
-                                             "dmgUrl":  "https://github.com/turantoprakbilge/DeckApps/releases/latest/download/SysDeck-v1.2.0-mac-universal.dmg",
-                                             "linuxTarUrl":  "https://github.com/turantoprakbilge/DeckApps/releases/latest/download/SysDeck-v1.2.0-linux.tar.gz",
-                                             "repoUrl":  "https://github.com/turantoprakbilge/Pulse"
-                                         },
-                             "findeck":  {
-                                             "name":  "FinDeck",
-                                             "version":  "1.1.0",
-                                             "arch":  "arm64+x64",
-                                             "arm64DmgUrl":  "https://github.com/turantoprakbilge/DeckApps/releases/latest/download/FinDeck-v1.1.0-mac-arm64.dmg",
-                                             "x64DmgUrl":  "https://github.com/turantoprakbilge/DeckApps/releases/latest/download/FinDeck-v1.1.0-mac-x64.dmg",
-                                             "repoUrl":  "https://github.com/turantoprakbilge/FinDeck"
-                                         }
-                         }
+  "updatedAt": "2027-01-01T19:30:00Z",
+  "signingCertSha256": "C9:96:D1:51:67:3F:B9:01:27:1D:2F:F8:3D:DD:F1:87:95:55:2E:86:08:BC:83:11:DF:41:DA:4A:90:88:AA:2A",
+  "apps": {
+    "navdeck": {
+      "name": "NavDeck",
+      "packageId": "com.turantoprak.navdeck",
+      "version": "2.8.4",
+      "versionCode": 20804,
+      "apkUrl": "https://github.com/turantoprakbilge/DeckApps/releases/latest/download/NavDeck-v2.8.4-release.apk",
+      "apkSha256": "1d0920f5e1675ffbed37e7343482b5f3c7847b467f753ce6f2462b8c8c32d04c",
+      "releaseUrl": "https://github.com/turantoprakbilge/DeckApps/releases/latest",
+      "notes": "Auto-key NavVault from the 24-word Sync Chain on Windows & Android (no separate master password prompt).",
+      "windows": {
+        "version": "2.5.3",
+        "x64ZipUrl": "https://github.com/turantoprakbilge/DeckApps/releases/latest/download/NavDeck-v2.5.3-win-x64.zip",
+        "arm64ZipUrl": "https://github.com/turantoprakbilge/DeckApps/releases/latest/download/NavDeck-v2.5.3-win-arm64.zip",
+        "x86ZipUrl": "https://github.com/turantoprakbilge/DeckApps/releases/latest/download/NavDeck-v2.5.3-win-x86.zip",
+        "x64StandaloneZipUrl": "https://github.com/turantoprakbilge/DeckApps/releases/latest/download/NavDeck-v2.5.3-win-x64-standalone.zip",
+        "arm64StandaloneZipUrl": "https://github.com/turantoprakbilge/DeckApps/releases/latest/download/NavDeck-v2.5.3-win-arm64-standalone.zip",
+        "x86StandaloneZipUrl": "https://github.com/turantoprakbilge/DeckApps/releases/latest/download/NavDeck-v2.5.3-win-x86-standalone.zip",
+        "checksumsUrl": "https://github.com/turantoprakbilge/DeckApps/releases/latest/download/SHA256SUMS-navdeck-win.txt"
+      }
+    },
+    "careerdeck": {
+      "name": "CareerDeck",
+      "packageId": "com.turantoprak.careerdeck",
+      "version": "1.7.2",
+      "versionCode": 10702,
+      "apkUrl": "https://github.com/turantoprakbilge/DeckApps/releases/latest/download/CareerDeck-v1.7.2-release.apk",
+      "apkSha256": "1edde9a5fa9a0b86ea38425e82a8c81bb7c87fcf595974214ddf4e73e92d8d55",
+      "releaseUrl": "https://github.com/turantoprakbilge/DeckApps/releases/latest",
+      "notes": "Synced live Google AI Ultra (5x) quota & credits ($20.98 / $40.00 = 52.5% left, bilgeturantoprak97@gmail.com) with accurate custom Free-tier rate limits (RPM 5, TPM 250k, RPD 20, Grounding 0). Preserves groundingRpd: 0 and fixes 0/0 -> 100% percentage edge cases.",
+      "mac": {
+        "version": "1.2.0",
+        "arm64DmgUrl": "https://github.com/turantoprakbilge/DeckApps/releases/latest/download/CareerDeck-v1.2.0-mac-arm64.dmg",
+        "x64DmgUrl": "https://github.com/turantoprakbilge/DeckApps/releases/latest/download/CareerDeck-v1.2.0-mac-x64.dmg"
+      },
+      "minNativeVersionCode": 10702,
+      "webVersion": "1.7.3",
+      "webBundleUrl": "https://github.com/turantoprakbilge/DeckApps/releases/latest/download/CareerDeck-web.zip",
+      "webBundleSha256": "98504ac16c85c1c7f18158c2422b38d45abdf2514110e11e82ef896819703208"
+    },
+    "deutschdeck": {
+      "name": "DeutschDeck",
+      "packageId": "com.turantoprak.deutschdeck",
+      "version": "1.7.2",
+      "versionCode": 10702,
+      "apkUrl": "https://github.com/turantoprakbilge/DeckApps/releases/latest/download/DeutschDeck-v1.7.2-release.apk",
+      "apkSha256": "f71222dccab72a879b66a5cb633f13a7a83b960ebbe3de008644967d5e033350",
+      "releaseUrl": "https://github.com/turantoprakbilge/DeckApps/releases/latest",
+      "notes": "v1.8.1: Highlight any word/phrase for instant English translation popover (article, verb forms, context, grammar note, B1 example, audio, Ask AI Tutor) on Desktop & Android.",
+      "mac": {
+        "version": "1.2.0",
+        "arm64DmgUrl": "https://github.com/turantoprakbilge/DeckApps/releases/latest/download/DeutschDeck-v1.2.0-mac-arm64.dmg",
+        "x64DmgUrl": "https://github.com/turantoprakbilge/DeckApps/releases/latest/download/DeutschDeck-v1.2.0-mac-x64.dmg"
+      },
+      "minNativeVersionCode": 10702,
+      "webVersion": "1.8.1",
+      "webBundleUrl": "https://github.com/turantoprakbilge/DeckApps/releases/latest/download/DeutschDeck-web.zip",
+      "webBundleSha256": "52f39ce46aded9fe74173d5ddfb929d1cf607312d66da3cc4ee0b6d691f8adee"
+    },
+    "schnappdeck": {
+      "name": "SchnappDeck",
+      "packageId": "com.turantoprak.schnappdeck",
+      "version": "1.8.2",
+      "versionCode": 10802,
+      "apkUrl": "https://github.com/turantoprakbilge/DeckApps/releases/latest/download/SchnappDeck-v1.8.2-release.apk",
+      "apkSha256": "540fc081690481287cb6fcd4684ff039595b8e3b73b84f520b8f676cf2eccdc2",
+      "releaseUrl": "https://github.com/turantoprakbilge/DeckApps/releases/latest",
+      "notes": "Synced live Google AI Ultra (5x) quota & credits ($20.98 / $40.00 = 52.5% left, bilgeturantoprak97@gmail.com) with accurate custom Free-tier rate limits (RPM 5, TPM 250k, RPD 20, Grounding 0). Preserves groundingRpd: 0 and fixes 0/0 -> 100% percentage edge cases.",
+      "mac": {
+        "version": "1.4.0",
+        "arm64DmgUrl": "https://github.com/turantoprakbilge/DeckApps/releases/latest/download/SchnappDeck-v1.4.0-mac-arm64.dmg",
+        "x64DmgUrl": "https://github.com/turantoprakbilge/DeckApps/releases/latest/download/SchnappDeck-v1.4.0-mac-x64.dmg"
+      },
+      "minNativeVersionCode": 10802,
+      "webVersion": "1.8.5",
+      "webBundleUrl": "https://github.com/turantoprakbilge/DeckApps/releases/latest/download/SchnappDeck-web.zip",
+      "webBundleSha256": "c6e474c07a80b52d27e35cefc0ecc61343ffd6bc1774af0be1f4dc53b3f051cd"
+    },
+    "signaldeck": {
+      "name": "SignalDeck",
+      "packageId": "com.turantoprak.signaldeck",
+      "version": "1.5.2",
+      "versionCode": 10502,
+      "apkUrl": "https://github.com/turantoprakbilge/DeckApps/releases/latest/download/SignalDeck-v1.5.2-release.apk",
+      "apkSha256": "f1d74be7acfe5c68f776352782bb674fb3eedcf77eb73ad6146b4667a6c49e25",
+      "releaseUrl": "https://github.com/turantoprakbilge/DeckApps/releases/latest",
+      "notes": "Synced live Google AI Ultra (5x) quota & credits ($20.98 / $40.00 = 52.5% left, bilgeturantoprak97@gmail.com) with accurate custom Free-tier rate limits (RPM 5, TPM 250k, RPD 20, Grounding 0). Preserves groundingRpd: 0 and fixes 0/0 -> 100% percentage edge cases.",
+      "mac": {
+        "version": "1.2.0",
+        "arm64DmgUrl": "https://github.com/turantoprakbilge/DeckApps/releases/latest/download/SignalDeck-v1.2.0-mac-arm64.dmg",
+        "x64DmgUrl": "https://github.com/turantoprakbilge/DeckApps/releases/latest/download/SignalDeck-v1.2.0-mac-x64.dmg"
+      },
+      "minNativeVersionCode": 10502,
+      "webVersion": "1.5.3",
+      "webBundleUrl": "https://github.com/turantoprakbilge/DeckApps/releases/latest/download/SignalDeck-web.zip",
+      "webBundleSha256": "ec784ac3ebc39708c790a8661e4a088ebc6626ab9c183945e04e6a7d16609722"
+    },
+    "vitaldeck": {
+      "name": "VitalDeck",
+      "packageId": "com.turantoprak.vitaldeck",
+      "version": "2.2.1",
+      "versionCode": 20201,
+      "apkUrl": "https://github.com/turantoprakbilge/DeckApps/releases/latest/download/VitalDeck-v2.2.1-release.apk",
+      "apkSha256": "a52b363b57d95907a1c57ce544d44c4ad77ed17ce02b8350d6d80329577fbf9b",
+      "releaseUrl": "https://github.com/turantoprakbilge/DeckApps/releases/latest",
+      "notes": "Synced live Google AI Ultra (5x) quota & credits ($20.98 / $40.00 = 52.5% left, bilgeturantoprak97@gmail.com) with accurate custom Free-tier rate limits (RPM 5, TPM 250k, RPD 20, Grounding 0). Preserves groundingRpd: 0 and fixes 0/0 -> 100% percentage edge cases.",
+      "mac": {
+        "version": "1.4.0",
+        "arm64DmgUrl": "https://github.com/turantoprakbilge/DeckApps/releases/latest/download/VitalDeck-v1.4.0-mac-arm64.dmg",
+        "x64DmgUrl": "https://github.com/turantoprakbilge/DeckApps/releases/latest/download/VitalDeck-v1.4.0-mac-x64.dmg"
+      },
+      "minNativeVersionCode": 20201,
+      "webVersion": "2.2.2",
+      "webBundleUrl": "https://github.com/turantoprakbilge/DeckApps/releases/latest/download/VitalDeck-web.zip",
+      "webBundleSha256": "46e2cf8b73ab847de6140e80f564b7ca9932af7e5e7e144873f10a93f934fdee"
+    },
+    "voyagedeck": {
+      "name": "VoyageDeck",
+      "packageId": "com.turantoprak.voyagedeck",
+      "version": "2.8.2",
+      "versionCode": 20802,
+      "apkUrl": "https://github.com/turantoprakbilge/DeckApps/releases/latest/download/VoyageDeck-v2.8.2-release.apk",
+      "apkSha256": "11be638f4ca6fbe9dad3427a16eca741667b99bae5dc0c1977a8a5a430ee4fc6",
+      "releaseUrl": "https://github.com/turantoprakbilge/DeckApps/releases/latest",
+      "notes": "Synced live Google AI Ultra (5x) quota & credits ($20.98 / $40.00 = 52.5% left, bilgeturantoprak97@gmail.com) with accurate custom Free-tier rate limits (RPM 5, TPM 250k, RPD 20, Grounding 0). Preserves groundingRpd: 0 and fixes 0/0 -> 100% percentage edge cases.",
+      "minNativeVersionCode": 20802,
+      "webVersion": "2.8.3",
+      "webBundleUrl": "https://github.com/turantoprakbilge/DeckApps/releases/latest/download/VoyageDeck-web.zip",
+      "webBundleSha256": "898e6808e21d59e2f8ed13f1b3eb9f0b9c4ec1f0d0aaebe5f2d7520750454227"
+    },
+    "deckapps": {
+      "name": "DeckApps",
+      "packageId": "com.turantoprak.deckapps",
+      "version": "1.6.2",
+      "versionCode": 10602,
+      "apkUrl": "https://github.com/turantoprakbilge/DeckApps/releases/latest/download/DeckApps-v1.6.2-release.apk",
+      "apkSha256": "8f03c327619be642bf5b7c876e15d420339eb44ac7a3b22717852b1c1e534877",
+      "releaseUrl": "https://github.com/turantoprakbilge/DeckApps/releases/latest",
+      "notes": "UI polish release: Gemini API Credits card now clearly distinguishes monthly vs. all-time spend/calls per app, adds Grounding 0/0 and active tier label to the rate-limits line, fixes the red \"Last error: null\" bug on the Google Drive Central Storage card, and syncs live Google AI Ultra 5x balance ($20.98 / $40.00, 52.5% left)."
+    },
+    "findeck": {
+      "name": "FinDeck",
+      "packageId": "com.turantoprak.findeck",
+      "version": "1.3.2",
+      "versionCode": 10302,
+      "apkUrl": "https://github.com/turantoprakbilge/DeckApps/releases/latest/download/FinDeck-v1.3.2-release.apk",
+      "apkSha256": "85207891000a47228de737ff980e130d1d0ff93b232dda3c960b6dcb211d439c",
+      "releaseUrl": "https://github.com/turantoprakbilge/DeckApps/releases/latest",
+      "notes": "Synced live Google AI Ultra (5x) quota & credits ($20.98 / $40.00 = 52.5% left, bilgeturantoprak97@gmail.com) with accurate custom Free-tier rate limits (RPM 5, TPM 250k, RPD 20, Grounding 0). Preserves groundingRpd: 0 and fixes 0/0 -> 100% percentage edge cases.",
+      "minNativeVersionCode": 10302,
+      "webVersion": "1.4.1",
+      "webBundleUrl": "https://github.com/turantoprakbilge/DeckApps/releases/latest/download/FinDeck-web.zip",
+      "webBundleSha256": "c9cd08ef1f8ec08a189429839da558f6990d20b42b8f04e148c4d50980fb0a04"
+    },
+    "commanddeck": {
+      "name": "CommandDeck",
+      "packageId": "com.turantoprak.commanddeck",
+      "version": "2.1.0",
+      "versionCode": 20100,
+      "apkUrl": "https://github.com/turantoprakbilge/DeckApps/releases/latest/download/CommandDeck-v2.1.0-release.apk",
+      "apkSha256": "80a14b1a85bdcaa293132f246681309ba7e2d81ada191413b4b6c09a8f673387",
+      "releaseUrl": "https://github.com/turantoprakbilge/DeckApps/releases/latest",
+      "notes": "Live cloud sync & schema fixes for ALL 8 sibling Deck apps (CareerDeck, FinDeck PSD2 + returnsIntel/emailIntel, VoyageDeck, VitalDeck, SchnappDeck, DeutschDeck, SignalDeck + live HN), real per-app counts & live DeckAppBanner badges (CLOUD SYNCED / VAULT LOCKED / HTTP error), auto-refresh open panels on sync, no empty-cache 60s throttle, and mobile CareerDeck/Travel/Health/Inbox/Housing API parity.",
+      "minNativeVersionCode": 20001,
+      "webVersion": "2.1.0",
+      "webBundleUrl": "https://github.com/turantoprakbilge/DeckApps/releases/latest/download/CommandDeck-web.zip",
+      "webBundleSha256": "3682cf169573a8fecb3568d91ab6771799d2745258a61e7ae251468fb2d0386c"
+    }
+  },
+  "macosDesktopApps": {
+    "agydeck": {
+      "name": "AgyDeck",
+      "version": "1.1.0",
+      "arch": "universal",
+      "dmgUrl": "https://github.com/turantoprakbilge/DeckApps/releases/latest/download/AgyDeck-v1.1.0-mac-universal.dmg",
+      "repoUrl": "https://github.com/turantoprakbilge/AgyDeck"
+    },
+    "sysdeck": {
+      "name": "SysDeck",
+      "version": "1.2.0",
+      "arch": "universal",
+      "dmgUrl": "https://github.com/turantoprakbilge/DeckApps/releases/latest/download/SysDeck-v1.2.0-mac-universal.dmg",
+      "linuxTarUrl": "https://github.com/turantoprakbilge/DeckApps/releases/latest/download/SysDeck-v1.2.0-linux.tar.gz",
+      "repoUrl": "https://github.com/turantoprakbilge/Pulse"
+    },
+    "findeck": {
+      "name": "FinDeck",
+      "version": "1.1.0",
+      "arch": "arm64+x64",
+      "arm64DmgUrl": "https://github.com/turantoprakbilge/DeckApps/releases/latest/download/FinDeck-v1.1.0-mac-arm64.dmg",
+      "x64DmgUrl": "https://github.com/turantoprakbilge/DeckApps/releases/latest/download/FinDeck-v1.1.0-mac-x64.dmg",
+      "repoUrl": "https://github.com/turantoprakbilge/FinDeck"
+    }
+  }
 }
