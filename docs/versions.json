@@ -1,198 +1,198 @@
 {
-  "updatedAt": "2027-01-01T15:27:16Z",
-  "signingCertSha256": "C9:96:D1:51:67:3F:B9:01:27:1D:2F:F8:3D:DD:F1:87:95:55:2E:86:08:BC:83:11:DF:41:DA:4A:90:88:AA:2A",
-  "apps": {
-    "navdeck": {
-      "name": "NavDeck",
-      "packageId": "com.turantoprak.navdeck",
-      "version": "2.8.1",
-      "versionCode": 20801,
-      "apkUrl": "https://github.com/turantoprakbilge/DeckApps/releases/latest/download/NavDeck-v2.8.1-release.apk",
-      "apkSha256": "7bbf3892bb063908ed00c646b5f2374505d649fa85d05ddfdabfad02622abb00",
-      "releaseUrl": "https://github.com/turantoprakbilge/DeckApps/releases/latest",
-      "notes": "Mobile performance & responsiveness overhaul: cached Android Keystore & decrypted vault reads, non-blocking async peer vault sync (removes synchronous multi-app Binder IPC storms on startup — e.g. FinDeck 154→1, VoyageDeck 16→1, SignalDeck 6→1), deduplicated WindowInsets CSS updates, zero mobile backdrop-filter blur readbacks, touch-action: manipulation, non-blocking Google Fonts, SignalDeck compositor-only skeleton fix (195→11 animations, 4→0 jank frames, -77% style recalc), CommandDeck lazy-loaded Three.js (-62% initial chunk, 1.35x mobile DPR), DeckApps single-pass peer probe & in-place progress bars, and NavDeck O(1) indexed AdblockEngine + bounded CNAME pool + coalesced shield badge + async session persistence.",
-      "windows": {
-        "version": "2.5.0",
-        "x64ZipUrl": "https://github.com/turantoprakbilge/DeckApps/releases/latest/download/NavDeck-v2.5.0-win-x64.zip",
-        "arm64ZipUrl": "https://github.com/turantoprakbilge/DeckApps/releases/latest/download/NavDeck-v2.5.0-win-arm64.zip",
-        "x86ZipUrl": "https://github.com/turantoprakbilge/DeckApps/releases/latest/download/NavDeck-v2.5.0-win-x86.zip",
-        "x64StandaloneZipUrl": "https://github.com/turantoprakbilge/DeckApps/releases/latest/download/NavDeck-v2.5.0-win-x64-standalone.zip",
-        "arm64StandaloneZipUrl": "https://github.com/turantoprakbilge/DeckApps/releases/latest/download/NavDeck-v2.5.0-win-arm64-standalone.zip",
-        "x86StandaloneZipUrl": "https://github.com/turantoprakbilge/DeckApps/releases/latest/download/NavDeck-v2.5.0-win-x86-standalone.zip",
-        "checksumsUrl": "https://github.com/turantoprakbilge/DeckApps/releases/latest/download/SHA256SUMS-navdeck-win.txt"
-      }
-    },
-    "careerdeck": {
-      "name": "CareerDeck",
-      "packageId": "com.turantoprak.careerdeck",
-      "version": "1.7.2",
-      "versionCode": 10702,
-      "apkUrl": "https://github.com/turantoprakbilge/DeckApps/releases/latest/download/CareerDeck-v1.7.2-release.apk",
-      "apkSha256": "1edde9a5fa9a0b86ea38425e82a8c81bb7c87fcf595974214ddf4e73e92d8d55",
-      "releaseUrl": "https://github.com/turantoprakbilge/DeckApps/releases/latest",
-      "notes": "Mobile performance & responsiveness overhaul: cached Android Keystore & decrypted vault reads, non-blocking async peer vault sync (removes synchronous multi-app Binder IPC storms on startup — e.g. FinDeck 154→1, VoyageDeck 16→1, SignalDeck 6→1), deduplicated WindowInsets CSS updates, zero mobile backdrop-filter blur readbacks, touch-action: manipulation, non-blocking Google Fonts, SignalDeck compositor-only skeleton fix (195→11 animations, 4→0 jank frames, -77% style recalc), CommandDeck lazy-loaded Three.js (-62% initial chunk, 1.35x mobile DPR), DeckApps single-pass peer probe & in-place progress bars, and NavDeck O(1) indexed AdblockEngine + bounded CNAME pool + coalesced shield badge + async session persistence.",
-      "mac": {
-        "version": "1.2.0",
-        "arm64DmgUrl": "https://github.com/turantoprakbilge/DeckApps/releases/latest/download/CareerDeck-v1.2.0-mac-arm64.dmg",
-        "x64DmgUrl": "https://github.com/turantoprakbilge/DeckApps/releases/latest/download/CareerDeck-v1.2.0-mac-x64.dmg"
-      },
-      "minNativeVersionCode": 10702,
-      "webVersion": "1.7.2",
-      "webBundleUrl": "https://github.com/turantoprakbilge/DeckApps/releases/latest/download/CareerDeck-web.zip",
-      "webBundleSha256": "e3db8ac7e464914a00a9c49353086a34ab8e16b680a1755880595016d61fe7f6"
-    },
-    "deutschdeck": {
-      "name": "DeutschDeck",
-      "packageId": "com.turantoprak.deutschdeck",
-      "version": "1.7.2",
-      "versionCode": 10702,
-      "apkUrl": "https://github.com/turantoprakbilge/DeckApps/releases/latest/download/DeutschDeck-v1.7.2-release.apk",
-      "apkSha256": "f71222dccab72a879b66a5cb633f13a7a83b960ebbe3de008644967d5e033350",
-      "releaseUrl": "https://github.com/turantoprakbilge/DeckApps/releases/latest",
-      "notes": "Mobile performance & responsiveness overhaul: cached Android Keystore & decrypted vault reads, non-blocking async peer vault sync (removes synchronous multi-app Binder IPC storms on startup — e.g. FinDeck 154→1, VoyageDeck 16→1, SignalDeck 6→1), deduplicated WindowInsets CSS updates, zero mobile backdrop-filter blur readbacks, touch-action: manipulation, non-blocking Google Fonts, SignalDeck compositor-only skeleton fix (195→11 animations, 4→0 jank frames, -77% style recalc), CommandDeck lazy-loaded Three.js (-62% initial chunk, 1.35x mobile DPR), DeckApps single-pass peer probe & in-place progress bars, and NavDeck O(1) indexed AdblockEngine + bounded CNAME pool + coalesced shield badge + async session persistence.",
-      "mac": {
-        "version": "1.2.0",
-        "arm64DmgUrl": "https://github.com/turantoprakbilge/DeckApps/releases/latest/download/DeutschDeck-v1.2.0-mac-arm64.dmg",
-        "x64DmgUrl": "https://github.com/turantoprakbilge/DeckApps/releases/latest/download/DeutschDeck-v1.2.0-mac-x64.dmg"
-      },
-      "minNativeVersionCode": 10702,
-      "webVersion": "1.7.2",
-      "webBundleUrl": "https://github.com/turantoprakbilge/DeckApps/releases/latest/download/DeutschDeck-web.zip",
-      "webBundleSha256": "de7fea569f1b60785ca1d24ee34902f41a5c3e27f064944da07cc8d1056d6c17"
-    },
-    "schnappdeck": {
-      "name": "SchnappDeck",
-      "packageId": "com.turantoprak.schnappdeck",
-      "version": "1.8.2",
-      "versionCode": 10802,
-      "apkUrl": "https://github.com/turantoprakbilge/DeckApps/releases/latest/download/SchnappDeck-v1.8.2-release.apk",
-      "apkSha256": "540fc081690481287cb6fcd4684ff039595b8e3b73b84f520b8f676cf2eccdc2",
-      "releaseUrl": "https://github.com/turantoprakbilge/DeckApps/releases/latest",
-      "notes": "Mobile performance & responsiveness overhaul: cached Android Keystore & decrypted vault reads, non-blocking async peer vault sync (removes synchronous multi-app Binder IPC storms on startup — e.g. FinDeck 154→1, VoyageDeck 16→1, SignalDeck 6→1), deduplicated WindowInsets CSS updates, zero mobile backdrop-filter blur readbacks, touch-action: manipulation, non-blocking Google Fonts, SignalDeck compositor-only skeleton fix (195→11 animations, 4→0 jank frames, -77% style recalc), CommandDeck lazy-loaded Three.js (-62% initial chunk, 1.35x mobile DPR), DeckApps single-pass peer probe & in-place progress bars, and NavDeck O(1) indexed AdblockEngine + bounded CNAME pool + coalesced shield badge + async session persistence.",
-      "mac": {
-        "version": "1.4.0",
-        "arm64DmgUrl": "https://github.com/turantoprakbilge/DeckApps/releases/latest/download/SchnappDeck-v1.4.0-mac-arm64.dmg",
-        "x64DmgUrl": "https://github.com/turantoprakbilge/DeckApps/releases/latest/download/SchnappDeck-v1.4.0-mac-x64.dmg"
-      },
-      "minNativeVersionCode": 10802,
-      "webVersion": "1.8.2",
-      "webBundleUrl": "https://github.com/turantoprakbilge/DeckApps/releases/latest/download/SchnappDeck-web.zip",
-      "webBundleSha256": "0b2c920f34a8040183b72d1f7f3ab968811d9f55451750b289b633a7e690e48e"
-    },
-    "signaldeck": {
-      "name": "SignalDeck",
-      "packageId": "com.turantoprak.signaldeck",
-      "version": "1.5.2",
-      "versionCode": 10502,
-      "apkUrl": "https://github.com/turantoprakbilge/DeckApps/releases/latest/download/SignalDeck-v1.5.2-release.apk",
-      "apkSha256": "f1d74be7acfe5c68f776352782bb674fb3eedcf77eb73ad6146b4667a6c49e25",
-      "releaseUrl": "https://github.com/turantoprakbilge/DeckApps/releases/latest",
-      "notes": "Mobile performance & responsiveness overhaul: cached Android Keystore & decrypted vault reads, non-blocking async peer vault sync (removes synchronous multi-app Binder IPC storms on startup — e.g. FinDeck 154→1, VoyageDeck 16→1, SignalDeck 6→1), deduplicated WindowInsets CSS updates, zero mobile backdrop-filter blur readbacks, touch-action: manipulation, non-blocking Google Fonts, SignalDeck compositor-only skeleton fix (195→11 animations, 4→0 jank frames, -77% style recalc), CommandDeck lazy-loaded Three.js (-62% initial chunk, 1.35x mobile DPR), DeckApps single-pass peer probe & in-place progress bars, and NavDeck O(1) indexed AdblockEngine + bounded CNAME pool + coalesced shield badge + async session persistence.",
-      "mac": {
-        "version": "1.2.0",
-        "arm64DmgUrl": "https://github.com/turantoprakbilge/DeckApps/releases/latest/download/SignalDeck-v1.2.0-mac-arm64.dmg",
-        "x64DmgUrl": "https://github.com/turantoprakbilge/DeckApps/releases/latest/download/SignalDeck-v1.2.0-mac-x64.dmg"
-      },
-      "minNativeVersionCode": 10502,
-      "webVersion": "1.5.2",
-      "webBundleUrl": "https://github.com/turantoprakbilge/DeckApps/releases/latest/download/SignalDeck-web.zip",
-      "webBundleSha256": "9aabc30f96de4b38447341c91c2c99fa45d978f543bd3014be0f2e7704770787"
-    },
-    "vitaldeck": {
-      "name": "VitalDeck",
-      "packageId": "com.turantoprak.vitaldeck",
-      "version": "2.2.1",
-      "versionCode": 20201,
-      "apkUrl": "https://github.com/turantoprakbilge/DeckApps/releases/latest/download/VitalDeck-v2.2.1-release.apk",
-      "apkSha256": "a52b363b57d95907a1c57ce544d44c4ad77ed17ce02b8350d6d80329577fbf9b",
-      "releaseUrl": "https://github.com/turantoprakbilge/DeckApps/releases/latest",
-      "notes": "Mobile performance & responsiveness overhaul: cached Android Keystore & decrypted vault reads, non-blocking async peer vault sync (removes synchronous multi-app Binder IPC storms on startup — e.g. FinDeck 154→1, VoyageDeck 16→1, SignalDeck 6→1), deduplicated WindowInsets CSS updates, zero mobile backdrop-filter blur readbacks, touch-action: manipulation, non-blocking Google Fonts, SignalDeck compositor-only skeleton fix (195→11 animations, 4→0 jank frames, -77% style recalc), CommandDeck lazy-loaded Three.js (-62% initial chunk, 1.35x mobile DPR), DeckApps single-pass peer probe & in-place progress bars, and NavDeck O(1) indexed AdblockEngine + bounded CNAME pool + coalesced shield badge + async session persistence.",
-      "mac": {
-        "version": "1.4.0",
-        "arm64DmgUrl": "https://github.com/turantoprakbilge/DeckApps/releases/latest/download/VitalDeck-v1.4.0-mac-arm64.dmg",
-        "x64DmgUrl": "https://github.com/turantoprakbilge/DeckApps/releases/latest/download/VitalDeck-v1.4.0-mac-x64.dmg"
-      },
-      "minNativeVersionCode": 20201,
-      "webVersion": "2.2.1",
-      "webBundleUrl": "https://github.com/turantoprakbilge/DeckApps/releases/latest/download/VitalDeck-web.zip",
-      "webBundleSha256": "50d376a4bb1150cf1df5c74007b5d5b4d2fc3f3bd2d80eaef2a2a2819f1a8a73"
-    },
-    "voyagedeck": {
-      "name": "VoyageDeck",
-      "packageId": "com.turantoprak.voyagedeck",
-      "version": "2.8.2",
-      "versionCode": 20802,
-      "apkUrl": "https://github.com/turantoprakbilge/DeckApps/releases/latest/download/VoyageDeck-v2.8.2-release.apk",
-      "apkSha256": "11be638f4ca6fbe9dad3427a16eca741667b99bae5dc0c1977a8a5a430ee4fc6",
-      "releaseUrl": "https://github.com/turantoprakbilge/DeckApps/releases/latest",
-      "notes": "Mobile performance & responsiveness overhaul: cached Android Keystore & decrypted vault reads, non-blocking async peer vault sync (removes synchronous multi-app Binder IPC storms on startup — e.g. FinDeck 154→1, VoyageDeck 16→1, SignalDeck 6→1), deduplicated WindowInsets CSS updates, zero mobile backdrop-filter blur readbacks, touch-action: manipulation, non-blocking Google Fonts, SignalDeck compositor-only skeleton fix (195→11 animations, 4→0 jank frames, -77% style recalc), CommandDeck lazy-loaded Three.js (-62% initial chunk, 1.35x mobile DPR), DeckApps single-pass peer probe & in-place progress bars, and NavDeck O(1) indexed AdblockEngine + bounded CNAME pool + coalesced shield badge + async session persistence.",
-      "minNativeVersionCode": 20802,
-      "webVersion": "2.8.2",
-      "webBundleUrl": "https://github.com/turantoprakbilge/DeckApps/releases/latest/download/VoyageDeck-web.zip",
-      "webBundleSha256": "cf0d30abb297f4e1877e4b15c3f89eb36e70dae09611cfeb5b5bc8ce36b3eeea"
-    },
-    "deckapps": {
-      "name": "DeckApps",
-      "packageId": "com.turantoprak.deckapps",
-      "version": "1.6.1",
-      "versionCode": 10601,
-      "apkUrl": "https://github.com/turantoprakbilge/DeckApps/releases/latest/download/DeckApps-v1.6.1-release.apk",
-      "apkSha256": "76827c9f1a773a484536c50e5b1098594cad7122ffef94fafb254c4d81705260",
-      "releaseUrl": "https://github.com/turantoprakbilge/DeckApps/releases/latest",
-      "notes": "Mobile performance & responsiveness overhaul: cached Android Keystore & decrypted vault reads, non-blocking async peer vault sync (removes synchronous multi-app Binder IPC storms on startup — e.g. FinDeck 154→1, VoyageDeck 16→1, SignalDeck 6→1), deduplicated WindowInsets CSS updates, zero mobile backdrop-filter blur readbacks, touch-action: manipulation, non-blocking Google Fonts, SignalDeck compositor-only skeleton fix (195→11 animations, 4→0 jank frames, -77% style recalc), CommandDeck lazy-loaded Three.js (-62% initial chunk, 1.35x mobile DPR), DeckApps single-pass peer probe & in-place progress bars, and NavDeck O(1) indexed AdblockEngine + bounded CNAME pool + coalesced shield badge + async session persistence."
-    },
-    "findeck": {
-      "name": "FinDeck",
-      "packageId": "com.turantoprak.findeck",
-      "version": "1.3.2",
-      "versionCode": 10302,
-      "apkUrl": "https://github.com/turantoprakbilge/DeckApps/releases/latest/download/FinDeck-v1.3.2-release.apk",
-      "apkSha256": "85207891000a47228de737ff980e130d1d0ff93b232dda3c960b6dcb211d439c",
-      "releaseUrl": "https://github.com/turantoprakbilge/DeckApps/releases/latest",
-      "notes": "Mobile performance & responsiveness overhaul: cached Android Keystore & decrypted vault reads, non-blocking async peer vault sync (removes synchronous multi-app Binder IPC storms on startup — e.g. FinDeck 154→1, VoyageDeck 16→1, SignalDeck 6→1), deduplicated WindowInsets CSS updates, zero mobile backdrop-filter blur readbacks, touch-action: manipulation, non-blocking Google Fonts, SignalDeck compositor-only skeleton fix (195→11 animations, 4→0 jank frames, -77% style recalc), CommandDeck lazy-loaded Three.js (-62% initial chunk, 1.35x mobile DPR), DeckApps single-pass peer probe & in-place progress bars, and NavDeck O(1) indexed AdblockEngine + bounded CNAME pool + coalesced shield badge + async session persistence.",
-      "minNativeVersionCode": 10302,
-      "webVersion": "1.3.2",
-      "webBundleUrl": "https://github.com/turantoprakbilge/DeckApps/releases/latest/download/FinDeck-web.zip",
-      "webBundleSha256": "da88ab8758bbb77c093840c704bf6b10c3f28e48127d1d2bcdc8d00240608f27"
-    },
-    "commanddeck": {
-      "name": "CommandDeck",
-      "packageId": "com.turantoprak.commanddeck",
-      "version": "2.0.1",
-      "versionCode": 20001,
-      "apkUrl": "https://github.com/turantoprakbilge/DeckApps/releases/latest/download/CommandDeck-v2.0.1-release.apk",
-      "apkSha256": "df5e7c634ad55bbe4039c23d4ea8ebd2ba1946e723d17f2719cfde632bf0898a",
-      "releaseUrl": "https://github.com/turantoprakbilge/DeckApps/releases/latest",
-      "notes": "Mobile performance & responsiveness overhaul: cached Android Keystore & decrypted vault reads, non-blocking async peer vault sync (removes synchronous multi-app Binder IPC storms on startup — e.g. FinDeck 154→1, VoyageDeck 16→1, SignalDeck 6→1), deduplicated WindowInsets CSS updates, zero mobile backdrop-filter blur readbacks, touch-action: manipulation, non-blocking Google Fonts, SignalDeck compositor-only skeleton fix (195→11 animations, 4→0 jank frames, -77% style recalc), CommandDeck lazy-loaded Three.js (-62% initial chunk, 1.35x mobile DPR), DeckApps single-pass peer probe & in-place progress bars, and NavDeck O(1) indexed AdblockEngine + bounded CNAME pool + coalesced shield badge + async session persistence.",
-      "minNativeVersionCode": 20001,
-      "webVersion": "2.0.1",
-      "webBundleUrl": "https://github.com/turantoprakbilge/DeckApps/releases/latest/download/CommandDeck-web.zip",
-      "webBundleSha256": "af6f0792629dce6b5e08a11a94f214339291e197d5d2aae133e9935e7eaaa2f6"
-    }
-  },
-  "macosDesktopApps": {
-    "agydeck": {
-      "name": "AgyDeck",
-      "version": "1.1.0",
-      "arch": "universal",
-      "dmgUrl": "https://github.com/turantoprakbilge/DeckApps/releases/latest/download/AgyDeck-v1.1.0-mac-universal.dmg",
-      "repoUrl": "https://github.com/turantoprakbilge/AgyDeck"
-    },
-    "sysdeck": {
-      "name": "SysDeck",
-      "version": "1.2.0",
-      "arch": "universal",
-      "dmgUrl": "https://github.com/turantoprakbilge/DeckApps/releases/latest/download/SysDeck-v1.2.0-mac-universal.dmg",
-      "linuxTarUrl": "https://github.com/turantoprakbilge/DeckApps/releases/latest/download/SysDeck-v1.2.0-linux.tar.gz",
-      "repoUrl": "https://github.com/turantoprakbilge/Pulse"
-    },
-    "findeck": {
-      "name": "FinDeck",
-      "version": "1.1.0",
-      "arch": "arm64+x64",
-      "arm64DmgUrl": "https://github.com/turantoprakbilge/DeckApps/releases/latest/download/FinDeck-v1.1.0-mac-arm64.dmg",
-      "x64DmgUrl": "https://github.com/turantoprakbilge/DeckApps/releases/latest/download/FinDeck-v1.1.0-mac-x64.dmg",
-      "repoUrl": "https://github.com/turantoprakbilge/FinDeck"
-    }
-  }
+    "updatedAt":  "2027-01-01T15:32:00Z",
+    "signingCertSha256":  "C9:96:D1:51:67:3F:B9:01:27:1D:2F:F8:3D:DD:F1:87:95:55:2E:86:08:BC:83:11:DF:41:DA:4A:90:88:AA:2A",
+    "apps":  {
+                 "navdeck":  {
+                                 "name":  "NavDeck",
+                                 "packageId":  "com.turantoprak.navdeck",
+                                 "version":  "2.8.1",
+                                 "versionCode":  20801,
+                                 "apkUrl":  "https://github.com/turantoprakbilge/DeckApps/releases/latest/download/NavDeck-v2.8.1-release.apk",
+                                 "apkSha256":  "7bbf3892bb063908ed00c646b5f2374505d649fa85d05ddfdabfad02622abb00",
+                                 "releaseUrl":  "https://github.com/turantoprakbilge/DeckApps/releases/latest",
+                                 "notes":  "Mobile performance \u0026 responsiveness overhaul: cached Android Keystore \u0026 decrypted vault reads, non-blocking async peer vault sync (removes synchronous multi-app Binder IPC storms on startup â€” e.g. FinDeck 154â†’1, VoyageDeck 16â†’1, SignalDeck 6â†’1), deduplicated WindowInsets CSS updates, zero mobile backdrop-filter blur readbacks, touch-action: manipulation, non-blocking Google Fonts, SignalDeck compositor-only skeleton fix (195â†’11 animations, 4â†’0 jank frames, -77% style recalc), CommandDeck lazy-loaded Three.js (-62% initial chunk, 1.35x mobile DPR), DeckApps single-pass peer probe \u0026 in-place progress bars, and NavDeck O(1) indexed AdblockEngine + bounded CNAME pool + coalesced shield badge + async session persistence.",
+                                 "windows":  {
+                                                 "version":  "2.5.0",
+                                                 "x64ZipUrl":  "https://github.com/turantoprakbilge/DeckApps/releases/latest/download/NavDeck-v2.5.0-win-x64.zip",
+                                                 "arm64ZipUrl":  "https://github.com/turantoprakbilge/DeckApps/releases/latest/download/NavDeck-v2.5.0-win-arm64.zip",
+                                                 "x86ZipUrl":  "https://github.com/turantoprakbilge/DeckApps/releases/latest/download/NavDeck-v2.5.0-win-x86.zip",
+                                                 "x64StandaloneZipUrl":  "https://github.com/turantoprakbilge/DeckApps/releases/latest/download/NavDeck-v2.5.0-win-x64-standalone.zip",
+                                                 "arm64StandaloneZipUrl":  "https://github.com/turantoprakbilge/DeckApps/releases/latest/download/NavDeck-v2.5.0-win-arm64-standalone.zip",
+                                                 "x86StandaloneZipUrl":  "https://github.com/turantoprakbilge/DeckApps/releases/latest/download/NavDeck-v2.5.0-win-x86-standalone.zip",
+                                                 "checksumsUrl":  "https://github.com/turantoprakbilge/DeckApps/releases/latest/download/SHA256SUMS-navdeck-win.txt"
+                                             }
+                             },
+                 "careerdeck":  {
+                                    "name":  "CareerDeck",
+                                    "packageId":  "com.turantoprak.careerdeck",
+                                    "version":  "1.7.2",
+                                    "versionCode":  10702,
+                                    "apkUrl":  "https://github.com/turantoprakbilge/DeckApps/releases/latest/download/CareerDeck-v1.7.2-release.apk",
+                                    "apkSha256":  "1edde9a5fa9a0b86ea38425e82a8c81bb7c87fcf595974214ddf4e73e92d8d55",
+                                    "releaseUrl":  "https://github.com/turantoprakbilge/DeckApps/releases/latest",
+                                    "notes":  "Mobile performance \u0026 responsiveness overhaul: cached Android Keystore \u0026 decrypted vault reads, non-blocking async peer vault sync (removes synchronous multi-app Binder IPC storms on startup â€” e.g. FinDeck 154â†’1, VoyageDeck 16â†’1, SignalDeck 6â†’1), deduplicated WindowInsets CSS updates, zero mobile backdrop-filter blur readbacks, touch-action: manipulation, non-blocking Google Fonts, SignalDeck compositor-only skeleton fix (195â†’11 animations, 4â†’0 jank frames, -77% style recalc), CommandDeck lazy-loaded Three.js (-62% initial chunk, 1.35x mobile DPR), DeckApps single-pass peer probe \u0026 in-place progress bars, and NavDeck O(1) indexed AdblockEngine + bounded CNAME pool + coalesced shield badge + async session persistence.",
+                                    "mac":  {
+                                                "version":  "1.2.0",
+                                                "arm64DmgUrl":  "https://github.com/turantoprakbilge/DeckApps/releases/latest/download/CareerDeck-v1.2.0-mac-arm64.dmg",
+                                                "x64DmgUrl":  "https://github.com/turantoprakbilge/DeckApps/releases/latest/download/CareerDeck-v1.2.0-mac-x64.dmg"
+                                            },
+                                    "minNativeVersionCode":  10702,
+                                    "webVersion":  "1.7.2",
+                                    "webBundleUrl":  "https://github.com/turantoprakbilge/DeckApps/releases/latest/download/CareerDeck-web.zip",
+                                    "webBundleSha256":  "e3db8ac7e464914a00a9c49353086a34ab8e16b680a1755880595016d61fe7f6"
+                                },
+                 "deutschdeck":  {
+                                     "name":  "DeutschDeck",
+                                     "packageId":  "com.turantoprak.deutschdeck",
+                                     "version":  "1.7.2",
+                                     "versionCode":  10702,
+                                     "apkUrl":  "https://github.com/turantoprakbilge/DeckApps/releases/latest/download/DeutschDeck-v1.7.2-release.apk",
+                                     "apkSha256":  "f71222dccab72a879b66a5cb633f13a7a83b960ebbe3de008644967d5e033350",
+                                     "releaseUrl":  "https://github.com/turantoprakbilge/DeckApps/releases/latest",
+                                     "notes":  "Mobile performance \u0026 responsiveness overhaul: cached Android Keystore \u0026 decrypted vault reads, non-blocking async peer vault sync (removes synchronous multi-app Binder IPC storms on startup â€” e.g. FinDeck 154â†’1, VoyageDeck 16â†’1, SignalDeck 6â†’1), deduplicated WindowInsets CSS updates, zero mobile backdrop-filter blur readbacks, touch-action: manipulation, non-blocking Google Fonts, SignalDeck compositor-only skeleton fix (195â†’11 animations, 4â†’0 jank frames, -77% style recalc), CommandDeck lazy-loaded Three.js (-62% initial chunk, 1.35x mobile DPR), DeckApps single-pass peer probe \u0026 in-place progress bars, and NavDeck O(1) indexed AdblockEngine + bounded CNAME pool + coalesced shield badge + async session persistence.",
+                                     "mac":  {
+                                                 "version":  "1.2.0",
+                                                 "arm64DmgUrl":  "https://github.com/turantoprakbilge/DeckApps/releases/latest/download/DeutschDeck-v1.2.0-mac-arm64.dmg",
+                                                 "x64DmgUrl":  "https://github.com/turantoprakbilge/DeckApps/releases/latest/download/DeutschDeck-v1.2.0-mac-x64.dmg"
+                                             },
+                                     "minNativeVersionCode":  10702,
+                                     "webVersion":  "1.7.2",
+                                     "webBundleUrl":  "https://github.com/turantoprakbilge/DeckApps/releases/latest/download/DeutschDeck-web.zip",
+                                     "webBundleSha256":  "de7fea569f1b60785ca1d24ee34902f41a5c3e27f064944da07cc8d1056d6c17"
+                                 },
+                 "schnappdeck":  {
+                                     "name":  "SchnappDeck",
+                                     "packageId":  "com.turantoprak.schnappdeck",
+                                     "version":  "1.8.2",
+                                     "versionCode":  10802,
+                                     "apkUrl":  "https://github.com/turantoprakbilge/DeckApps/releases/latest/download/SchnappDeck-v1.8.2-release.apk",
+                                     "apkSha256":  "540fc081690481287cb6fcd4684ff039595b8e3b73b84f520b8f676cf2eccdc2",
+                                     "releaseUrl":  "https://github.com/turantoprakbilge/DeckApps/releases/latest",
+                                     "notes":  "Mobile performance \u0026 responsiveness overhaul: cached Android Keystore \u0026 decrypted vault reads, non-blocking async peer vault sync (removes synchronous multi-app Binder IPC storms on startup â€” e.g. FinDeck 154â†’1, VoyageDeck 16â†’1, SignalDeck 6â†’1), deduplicated WindowInsets CSS updates, zero mobile backdrop-filter blur readbacks, touch-action: manipulation, non-blocking Google Fonts, SignalDeck compositor-only skeleton fix (195â†’11 animations, 4â†’0 jank frames, -77% style recalc), CommandDeck lazy-loaded Three.js (-62% initial chunk, 1.35x mobile DPR), DeckApps single-pass peer probe \u0026 in-place progress bars, and NavDeck O(1) indexed AdblockEngine + bounded CNAME pool + coalesced shield badge + async session persistence.",
+                                     "mac":  {
+                                                 "version":  "1.4.0",
+                                                 "arm64DmgUrl":  "https://github.com/turantoprakbilge/DeckApps/releases/latest/download/SchnappDeck-v1.4.0-mac-arm64.dmg",
+                                                 "x64DmgUrl":  "https://github.com/turantoprakbilge/DeckApps/releases/latest/download/SchnappDeck-v1.4.0-mac-x64.dmg"
+                                             },
+                                     "minNativeVersionCode":  10802,
+                                     "webVersion":  "1.8.2",
+                                     "webBundleUrl":  "https://github.com/turantoprakbilge/DeckApps/releases/latest/download/SchnappDeck-web.zip",
+                                     "webBundleSha256":  "0b2c920f34a8040183b72d1f7f3ab968811d9f55451750b289b633a7e690e48e"
+                                 },
+                 "signaldeck":  {
+                                    "name":  "SignalDeck",
+                                    "packageId":  "com.turantoprak.signaldeck",
+                                    "version":  "1.5.2",
+                                    "versionCode":  10502,
+                                    "apkUrl":  "https://github.com/turantoprakbilge/DeckApps/releases/latest/download/SignalDeck-v1.5.2-release.apk",
+                                    "apkSha256":  "f1d74be7acfe5c68f776352782bb674fb3eedcf77eb73ad6146b4667a6c49e25",
+                                    "releaseUrl":  "https://github.com/turantoprakbilge/DeckApps/releases/latest",
+                                    "notes":  "Mobile performance \u0026 responsiveness overhaul: cached Android Keystore \u0026 decrypted vault reads, non-blocking async peer vault sync (removes synchronous multi-app Binder IPC storms on startup â€” e.g. FinDeck 154â†’1, VoyageDeck 16â†’1, SignalDeck 6â†’1), deduplicated WindowInsets CSS updates, zero mobile backdrop-filter blur readbacks, touch-action: manipulation, non-blocking Google Fonts, SignalDeck compositor-only skeleton fix (195â†’11 animations, 4â†’0 jank frames, -77% style recalc), CommandDeck lazy-loaded Three.js (-62% initial chunk, 1.35x mobile DPR), DeckApps single-pass peer probe \u0026 in-place progress bars, and NavDeck O(1) indexed AdblockEngine + bounded CNAME pool + coalesced shield badge + async session persistence.",
+                                    "mac":  {
+                                                "version":  "1.2.0",
+                                                "arm64DmgUrl":  "https://github.com/turantoprakbilge/DeckApps/releases/latest/download/SignalDeck-v1.2.0-mac-arm64.dmg",
+                                                "x64DmgUrl":  "https://github.com/turantoprakbilge/DeckApps/releases/latest/download/SignalDeck-v1.2.0-mac-x64.dmg"
+                                            },
+                                    "minNativeVersionCode":  10502,
+                                    "webVersion":  "1.5.2",
+                                    "webBundleUrl":  "https://github.com/turantoprakbilge/DeckApps/releases/latest/download/SignalDeck-web.zip",
+                                    "webBundleSha256":  "9aabc30f96de4b38447341c91c2c99fa45d978f543bd3014be0f2e7704770787"
+                                },
+                 "vitaldeck":  {
+                                   "name":  "VitalDeck",
+                                   "packageId":  "com.turantoprak.vitaldeck",
+                                   "version":  "2.2.1",
+                                   "versionCode":  20201,
+                                   "apkUrl":  "https://github.com/turantoprakbilge/DeckApps/releases/latest/download/VitalDeck-v2.2.1-release.apk",
+                                   "apkSha256":  "a52b363b57d95907a1c57ce544d44c4ad77ed17ce02b8350d6d80329577fbf9b",
+                                   "releaseUrl":  "https://github.com/turantoprakbilge/DeckApps/releases/latest",
+                                   "notes":  "Mobile performance \u0026 responsiveness overhaul: cached Android Keystore \u0026 decrypted vault reads, non-blocking async peer vault sync (removes synchronous multi-app Binder IPC storms on startup â€” e.g. FinDeck 154â†’1, VoyageDeck 16â†’1, SignalDeck 6â†’1), deduplicated WindowInsets CSS updates, zero mobile backdrop-filter blur readbacks, touch-action: manipulation, non-blocking Google Fonts, SignalDeck compositor-only skeleton fix (195â†’11 animations, 4â†’0 jank frames, -77% style recalc), CommandDeck lazy-loaded Three.js (-62% initial chunk, 1.35x mobile DPR), DeckApps single-pass peer probe \u0026 in-place progress bars, and NavDeck O(1) indexed AdblockEngine + bounded CNAME pool + coalesced shield badge + async session persistence.",
+                                   "mac":  {
+                                               "version":  "1.4.0",
+                                               "arm64DmgUrl":  "https://github.com/turantoprakbilge/DeckApps/releases/latest/download/VitalDeck-v1.4.0-mac-arm64.dmg",
+                                               "x64DmgUrl":  "https://github.com/turantoprakbilge/DeckApps/releases/latest/download/VitalDeck-v1.4.0-mac-x64.dmg"
+                                           },
+                                   "minNativeVersionCode":  20201,
+                                   "webVersion":  "2.2.1",
+                                   "webBundleUrl":  "https://github.com/turantoprakbilge/DeckApps/releases/latest/download/VitalDeck-web.zip",
+                                   "webBundleSha256":  "50d376a4bb1150cf1df5c74007b5d5b4d2fc3f3bd2d80eaef2a2a2819f1a8a73"
+                               },
+                 "voyagedeck":  {
+                                    "name":  "VoyageDeck",
+                                    "packageId":  "com.turantoprak.voyagedeck",
+                                    "version":  "2.8.2",
+                                    "versionCode":  20802,
+                                    "apkUrl":  "https://github.com/turantoprakbilge/DeckApps/releases/latest/download/VoyageDeck-v2.8.2-release.apk",
+                                    "apkSha256":  "11be638f4ca6fbe9dad3427a16eca741667b99bae5dc0c1977a8a5a430ee4fc6",
+                                    "releaseUrl":  "https://github.com/turantoprakbilge/DeckApps/releases/latest",
+                                    "notes":  "Mobile performance \u0026 responsiveness overhaul: cached Android Keystore \u0026 decrypted vault reads, non-blocking async peer vault sync (removes synchronous multi-app Binder IPC storms on startup â€” e.g. FinDeck 154â†’1, VoyageDeck 16â†’1, SignalDeck 6â†’1), deduplicated WindowInsets CSS updates, zero mobile backdrop-filter blur readbacks, touch-action: manipulation, non-blocking Google Fonts, SignalDeck compositor-only skeleton fix (195â†’11 animations, 4â†’0 jank frames, -77% style recalc), CommandDeck lazy-loaded Three.js (-62% initial chunk, 1.35x mobile DPR), DeckApps single-pass peer probe \u0026 in-place progress bars, and NavDeck O(1) indexed AdblockEngine + bounded CNAME pool + coalesced shield badge + async session persistence.",
+                                    "minNativeVersionCode":  20802,
+                                    "webVersion":  "2.8.2",
+                                    "webBundleUrl":  "https://github.com/turantoprakbilge/DeckApps/releases/latest/download/VoyageDeck-web.zip",
+                                    "webBundleSha256":  "cf0d30abb297f4e1877e4b15c3f89eb36e70dae09611cfeb5b5bc8ce36b3eeea"
+                                },
+                 "deckapps":  {
+                                  "name":  "DeckApps",
+                                  "packageId":  "com.turantoprak.deckapps",
+                                  "version":  "1.6.1",
+                                  "versionCode":  10601,
+                                  "apkUrl":  "https://github.com/turantoprakbilge/DeckApps/releases/latest/download/DeckApps-v1.6.1-release.apk",
+                                  "apkSha256":  "76827c9f1a773a484536c50e5b1098594cad7122ffef94fafb254c4d81705260",
+                                  "releaseUrl":  "https://github.com/turantoprakbilge/DeckApps/releases/latest",
+                                  "notes":  "Mobile performance \u0026 responsiveness overhaul: cached Android Keystore \u0026 decrypted vault reads, non-blocking async peer vault sync (removes synchronous multi-app Binder IPC storms on startup â€” e.g. FinDeck 154â†’1, VoyageDeck 16â†’1, SignalDeck 6â†’1), deduplicated WindowInsets CSS updates, zero mobile backdrop-filter blur readbacks, touch-action: manipulation, non-blocking Google Fonts, SignalDeck compositor-only skeleton fix (195â†’11 animations, 4â†’0 jank frames, -77% style recalc), CommandDeck lazy-loaded Three.js (-62% initial chunk, 1.35x mobile DPR), DeckApps single-pass peer probe \u0026 in-place progress bars, and NavDeck O(1) indexed AdblockEngine + bounded CNAME pool + coalesced shield badge + async session persistence."
+                              },
+                 "findeck":  {
+                                 "name":  "FinDeck",
+                                 "packageId":  "com.turantoprak.findeck",
+                                 "version":  "1.3.2",
+                                 "versionCode":  10302,
+                                 "apkUrl":  "https://github.com/turantoprakbilge/DeckApps/releases/latest/download/FinDeck-v1.3.2-release.apk",
+                                 "apkSha256":  "85207891000a47228de737ff980e130d1d0ff93b232dda3c960b6dcb211d439c",
+                                 "releaseUrl":  "https://github.com/turantoprakbilge/DeckApps/releases/latest",
+                                 "notes":  "Mobile performance \u0026 responsiveness overhaul: cached Android Keystore \u0026 decrypted vault reads, non-blocking async peer vault sync (removes synchronous multi-app Binder IPC storms on startup â€” e.g. FinDeck 154â†’1, VoyageDeck 16â†’1, SignalDeck 6â†’1), deduplicated WindowInsets CSS updates, zero mobile backdrop-filter blur readbacks, touch-action: manipulation, non-blocking Google Fonts, SignalDeck compositor-only skeleton fix (195â†’11 animations, 4â†’0 jank frames, -77% style recalc), CommandDeck lazy-loaded Three.js (-62% initial chunk, 1.35x mobile DPR), DeckApps single-pass peer probe \u0026 in-place progress bars, and NavDeck O(1) indexed AdblockEngine + bounded CNAME pool + coalesced shield badge + async session persistence.",
+                                 "minNativeVersionCode":  10302,
+                                 "webVersion":  "1.3.2",
+                                 "webBundleUrl":  "https://github.com/turantoprakbilge/DeckApps/releases/latest/download/FinDeck-web.zip",
+                                 "webBundleSha256":  "da88ab8758bbb77c093840c704bf6b10c3f28e48127d1d2bcdc8d00240608f27"
+                             },
+                 "commanddeck":  {
+                                     "name":  "CommandDeck",
+                                     "packageId":  "com.turantoprak.commanddeck",
+                                     "version":  "2.0.1",
+                                     "versionCode":  20001,
+                                     "apkUrl":  "https://github.com/turantoprakbilge/DeckApps/releases/latest/download/CommandDeck-v2.0.1-release.apk",
+                                     "apkSha256":  "480ccfc314e428b512b321b3af266f3271359ae09ba01ee71c9b1f6c0eee1093",
+                                     "releaseUrl":  "https://github.com/turantoprakbilge/DeckApps/releases/latest",
+                                     "notes":  "Full-screen 3D swipe carousel mobile redesign: launch directly into the 3D world, swipe left/right between all 16 framed 3D agents (no blur glitches, wider hero angle, instant dot jump), simplified 2-column Agents directory (fixed MissionGrid overlap), floating glass top/bottom bars, and async DeckSecureVault peer sync.",
+                                     "minNativeVersionCode":  20001,
+                                     "webVersion":  "2.0.1",
+                                     "webBundleUrl":  "https://github.com/turantoprakbilge/DeckApps/releases/latest/download/CommandDeck-web.zip",
+                                     "webBundleSha256":  "f36a4ec5fbeee03ffe3453668c934942d1f7e8f72331f61837995c0b43452345"
+                                 }
+             },
+    "macosDesktopApps":  {
+                             "agydeck":  {
+                                             "name":  "AgyDeck",
+                                             "version":  "1.1.0",
+                                             "arch":  "universal",
+                                             "dmgUrl":  "https://github.com/turantoprakbilge/DeckApps/releases/latest/download/AgyDeck-v1.1.0-mac-universal.dmg",
+                                             "repoUrl":  "https://github.com/turantoprakbilge/AgyDeck"
+                                         },
+                             "sysdeck":  {
+                                             "name":  "SysDeck",
+                                             "version":  "1.2.0",
+                                             "arch":  "universal",
+                                             "dmgUrl":  "https://github.com/turantoprakbilge/DeckApps/releases/latest/download/SysDeck-v1.2.0-mac-universal.dmg",
+                                             "linuxTarUrl":  "https://github.com/turantoprakbilge/DeckApps/releases/latest/download/SysDeck-v1.2.0-linux.tar.gz",
+                                             "repoUrl":  "https://github.com/turantoprakbilge/Pulse"
+                                         },
+                             "findeck":  {
+                                             "name":  "FinDeck",
+                                             "version":  "1.1.0",
+                                             "arch":  "arm64+x64",
+                                             "arm64DmgUrl":  "https://github.com/turantoprakbilge/DeckApps/releases/latest/download/FinDeck-v1.1.0-mac-arm64.dmg",
+                                             "x64DmgUrl":  "https://github.com/turantoprakbilge/DeckApps/releases/latest/download/FinDeck-v1.1.0-mac-x64.dmg",
+                                             "repoUrl":  "https://github.com/turantoprakbilge/FinDeck"
+                                         }
+                         }
 }
