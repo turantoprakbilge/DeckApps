@@ -55,6 +55,13 @@
       "author": "Turan Toprak Bilge",
       "name": "FinDeck",
       "additionalSettings": "{\"apkFilterRegEx\":\"FinDeck-.*-release\\\\.apk$\",\"includePrereleases\":false}"
+    },
+    {
+      "id": "com.turantoprak.commanddeck",
+      "url": "https://github.com/turantoprakbilge/DeckApps",
+      "author": "Turan Toprak Bilge",
+      "name": "CommandDeck",
+      "additionalSettings": "{\"apkFilterRegEx\":\"CommandDeck-.*-release\\\\.apk$\",\"includePrereleases\":false}"
     }
   ]
 }

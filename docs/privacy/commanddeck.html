@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Privacy Policy — CommandDeck</title>
+  <meta name="color-scheme" content="light dark" />
+  <style>
+    :root { color-scheme: light dark; --bg: light-dark(#f4efe6, #141311); --surface: light-dark(#fffdf8, #1d1b18); --ink: light-dark(#171512, #f5f1e9); --muted: light-dark(#565047, #b5aea1); --rule: light-dark(rgba(23,21,18,.14), rgba(245,241,233,.14)); --accent: #e0b85c; }
+    body { margin: 0; font-family: system-ui, -apple-system, "Segoe UI", sans-serif; background: var(--bg); color: var(--ink); line-height: 1.65; }
+    main { max-width: 780px; margin: 32px auto; padding: 28px 24px; background: var(--surface); border: 1px solid var(--rule); border-top: 4px solid var(--accent); border-radius: 10px; }
+    h1, h2 { font-family: Georgia, serif; }
+    .meta { font-family: ui-monospace, Consolas, monospace; font-size: 13px; color: var(--muted); }
+    a { color: var(--accent); }
+  </style>
+</head>
+<body>
+  <main>
+    <p class="meta"><a href="../">← Back to DeckApps</a> · Effective Date: 2027-01-01</p>
+    <h1>Privacy Policy — CommandDeck</h1>
+    <p class="meta">Package ID: <code>com.turantoprak.commanddeck</code> · Developer: Turan Toprak Bilge</p>
+
+    <h2>1. Overview</h2>
+    <p>CommandDeck is a free, ad-free, local-first personal command center uniting 16 AI agents, a touch-enabled 3D Atlas, studio news podcasts, and Deck Series cloud sync on Android. We do not collect, track, sell, or share analytics or personal data with third-party advertisers.</p>
+
+    <h2>2. Data Stored Locally on Your Device</h2>
+    <p>Notes, grocery lists, flashcards, workout logs, generated podcast audio (IndexedDB), cached cloud snapshots, and optional user-provided API keys or vault tokens are stored exclusively on your device. Secrets on Android are encrypted using hardware-backed Android Keystore (AES-256-GCM) and shared only with sibling Deck Series apps signed with the exact same release certificate.</p>
+
+    <h2>3. Direct Network Requests</h2>
+    <p>CommandDeck fetches public Munich weather from Open-Meteo and top headlines from Hacker News directly from your device. When you unlock the optional Deck Vault, it syncs with <code>deck-ai-vault.turantoprakbilge.workers.dev</code> and calls the Google Gemini API (including Gemini 3.8 TTS for studio podcasts) directly using your own credentials.</p>
+
+    <h2>4. Permissions &amp; Tracking</h2>
+    <ul>
+      <li><strong>INTERNET:</strong> Used for public weather/news feeds, optional Deck Vault sync, Gemini AI requests, and update checks.</li>
+      <li><strong>RECORD_AUDIO &amp; MODIFY_AUDIO_SETTINGS:</strong> Used only when you actively invoke voice dictation inside the Voice agent.</li>
+      <li><strong>REQUEST_INSTALL_PACKAGES:</strong> Used solely when you explicitly install a newer signed CommandDeck release APK.</li>
+      <li><strong>Zero Analytics / Zero Ads:</strong> CommandDeck contains no advertising SDKs, crash trackers, or third-party telemetry libraries.</li>
+    </ul>
+
+    <h2>5. Data Deletion &amp; Contact</h2>
+    <p>You can clear all stored app data and credentials at any time via Android App Settings (Clear Storage), the in-app Vault &rarr; Clear Local Vault button, or by uninstalling the app. For privacy questions, contact the developer via <a href="https://github.com/turantoprakbilge/DeckApps/issues">GitHub Issues</a>.</p>
+
+    <h2>Optional Google Sign-In &amp; Cloud Sync</h2>
+    <p>Signing in with Google is optional. When enabled, authentication via <code>deck-ai-vault.turantoprakbilge.workers.dev</code> uses only non-sensitive identity scopes (<code>openid</code>, <code>email</code>, <code>profile</code>) to isolate your app data per verified Google account ID in Cloudflare KV. Owner-only AI keys and PSD2 bank sync credentials remain locked exclusively to the developer's owner account. See the full <a href="./index.html">DeckApps Suite Privacy Policy</a> for deletion and control options.</p>
+  </main>
+</body>
+</html>
