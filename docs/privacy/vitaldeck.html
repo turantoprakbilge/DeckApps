@@ -16,24 +16,22 @@
 </head>
 <body>
   <main>
-    <p class="meta"><a href="../">← Back to DeckApps</a> · Effective Date: 2026-12-24</p>
+    <p class="meta"><a href="../">← Back to DeckApps</a> · Effective Date: 2027-01-02</p>
     <h1>Privacy Policy — VitalDeck</h1>
     <p class="meta">Package ID: <code>com.turantoprak.vitaldeck</code> · Developer: Turan Toprak Bilge</p>
 
     <h2>1. Local-First Health Privacy</h2>
     <p>VitalDeck is a free, ad-free, open-source physiological analytics application for Android and Windows Desktop. We operate <strong>no backend servers, no cloud storage, no ad networks, and no analytics trackers</strong>. All health data stays strictly on your own device unless you explicitly initiate a transfer.</p>
 
-    <h2>2. Android Health Connect Data Access</h2>
-    <p>With your explicit permission, VitalDeck reads the following record types from Android Health Connect (such as records written by Oppo OHealth, Wear OS, or Google Fit) solely to compute transparent, evidence-based personal trends on your device:</p>
+    <h2>2. Direct Watch Companion Data Access</h2>
+    <p>VitalDeck reads physiological telemetry directly from the paired <strong>VitalDeck Sensors</strong> Wear OS app on your Oppo Watch X3 over the encrypted Wear OS Data Layer (no OHealth or Health Connect required) solely to compute transparent personal trends on your device:</p>
     <ul>
-      <li>Sleep sessions and sleep stages (Deep, REM, Light, Awake)</li>
-      <li>Heart rate samples, resting heart rate, and HRV (RMSSD)</li>
-      <li>Blood oxygen saturation (SpO₂), respiratory rate, and wrist skin temperature deltas</li>
-      <li>Steps, active/total calories burned, distance, elevation gained, exercise sessions, and VO₂max</li>
-      <li>Weight and body fat percentage</li>
-      <li>Optional Health Connect history (&gt;30 days) and background read access when granted</li>
+      <li>Heart rate samples, resting heart rate, and PPG-derived HRV (RMSSD, SDNN, pNN50, Poincaré SD1/SD2)</li>
+      <li>Reconstructed sleep sessions and estimated sleep stages (Deep, REM, Light, Awake) from watch heart rate, HRV, actigraphy, and sleep/wake transitions</li>
+      <li>Respiratory rate, wrist skin temperature, uncalibrated optical Red/IR perfusion trend, ambient light, barometric pressure, and on-demand 30s raw ECG spot checks</li>
+      <li>Steps, total calories burned, distance, floors, elevation gained, and auto-detected exercise bouts</li>
     </ul>
-    <p>Health Connect data is never sold, rented, used for advertising, or shared with third-party data brokers.</p>
+    <p>Watch telemetry is never sold, rented, used for advertising, or shared with third-party data brokers.</p>
 
     <h2>3. Optional User-Initiated Transfers &amp; AI Providers</h2>
     <ul>
@@ -42,12 +40,12 @@
       <li><strong>External AI Coach (Optional):</strong> VitalDeck defaults to a 100% offline deterministic briefing engine. Telemetry summaries are sent to Gemini, a custom OpenAI-compatible endpoint, or your local AI server <em>only</em> when you explicitly configure a provider and submit a question.</li>
     </ul>
 
-    <h2>4. Permissions, Control &amp; Deletion</h2>
-    <p>You may revoke any Health Connect permission at any time in <strong>Android Settings → Security &amp; Privacy → Privacy Controls → Health Connect → VitalDeck</strong>. To delete all locally stored metrics, use <strong>Connections → Clear Local Data</strong> inside the app, clear app storage in Android Settings, or uninstall VitalDeck.</p>
+    <h2>4. Control &amp; Deletion</h2>
+    <p>To delete all locally stored metrics, use <strong>Watch → Clear Data</strong> inside the app, clear app storage in Android Settings, or uninstall VitalDeck.</p>
 
     <h2>5. Medical Disclaimer &amp; Contact</h2>
     <p>VitalDeck is not a medical device and does not diagnose, treat, or prevent any medical condition. Questions or privacy inquiries: <a href="https://github.com/turantoprakbilge/VitalDeck/issues">GitHub Issues</a>.</p>
-  
+
     <h2>Optional Google Sign-In &amp; Cloud Sync</h2>
     <p>Signing in with Google is optional. When enabled, authentication via <code>deck-ai-vault.turantoprakbilge.workers.dev</code> uses only non-sensitive identity scopes (<code>openid</code>, <code>email</code>, <code>profile</code>) to isolate your app data per verified Google account ID in Cloudflare KV and mirror backups to the developer-operated <code>DeckApps Cloud Storage</code> folder in Google Drive. Passwords, bank credentials, API keys, and OAuth tokens are automatically stripped before upload. Developer-only AI keys and bank sync credentials remain locked exclusively to the developer's owner account. See the full <a href="./index.html">DeckApps Suite Privacy Policy</a> for deletion and control options.</p>
   </main>
