@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-02T16:50:11Z",
+  "updatedAt": "2027-01-02T17:00:37Z",
   "signingCertSha256": "C9:96:D1:51:67:3F:B9:01:27:1D:2F:F8:3D:DD:F1:87:95:55:2E:86:08:BC:83:11:DF:41:DA:4A:90:88:AA:2A",
   "apps": {
     "navdeck": {
@@ -68,16 +68,16 @@
       "apkUrl": "https://github.com/turantoprakbilge/DeckApps/releases/latest/download/SchnappDeck-v1.8.2-release.apk",
       "apkSha256": "540fc081690481287cb6fcd4684ff039595b8e3b73b84f520b8f676cf2eccdc2",
       "releaseUrl": "https://github.com/turantoprakbilge/DeckApps/releases/latest",
-      "notes": "Fix Heise/Geizhals 1000+ EUR price history parsing and add idealo_title/model fallbacks; include full OpenRouter (481) + Vercel (387) API models.",
+      "notes": "Full E2E QA bugfix release (v1.8.14): AI deals filtering, Unicode SQLite search, Joybuy 296 deals, CORS/SSRF/headers hardening, PriceHistoryChart overlap & locale fixes, favicon proxy, LiteLLM 383 models, graceful shutdown, a11y & i18n fixes.",
       "mac": {
         "version": "1.8.13",
         "arm64DmgUrl": "https://github.com/turantoprakbilge/DeckApps/releases/latest/download/SchnappDeck-v1.8.13-mac-arm64.dmg",
         "x64DmgUrl": "https://github.com/turantoprakbilge/DeckApps/releases/latest/download/SchnappDeck-v1.8.13-mac-x64.dmg"
       },
       "minNativeVersionCode": 10802,
-      "webVersion": "1.8.13",
+      "webVersion": "1.8.14",
       "webBundleUrl": "https://github.com/turantoprakbilge/DeckApps/releases/latest/download/SchnappDeck-web.zip",
-      "webBundleSha256": "166535b433d92879d3b0e783d864eaa1be10ca5d74f4d0a03bcbf17273d8f5f9"
+      "webBundleSha256": "ab65276137c31eb82f0df91cda0748a02761b4be0d460cc6d0f052e3ee560e64"
     },
     "signaldeck": {
       "name": "SignalDeck",
