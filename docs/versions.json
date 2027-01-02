@@ -1,198 +1,198 @@
 {
-    "updatedAt":  "2027-01-02T16:11:46Z",
-    "signingCertSha256":  "C9:96:D1:51:67:3F:B9:01:27:1D:2F:F8:3D:DD:F1:87:95:55:2E:86:08:BC:83:11:DF:41:DA:4A:90:88:AA:2A",
-    "apps":  {
-                 "navdeck":  {
-                                 "name":  "NavDeck",
-                                 "packageId":  "com.turantoprak.navdeck",
-                                 "version":  "2.8.8",
-                                 "versionCode":  20808,
-                                 "apkUrl":  "https://github.com/turantoprakbilge/DeckApps/releases/latest/download/NavDeck-v2.8.8-release.apk",
-                                 "apkSha256":  "48864eb2595d642743299a8e6b304b1bfd29a45f3a19e8b38657d177514e1eb5",
-                                 "releaseUrl":  "https://github.com/turantoprakbilge/DeckApps/releases/latest",
-                                 "notes":  "Fix Android app redirects after login/payment auth (e.g. PayPal -\u003e SIXT): add verified App Link handoff, proper intent:// URI parsing with fallback URLs, external caller tracking, popup redirect routing, and Open App Links in Apps toggle.",
-                                 "windows":  {
-                                                 "version":  "2.5.15",
-                                                 "x64ZipUrl":  "https://github.com/turantoprakbilge/DeckApps/releases/latest/download/NavDeck-v2.5.15-win-x64.zip",
-                                                 "arm64ZipUrl":  "https://github.com/turantoprakbilge/DeckApps/releases/latest/download/NavDeck-v2.5.15-win-arm64.zip",
-                                                 "x86ZipUrl":  "https://github.com/turantoprakbilge/DeckApps/releases/latest/download/NavDeck-v2.5.15-win-x86.zip",
-                                                 "x64StandaloneZipUrl":  "https://github.com/turantoprakbilge/DeckApps/releases/latest/download/NavDeck-v2.5.15-win-x64-standalone.zip",
-                                                 "arm64StandaloneZipUrl":  "https://github.com/turantoprakbilge/DeckApps/releases/latest/download/NavDeck-v2.5.15-win-arm64-standalone.zip",
-                                                 "x86StandaloneZipUrl":  "https://github.com/turantoprakbilge/DeckApps/releases/latest/download/NavDeck-v2.5.15-win-x86-standalone.zip",
-                                                 "checksumsUrl":  "https://github.com/turantoprakbilge/DeckApps/releases/latest/download/SHA256SUMS-navdeck-win.txt"
-                                             }
-                             },
-                 "careerdeck":  {
-                                    "name":  "CareerDeck",
-                                    "packageId":  "com.turantoprak.careerdeck",
-                                    "version":  "1.7.2",
-                                    "versionCode":  10702,
-                                    "apkUrl":  "https://github.com/turantoprakbilge/DeckApps/releases/latest/download/CareerDeck-v1.7.2-release.apk",
-                                    "apkSha256":  "1edde9a5fa9a0b86ea38425e82a8c81bb7c87fcf595974214ddf4e73e92d8d55",
-                                    "releaseUrl":  "https://github.com/turantoprakbilge/DeckApps/releases/latest",
-                                    "notes":  "Add small crisp logos, icons, and visual shapes across buttons, tabs, quick actions, filters, KPIs, and vault/OTA cards to make labels self-explanatory.",
-                                    "mac":  {
-                                                "version":  "1.2.0",
-                                                "arm64DmgUrl":  "https://github.com/turantoprakbilge/DeckApps/releases/latest/download/CareerDeck-v1.2.0-mac-arm64.dmg",
-                                                "x64DmgUrl":  "https://github.com/turantoprakbilge/DeckApps/releases/latest/download/CareerDeck-v1.2.0-mac-x64.dmg"
-                                            },
-                                    "minNativeVersionCode":  10702,
-                                    "webVersion":  "1.7.6",
-                                    "webBundleUrl":  "https://github.com/turantoprakbilge/DeckApps/releases/latest/download/CareerDeck-web.zip",
-                                    "webBundleSha256":  "5549cf61603d6a48c147ef019d4b191059240c41f6d9182f5a0da45799b92081"
-                                },
-                 "deutschdeck":  {
-                                     "name":  "DeutschDeck",
-                                     "packageId":  "com.turantoprak.deutschdeck",
-                                     "version":  "1.8.4",
-                                     "versionCode":  10804,
-                                     "apkUrl":  "https://github.com/turantoprakbilge/DeckApps/releases/latest/download/DeutschDeck-v1.8.4-release.apk",
-                                     "apkSha256":  "98f19cba22b327bc53eabec3f39a1a50f9bb2e9216c6a5a37e7a52acf90065d7",
-                                     "releaseUrl":  "https://github.com/turantoprakbilge/DeckApps/releases/latest",
-                                     "notes":  "Add small crisp logos, icons, and visual shapes across buttons, tabs, quick actions, filters, KPIs, and vault/OTA cards to make labels self-explanatory.",
-                                     "mac":  {
-                                                 "version":  "1.2.0",
-                                                 "arm64DmgUrl":  "https://github.com/turantoprakbilge/DeckApps/releases/latest/download/DeutschDeck-v1.2.0-mac-arm64.dmg",
-                                                 "x64DmgUrl":  "https://github.com/turantoprakbilge/DeckApps/releases/latest/download/DeutschDeck-v1.2.0-mac-x64.dmg"
-                                             },
-                                     "minNativeVersionCode":  10702,
-                                     "webVersion":  "1.8.5",
-                                     "webBundleUrl":  "https://github.com/turantoprakbilge/DeckApps/releases/latest/download/DeutschDeck-web.zip",
-                                     "webBundleSha256":  "cb0471e46b39d3d2652b803ccb3322d74e0357db1b88da815149fd6ff1aed9b1"
-                                 },
-                 "schnappdeck":  {
-                                     "name":  "SchnappDeck",
-                                     "packageId":  "com.turantoprak.schnappdeck",
-                                     "version":  "1.8.2",
-                                     "versionCode":  10802,
-                                     "apkUrl":  "https://github.com/turantoprakbilge/DeckApps/releases/latest/download/SchnappDeck-v1.8.2-release.apk",
-                                     "apkSha256":  "540fc081690481287cb6fcd4684ff039595b8e3b73b84f520b8f676cf2eccdc2",
-                                     "releaseUrl":  "https://github.com/turantoprakbilge/DeckApps/releases/latest",
-                                     "notes":  "Compare live AI API prices across platforms, filter providers and reorder columns.",
-                                     "mac":  {
-                                                 "version":  "1.4.0",
-                                                 "arm64DmgUrl":  "https://github.com/turantoprakbilge/DeckApps/releases/latest/download/SchnappDeck-v1.4.0-mac-arm64.dmg",
-                                                 "x64DmgUrl":  "https://github.com/turantoprakbilge/DeckApps/releases/latest/download/SchnappDeck-v1.4.0-mac-x64.dmg"
-                                             },
-                                     "minNativeVersionCode":  10802,
-                                     "webVersion":  "1.8.10",
-                                     "webBundleUrl":  "https://github.com/turantoprakbilge/DeckApps/releases/latest/download/SchnappDeck-web.zip",
-                                     "webBundleSha256":  "716a448b4f3f57cfd67547f5de2575111d7d75a05f61260aacc3cce30b320798"
-                                 },
-                 "signaldeck":  {
-                                    "name":  "SignalDeck",
-                                    "packageId":  "com.turantoprak.signaldeck",
-                                    "version":  "1.5.2",
-                                    "versionCode":  10502,
-                                    "apkUrl":  "https://github.com/turantoprakbilge/DeckApps/releases/latest/download/SignalDeck-v1.5.2-release.apk",
-                                    "apkSha256":  "f1d74be7acfe5c68f776352782bb674fb3eedcf77eb73ad6146b4667a6c49e25",
-                                    "releaseUrl":  "https://github.com/turantoprakbilge/DeckApps/releases/latest",
-                                    "notes":  "Add small crisp logos, icons, and visual shapes across buttons, tabs, quick actions, filters, KPIs, and vault/OTA cards to make labels self-explanatory.",
-                                    "mac":  {
-                                                "version":  "1.2.0",
-                                                "arm64DmgUrl":  "https://github.com/turantoprakbilge/DeckApps/releases/latest/download/SignalDeck-v1.2.0-mac-arm64.dmg",
-                                                "x64DmgUrl":  "https://github.com/turantoprakbilge/DeckApps/releases/latest/download/SignalDeck-v1.2.0-mac-x64.dmg"
-                                            },
-                                    "minNativeVersionCode":  10502,
-                                    "webVersion":  "1.5.6",
-                                    "webBundleUrl":  "https://github.com/turantoprakbilge/DeckApps/releases/latest/download/SignalDeck-web.zip",
-                                    "webBundleSha256":  "4673ae2c4e37bcb23085a352e3f448f0b37a2fac14d9f743c7821caebd4497c2"
-                                },
-                 "vitaldeck":  {
-                                   "name":  "VitalDeck",
-                                   "packageId":  "com.turantoprak.vitaldeck",
-                                   "version":  "2.4.0",
-                                   "versionCode":  20400,
-                                   "apkUrl":  "https://github.com/turantoprakbilge/DeckApps/releases/latest/download/VitalDeck-v2.4.0-release.apk",
-                                   "apkSha256":  "3452aec25f0683f3b4d5420b174841884b29057f5e3ad62ee639a543860cc3b4",
-                                   "releaseUrl":  "https://github.com/turantoprakbilge/DeckApps/releases/latest",
-                                   "notes":  "v2.4.1 Web OTA: analysis accuracy fixes (exact sleep stage sums, sleep-window HRV/resp/lux/temp matching, strictly prior wrist temp baseline, full-res HR nadir, corrected Move balance meter \u0026 FDR tagging). Native APK v2.4.0 remains watch-only (zero OHealth/Health Connect).",
-                                   "mac":  {
-                                               "version":  "2.4.1",
-                                               "arm64DmgUrl":  "https://github.com/turantoprakbilge/DeckApps/releases/latest/download/VitalDeck-v2.4.1-mac-arm64.dmg",
-                                               "x64DmgUrl":  "https://github.com/turantoprakbilge/DeckApps/releases/latest/download/VitalDeck-v2.4.1-mac-x64.dmg"
-                                           },
-                                   "minNativeVersionCode":  20201,
-                                   "webVersion":  "2.4.1",
-                                   "webBundleUrl":  "https://github.com/turantoprakbilge/DeckApps/releases/latest/download/VitalDeck-web.zip",
-                                   "webBundleSha256":  "dee670211f25b3f699436b65128e7673683fa983592d1b45c7fd9fcdbf63c300"
-                               },
-                 "voyagedeck":  {
-                                    "name":  "VoyageDeck",
-                                    "packageId":  "com.turantoprak.voyagedeck",
-                                    "version":  "2.8.2",
-                                    "versionCode":  20802,
-                                    "apkUrl":  "https://github.com/turantoprakbilge/DeckApps/releases/latest/download/VoyageDeck-v2.8.2-release.apk",
-                                    "apkSha256":  "11be638f4ca6fbe9dad3427a16eca741667b99bae5dc0c1977a8a5a430ee4fc6",
-                                    "releaseUrl":  "https://github.com/turantoprakbilge/DeckApps/releases/latest",
-                                    "notes":  "v2.8.12: eliminated EWR/JFK/LGA duplicate hotel cards in Paketler, added multi-provider diversity slots (Hostelworld, Airbnb, Booking/Agoda/Prestigia, Kiwi, Aviasales, idealo), and surfaced +Kiwi/+idealo/+Aviasales \u0026 +N hotel site badges directly on cards",
-                                    "minNativeVersionCode":  20802,
-                                    "webVersion":  "2.8.12",
-                                    "webBundleUrl":  "https://github.com/turantoprakbilge/DeckApps/releases/latest/download/VoyageDeck-web.zip",
-                                    "webBundleSha256":  "fd27a93e7c5467a6b8cc024066ef65339957edb0e42aa26de7bd4f335174bdca"
-                                },
-                 "deckapps":  {
-                                  "name":  "DeckApps",
-                                  "packageId":  "com.turantoprak.deckapps",
-                                  "version":  "1.6.3",
-                                  "versionCode":  10603,
-                                  "apkUrl":  "https://github.com/turantoprakbilge/DeckApps/releases/latest/download/DeckApps-v1.6.3-release.apk",
-                                  "apkSha256":  "48e0cafa49e9cc1d0e4f9794d86997dda58f2f99410aa1d597ef3f471e1685c7",
-                                  "releaseUrl":  "https://github.com/turantoprakbilge/DeckApps/releases/latest",
-                                  "notes":  "Add small crisp logos, icons, and visual shapes across buttons, tabs, quick actions, filters, KPIs, and vault/OTA cards to make labels self-explanatory."
-                              },
-                 "findeck":  {
-                                 "name":  "FinDeck",
-                                 "packageId":  "com.turantoprak.findeck",
-                                 "version":  "1.3.2",
-                                 "versionCode":  10302,
-                                 "apkUrl":  "https://github.com/turantoprakbilge/DeckApps/releases/latest/download/FinDeck-v1.3.2-release.apk",
-                                 "apkSha256":  "85207891000a47228de737ff980e130d1d0ff93b232dda3c960b6dcb211d439c",
-                                 "releaseUrl":  "https://github.com/turantoprakbilge/DeckApps/releases/latest",
-                                 "notes":  "Add small crisp logos, icons, and visual shapes across buttons, tabs, quick actions, filters, KPIs, and vault/OTA cards to make labels self-explanatory.",
-                                 "minNativeVersionCode":  10302,
-                                 "webVersion":  "1.4.4",
-                                 "webBundleUrl":  "https://github.com/turantoprakbilge/DeckApps/releases/latest/download/FinDeck-web.zip",
-                                 "webBundleSha256":  "54d67991f49ac503a63200cb37ed7289272e0354b280db356889033f34049cd0"
-                             },
-                 "commanddeck":  {
-                                     "name":  "CommandDeck",
-                                     "packageId":  "com.turantoprak.commanddeck",
-                                     "version":  "2.1.0",
-                                     "versionCode":  20100,
-                                     "apkUrl":  "https://github.com/turantoprakbilge/DeckApps/releases/latest/download/CommandDeck-v2.1.0-release.apk",
-                                     "apkSha256":  "80a14b1a85bdcaa293132f246681309ba7e2d81ada191413b4b6c09a8f673387",
-                                     "releaseUrl":  "https://github.com/turantoprakbilge/DeckApps/releases/latest",
-                                     "notes":  "Add small crisp logos, icons, and visual shapes across buttons, tabs, quick actions, filters, KPIs, and vault/OTA cards to make labels self-explanatory.",
-                                     "minNativeVersionCode":  20001,
-                                     "webVersion":  "2.1.3",
-                                     "webBundleUrl":  "https://github.com/turantoprakbilge/DeckApps/releases/latest/download/CommandDeck-web.zip",
-                                     "webBundleSha256":  "1896d171ce3b204309d05fae33eb15b094b0bf546e51d765fc5e9313d5c18bc6"
-                                 }
-             },
-    "macosDesktopApps":  {
-                             "agydeck":  {
-                                             "name":  "AgyDeck",
-                                             "version":  "1.1.0",
-                                             "arch":  "universal",
-                                             "dmgUrl":  "https://github.com/turantoprakbilge/DeckApps/releases/latest/download/AgyDeck-v1.1.0-mac-universal.dmg",
-                                             "repoUrl":  "https://github.com/turantoprakbilge/AgyDeck"
-                                         },
-                             "sysdeck":  {
-                                             "name":  "SysDeck",
-                                             "version":  "1.2.0",
-                                             "arch":  "universal",
-                                             "dmgUrl":  "https://github.com/turantoprakbilge/DeckApps/releases/latest/download/SysDeck-v1.2.0-mac-universal.dmg",
-                                             "linuxTarUrl":  "https://github.com/turantoprakbilge/DeckApps/releases/latest/download/SysDeck-v1.2.0-linux.tar.gz",
-                                             "repoUrl":  "https://github.com/turantoprakbilge/Pulse"
-                                         },
-                             "findeck":  {
-                                             "name":  "FinDeck",
-                                             "version":  "1.1.0",
-                                             "arch":  "arm64+x64",
-                                             "arm64DmgUrl":  "https://github.com/turantoprakbilge/DeckApps/releases/latest/download/FinDeck-v1.1.0-mac-arm64.dmg",
-                                             "x64DmgUrl":  "https://github.com/turantoprakbilge/DeckApps/releases/latest/download/FinDeck-v1.1.0-mac-x64.dmg",
-                                             "repoUrl":  "https://github.com/turantoprakbilge/FinDeck"
-                                         }
-                         }
+  "updatedAt": "2027-01-02T16:19:08Z",
+  "signingCertSha256": "C9:96:D1:51:67:3F:B9:01:27:1D:2F:F8:3D:DD:F1:87:95:55:2E:86:08:BC:83:11:DF:41:DA:4A:90:88:AA:2A",
+  "apps": {
+    "navdeck": {
+      "name": "NavDeck",
+      "packageId": "com.turantoprak.navdeck",
+      "version": "2.8.8",
+      "versionCode": 20808,
+      "apkUrl": "https://github.com/turantoprakbilge/DeckApps/releases/latest/download/NavDeck-v2.8.8-release.apk",
+      "apkSha256": "48864eb2595d642743299a8e6b304b1bfd29a45f3a19e8b38657d177514e1eb5",
+      "releaseUrl": "https://github.com/turantoprakbilge/DeckApps/releases/latest",
+      "notes": "Fix Android app redirects after login/payment auth (e.g. PayPal -> SIXT): add verified App Link handoff, proper intent:// URI parsing with fallback URLs, external caller tracking, popup redirect routing, and Open App Links in Apps toggle.",
+      "windows": {
+        "version": "2.5.15",
+        "x64ZipUrl": "https://github.com/turantoprakbilge/DeckApps/releases/latest/download/NavDeck-v2.5.15-win-x64.zip",
+        "arm64ZipUrl": "https://github.com/turantoprakbilge/DeckApps/releases/latest/download/NavDeck-v2.5.15-win-arm64.zip",
+        "x86ZipUrl": "https://github.com/turantoprakbilge/DeckApps/releases/latest/download/NavDeck-v2.5.15-win-x86.zip",
+        "x64StandaloneZipUrl": "https://github.com/turantoprakbilge/DeckApps/releases/latest/download/NavDeck-v2.5.15-win-x64-standalone.zip",
+        "arm64StandaloneZipUrl": "https://github.com/turantoprakbilge/DeckApps/releases/latest/download/NavDeck-v2.5.15-win-arm64-standalone.zip",
+        "x86StandaloneZipUrl": "https://github.com/turantoprakbilge/DeckApps/releases/latest/download/NavDeck-v2.5.15-win-x86-standalone.zip",
+        "checksumsUrl": "https://github.com/turantoprakbilge/DeckApps/releases/latest/download/SHA256SUMS-navdeck-win.txt"
+      }
+    },
+    "careerdeck": {
+      "name": "CareerDeck",
+      "packageId": "com.turantoprak.careerdeck",
+      "version": "1.7.2",
+      "versionCode": 10702,
+      "apkUrl": "https://github.com/turantoprakbilge/DeckApps/releases/latest/download/CareerDeck-v1.7.2-release.apk",
+      "apkSha256": "1edde9a5fa9a0b86ea38425e82a8c81bb7c87fcf595974214ddf4e73e92d8d55",
+      "releaseUrl": "https://github.com/turantoprakbilge/DeckApps/releases/latest",
+      "notes": "Add small crisp logos, icons, and visual shapes across buttons, tabs, quick actions, filters, KPIs, and vault/OTA cards to make labels self-explanatory.",
+      "mac": {
+        "version": "1.2.0",
+        "arm64DmgUrl": "https://github.com/turantoprakbilge/DeckApps/releases/latest/download/CareerDeck-v1.2.0-mac-arm64.dmg",
+        "x64DmgUrl": "https://github.com/turantoprakbilge/DeckApps/releases/latest/download/CareerDeck-v1.2.0-mac-x64.dmg"
+      },
+      "minNativeVersionCode": 10702,
+      "webVersion": "1.7.6",
+      "webBundleUrl": "https://github.com/turantoprakbilge/DeckApps/releases/latest/download/CareerDeck-web.zip",
+      "webBundleSha256": "5549cf61603d6a48c147ef019d4b191059240c41f6d9182f5a0da45799b92081"
+    },
+    "deutschdeck": {
+      "name": "DeutschDeck",
+      "packageId": "com.turantoprak.deutschdeck",
+      "version": "1.8.4",
+      "versionCode": 10804,
+      "apkUrl": "https://github.com/turantoprakbilge/DeckApps/releases/latest/download/DeutschDeck-v1.8.4-release.apk",
+      "apkSha256": "98f19cba22b327bc53eabec3f39a1a50f9bb2e9216c6a5a37e7a52acf90065d7",
+      "releaseUrl": "https://github.com/turantoprakbilge/DeckApps/releases/latest",
+      "notes": "Add small crisp logos, icons, and visual shapes across buttons, tabs, quick actions, filters, KPIs, and vault/OTA cards to make labels self-explanatory.",
+      "mac": {
+        "version": "1.2.0",
+        "arm64DmgUrl": "https://github.com/turantoprakbilge/DeckApps/releases/latest/download/DeutschDeck-v1.2.0-mac-arm64.dmg",
+        "x64DmgUrl": "https://github.com/turantoprakbilge/DeckApps/releases/latest/download/DeutschDeck-v1.2.0-mac-x64.dmg"
+      },
+      "minNativeVersionCode": 10702,
+      "webVersion": "1.8.5",
+      "webBundleUrl": "https://github.com/turantoprakbilge/DeckApps/releases/latest/download/DeutschDeck-web.zip",
+      "webBundleSha256": "cb0471e46b39d3d2652b803ccb3322d74e0357db1b88da815149fd6ff1aed9b1"
+    },
+    "schnappdeck": {
+      "name": "SchnappDeck",
+      "packageId": "com.turantoprak.schnappdeck",
+      "version": "1.8.2",
+      "versionCode": 10802,
+      "apkUrl": "https://github.com/turantoprakbilge/DeckApps/releases/latest/download/SchnappDeck-v1.8.2-release.apk",
+      "apkSha256": "540fc081690481287cb6fcd4684ff039595b8e3b73b84f520b8f676cf2eccdc2",
+      "releaseUrl": "https://github.com/turantoprakbilge/DeckApps/releases/latest",
+      "notes": "Compare live AI API prices across platforms, filter providers and reorder columns.",
+      "mac": {
+        "version": "1.4.0",
+        "arm64DmgUrl": "https://github.com/turantoprakbilge/DeckApps/releases/latest/download/SchnappDeck-v1.4.0-mac-arm64.dmg",
+        "x64DmgUrl": "https://github.com/turantoprakbilge/DeckApps/releases/latest/download/SchnappDeck-v1.4.0-mac-x64.dmg"
+      },
+      "minNativeVersionCode": 10802,
+      "webVersion": "1.8.10",
+      "webBundleUrl": "https://github.com/turantoprakbilge/DeckApps/releases/latest/download/SchnappDeck-web.zip",
+      "webBundleSha256": "716a448b4f3f57cfd67547f5de2575111d7d75a05f61260aacc3cce30b320798"
+    },
+    "signaldeck": {
+      "name": "SignalDeck",
+      "packageId": "com.turantoprak.signaldeck",
+      "version": "1.5.2",
+      "versionCode": 10502,
+      "apkUrl": "https://github.com/turantoprakbilge/DeckApps/releases/latest/download/SignalDeck-v1.5.2-release.apk",
+      "apkSha256": "f1d74be7acfe5c68f776352782bb674fb3eedcf77eb73ad6146b4667a6c49e25",
+      "releaseUrl": "https://github.com/turantoprakbilge/DeckApps/releases/latest",
+      "notes": "Add small crisp logos, icons, and visual shapes across buttons, tabs, quick actions, filters, KPIs, and vault/OTA cards to make labels self-explanatory.",
+      "mac": {
+        "version": "1.2.0",
+        "arm64DmgUrl": "https://github.com/turantoprakbilge/DeckApps/releases/latest/download/SignalDeck-v1.2.0-mac-arm64.dmg",
+        "x64DmgUrl": "https://github.com/turantoprakbilge/DeckApps/releases/latest/download/SignalDeck-v1.2.0-mac-x64.dmg"
+      },
+      "minNativeVersionCode": 10502,
+      "webVersion": "1.5.6",
+      "webBundleUrl": "https://github.com/turantoprakbilge/DeckApps/releases/latest/download/SignalDeck-web.zip",
+      "webBundleSha256": "4673ae2c4e37bcb23085a352e3f448f0b37a2fac14d9f743c7821caebd4497c2"
+    },
+    "vitaldeck": {
+      "name": "VitalDeck",
+      "packageId": "com.turantoprak.vitaldeck",
+      "version": "2.4.0",
+      "versionCode": 20400,
+      "apkUrl": "https://github.com/turantoprakbilge/DeckApps/releases/latest/download/VitalDeck-v2.4.0-release.apk",
+      "apkSha256": "3452aec25f0683f3b4d5420b174841884b29057f5e3ad62ee639a543860cc3b4",
+      "releaseUrl": "https://github.com/turantoprakbilge/DeckApps/releases/latest",
+      "notes": "v2.4.1 Web OTA: analysis accuracy fixes (exact sleep stage sums, sleep-window HRV/resp/lux/temp matching, strictly prior wrist temp baseline, full-res HR nadir, corrected Move balance meter & FDR tagging). Native APK v2.4.0 remains watch-only (zero OHealth/Health Connect).",
+      "mac": {
+        "version": "2.4.1",
+        "arm64DmgUrl": "https://github.com/turantoprakbilge/DeckApps/releases/latest/download/VitalDeck-v2.4.1-mac-arm64.dmg",
+        "x64DmgUrl": "https://github.com/turantoprakbilge/DeckApps/releases/latest/download/VitalDeck-v2.4.1-mac-x64.dmg"
+      },
+      "minNativeVersionCode": 20201,
+      "webVersion": "2.4.1",
+      "webBundleUrl": "https://github.com/turantoprakbilge/DeckApps/releases/latest/download/VitalDeck-web.zip",
+      "webBundleSha256": "dee670211f25b3f699436b65128e7673683fa983592d1b45c7fd9fcdbf63c300"
+    },
+    "voyagedeck": {
+      "name": "VoyageDeck",
+      "packageId": "com.turantoprak.voyagedeck",
+      "version": "2.8.2",
+      "versionCode": 20802,
+      "apkUrl": "https://github.com/turantoprakbilge/DeckApps/releases/latest/download/VoyageDeck-v2.8.2-release.apk",
+      "apkSha256": "11be638f4ca6fbe9dad3427a16eca741667b99bae5dc0c1977a8a5a430ee4fc6",
+      "releaseUrl": "https://github.com/turantoprakbilge/DeckApps/releases/latest",
+      "notes": "v2.8.13: HD hotel & car photos (Google w1400, Expedia w1400, TripAdvisor w1200, KAYAK width=1080), fixed [object Object] car images, 24-30 photo galleries across providers, swipeable PhotoCarousel + fullscreen lightbox on all hotel & car cards, drawers & 3D inspector",
+      "minNativeVersionCode": 20802,
+      "webVersion": "2.8.13",
+      "webBundleUrl": "https://github.com/turantoprakbilge/DeckApps/releases/latest/download/VoyageDeck-web.zip",
+      "webBundleSha256": "f169ce39c20e8455b414610fec823c7ea28a1881674f9d7b02df6a61909464a3"
+    },
+    "deckapps": {
+      "name": "DeckApps",
+      "packageId": "com.turantoprak.deckapps",
+      "version": "1.6.3",
+      "versionCode": 10603,
+      "apkUrl": "https://github.com/turantoprakbilge/DeckApps/releases/latest/download/DeckApps-v1.6.3-release.apk",
+      "apkSha256": "48e0cafa49e9cc1d0e4f9794d86997dda58f2f99410aa1d597ef3f471e1685c7",
+      "releaseUrl": "https://github.com/turantoprakbilge/DeckApps/releases/latest",
+      "notes": "Add small crisp logos, icons, and visual shapes across buttons, tabs, quick actions, filters, KPIs, and vault/OTA cards to make labels self-explanatory."
+    },
+    "findeck": {
+      "name": "FinDeck",
+      "packageId": "com.turantoprak.findeck",
+      "version": "1.3.2",
+      "versionCode": 10302,
+      "apkUrl": "https://github.com/turantoprakbilge/DeckApps/releases/latest/download/FinDeck-v1.3.2-release.apk",
+      "apkSha256": "85207891000a47228de737ff980e130d1d0ff93b232dda3c960b6dcb211d439c",
+      "releaseUrl": "https://github.com/turantoprakbilge/DeckApps/releases/latest",
+      "notes": "Add small crisp logos, icons, and visual shapes across buttons, tabs, quick actions, filters, KPIs, and vault/OTA cards to make labels self-explanatory.",
+      "minNativeVersionCode": 10302,
+      "webVersion": "1.4.4",
+      "webBundleUrl": "https://github.com/turantoprakbilge/DeckApps/releases/latest/download/FinDeck-web.zip",
+      "webBundleSha256": "54d67991f49ac503a63200cb37ed7289272e0354b280db356889033f34049cd0"
+    },
+    "commanddeck": {
+      "name": "CommandDeck",
+      "packageId": "com.turantoprak.commanddeck",
+      "version": "2.1.0",
+      "versionCode": 20100,
+      "apkUrl": "https://github.com/turantoprakbilge/DeckApps/releases/latest/download/CommandDeck-v2.1.0-release.apk",
+      "apkSha256": "80a14b1a85bdcaa293132f246681309ba7e2d81ada191413b4b6c09a8f673387",
+      "releaseUrl": "https://github.com/turantoprakbilge/DeckApps/releases/latest",
+      "notes": "Add small crisp logos, icons, and visual shapes across buttons, tabs, quick actions, filters, KPIs, and vault/OTA cards to make labels self-explanatory.",
+      "minNativeVersionCode": 20001,
+      "webVersion": "2.1.3",
+      "webBundleUrl": "https://github.com/turantoprakbilge/DeckApps/releases/latest/download/CommandDeck-web.zip",
+      "webBundleSha256": "1896d171ce3b204309d05fae33eb15b094b0bf546e51d765fc5e9313d5c18bc6"
+    }
+  },
+  "macosDesktopApps": {
+    "agydeck": {
+      "name": "AgyDeck",
+      "version": "1.1.0",
+      "arch": "universal",
+      "dmgUrl": "https://github.com/turantoprakbilge/DeckApps/releases/latest/download/AgyDeck-v1.1.0-mac-universal.dmg",
+      "repoUrl": "https://github.com/turantoprakbilge/AgyDeck"
+    },
+    "sysdeck": {
+      "name": "SysDeck",
+      "version": "1.2.0",
+      "arch": "universal",
+      "dmgUrl": "https://github.com/turantoprakbilge/DeckApps/releases/latest/download/SysDeck-v1.2.0-mac-universal.dmg",
+      "linuxTarUrl": "https://github.com/turantoprakbilge/DeckApps/releases/latest/download/SysDeck-v1.2.0-linux.tar.gz",
+      "repoUrl": "https://github.com/turantoprakbilge/Pulse"
+    },
+    "findeck": {
+      "name": "FinDeck",
+      "version": "1.1.0",
+      "arch": "arm64+x64",
+      "arm64DmgUrl": "https://github.com/turantoprakbilge/DeckApps/releases/latest/download/FinDeck-v1.1.0-mac-arm64.dmg",
+      "x64DmgUrl": "https://github.com/turantoprakbilge/DeckApps/releases/latest/download/FinDeck-v1.1.0-mac-x64.dmg",
+      "repoUrl": "https://github.com/turantoprakbilge/FinDeck"
+    }
+  }
 }
