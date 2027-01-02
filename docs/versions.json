@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-02T16:40:17Z",
+  "updatedAt": "2027-01-02T16:41:49Z",
   "signingCertSha256": "C9:96:D1:51:67:3F:B9:01:27:1D:2F:F8:3D:DD:F1:87:95:55:2E:86:08:BC:83:11:DF:41:DA:4A:90:88:AA:2A",
   "apps": {
     "navdeck": {
@@ -125,11 +125,11 @@
       "apkUrl": "https://github.com/turantoprakbilge/DeckApps/releases/latest/download/VoyageDeck-v2.8.2-release.apk",
       "apkSha256": "11be638f4ca6fbe9dad3427a16eca741667b99bae5dc0c1977a8a5a430ee4fc6",
       "releaseUrl": "https://github.com/turantoprakbilge/DeckApps/releases/latest",
-      "notes": "v2.9.1: integrated 30-system live External Source Health Check (/api/health/sources + Settings UI) with canary parser checks, schema-drift/CAPTCHA detection, latency & item counts across desktop and Android (30/30 OK in 3.9s)",
+      "notes": "v2.9.2: integrated keyless live Google Maps ratings & verbatim review snippets for hotels and car rentals (never flights), displayed alongside source ratings in cards, 3D Inspector, and Offer Detail Drawer + 31st health-check probe",
       "minNativeVersionCode": 20802,
-      "webVersion": "2.9.1",
+      "webVersion": "2.9.2",
       "webBundleUrl": "https://github.com/turantoprakbilge/DeckApps/releases/latest/download/VoyageDeck-web.zip",
-      "webBundleSha256": "59e20c168ec7e0249683edcc22cbda02bd9da46d1ee43532464f26d52c8eab4b"
+      "webBundleSha256": "8470edd1dd1cc7fdbbb18c47306b29c261361cbf7306b0ca53e196fe72526ca8"
     },
     "deckapps": {
       "name": "DeckApps",
