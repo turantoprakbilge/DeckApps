@@ -1,16 +1,16 @@
 {
-    "updatedAt":  "2027-01-02T16:11:13Z",
+    "updatedAt":  "2027-01-02T16:11:46Z",
     "signingCertSha256":  "C9:96:D1:51:67:3F:B9:01:27:1D:2F:F8:3D:DD:F1:87:95:55:2E:86:08:BC:83:11:DF:41:DA:4A:90:88:AA:2A",
     "apps":  {
                  "navdeck":  {
                                  "name":  "NavDeck",
                                  "packageId":  "com.turantoprak.navdeck",
-                                 "version":  "2.8.7",
-                                 "versionCode":  20807,
-                                 "apkUrl":  "https://github.com/turantoprakbilge/DeckApps/releases/latest/download/NavDeck-v2.8.7-release.apk",
-                                 "apkSha256":  "367f49077d4d5dfe308352d9ad7b0879b633b4206b45831384c2968e0ea4a1b5",
+                                 "version":  "2.8.8",
+                                 "versionCode":  20808,
+                                 "apkUrl":  "https://github.com/turantoprakbilge/DeckApps/releases/latest/download/NavDeck-v2.8.8-release.apk",
+                                 "apkSha256":  "48864eb2595d642743299a8e6b304b1bfd29a45f3a19e8b38657d177514e1eb5",
                                  "releaseUrl":  "https://github.com/turantoprakbilge/DeckApps/releases/latest",
-                                 "notes":  "Redesigned Assistant side panel: calm open editorial chat, single-row model bar, collapsible tool trace timeline, nested markdown code fix, sleek arrowless scrollbars.",
+                                 "notes":  "Fix Android app redirects after login/payment auth (e.g. PayPal -\u003e SIXT): add verified App Link handoff, proper intent:// URI parsing with fallback URLs, external caller tracking, popup redirect routing, and Open App Links in Apps toggle.",
                                  "windows":  {
                                                  "version":  "2.5.15",
                                                  "x64ZipUrl":  "https://github.com/turantoprakbilge/DeckApps/releases/latest/download/NavDeck-v2.5.15-win-x64.zip",
