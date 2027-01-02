@@ -62,6 +62,13 @@
       "author": "Turan Toprak Bilge",
       "name": "CommandDeck",
       "additionalSettings": "{\"apkFilterRegEx\":\"CommandDeck-.*-release\\\\.apk$\",\"includePrereleases\":false}"
+    },
+    {
+      "id": "com.turantoprak.notedeck",
+      "url": "https://github.com/turantoprakbilge/DeckApps",
+      "author": "Turan Toprak Bilge",
+      "name": "NoteDeck",
+      "additionalSettings": "{\"apkFilterRegEx\":\"NoteDeck-.*-release\\\\.apk$\",\"includePrereleases\":false}"
     }
   ]
 }
