@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-02T14:46:21Z",
+  "updatedAt": "2027-01-02T14:49:34Z",
   "signingCertSha256": "C9:96:D1:51:67:3F:B9:01:27:1D:2F:F8:3D:DD:F1:87:95:55:2E:86:08:BC:83:11:DF:41:DA:4A:90:88:AA:2A",
   "apps": {
     "navdeck": {
@@ -125,11 +125,11 @@
       "apkUrl": "https://github.com/turantoprakbilge/DeckApps/releases/latest/download/VoyageDeck-v2.8.2-release.apk",
       "apkSha256": "11be638f4ca6fbe9dad3427a16eca741667b99bae5dc0c1977a8a5a430ee4fc6",
       "releaseUrl": "https://github.com/turantoprakbilge/DeckApps/releases/latest",
-      "notes": "Polish 3D World UI quick-sort labels, single-line flight metadata badges, wider results rail, and compact subtab labels.",
+      "notes": "Fix per-site OTA price overwrite bug (Booking/Expedia/Agoda/StayForLong/Prestigia), add clickable site price chips, clearly separate Puan X/5 guest rating from N yıldız hotel class, 2-line hotel titles, and Light/Dark readability upgrade.",
       "minNativeVersionCode": 20802,
-      "webVersion": "2.8.8",
+      "webVersion": "2.8.9",
       "webBundleUrl": "https://github.com/turantoprakbilge/DeckApps/releases/latest/download/VoyageDeck-web.zip",
-      "webBundleSha256": "4ca3677592503be7cd3d48bec16a00cf4845d0d9e98e832daed5d998cc8abf7c"
+      "webBundleSha256": "e47e747228412df59a8840f8505e5f5f468ee0be207b24a3094aab9d8e7baafd"
     },
     "deckapps": {
       "name": "DeckApps",
