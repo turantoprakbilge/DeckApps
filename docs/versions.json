@@ -70,9 +70,9 @@
       "releaseUrl": "https://github.com/turantoprakbilge/DeckApps/releases/latest",
       "notes": "Fix Heise/Geizhals 1000+ EUR price history parsing and add idealo_title/model fallbacks; include full OpenRouter (481) + Vercel (387) API models.",
       "mac": {
-        "version": "1.4.0",
-        "arm64DmgUrl": "https://github.com/turantoprakbilge/DeckApps/releases/latest/download/SchnappDeck-v1.4.0-mac-arm64.dmg",
-        "x64DmgUrl": "https://github.com/turantoprakbilge/DeckApps/releases/latest/download/SchnappDeck-v1.4.0-mac-x64.dmg"
+        "version": "1.8.13",
+        "arm64DmgUrl": "https://github.com/turantoprakbilge/DeckApps/releases/latest/download/SchnappDeck-v1.8.13-mac-arm64.dmg",
+        "x64DmgUrl": "https://github.com/turantoprakbilge/DeckApps/releases/latest/download/SchnappDeck-v1.8.13-mac-x64.dmg"
       },
       "minNativeVersionCode": 10802,
       "webVersion": "1.8.13",
