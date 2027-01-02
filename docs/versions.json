@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-02T16:41:49Z",
+  "updatedAt": "2027-01-02T16:44:04Z",
   "signingCertSha256": "C9:96:D1:51:67:3F:B9:01:27:1D:2F:F8:3D:DD:F1:87:95:55:2E:86:08:BC:83:11:DF:41:DA:4A:90:88:AA:2A",
   "apps": {
     "navdeck": {
@@ -125,11 +125,11 @@
       "apkUrl": "https://github.com/turantoprakbilge/DeckApps/releases/latest/download/VoyageDeck-v2.8.2-release.apk",
       "apkSha256": "11be638f4ca6fbe9dad3427a16eca741667b99bae5dc0c1977a8a5a430ee4fc6",
       "releaseUrl": "https://github.com/turantoprakbilge/DeckApps/releases/latest",
-      "notes": "v2.9.2: integrated keyless live Google Maps ratings & verbatim review snippets for hotels and car rentals (never flights), displayed alongside source ratings in cards, 3D Inspector, and Offer Detail Drawer + 31st health-check probe",
+      "notes": "v2.9.3: fixed missing gMaps* i18n keys (Maps X/5 pill) and placed Google Maps Reviews box prominently above site comparison in 3D Inspector",
       "minNativeVersionCode": 20802,
-      "webVersion": "2.9.2",
+      "webVersion": "2.9.3",
       "webBundleUrl": "https://github.com/turantoprakbilge/DeckApps/releases/latest/download/VoyageDeck-web.zip",
-      "webBundleSha256": "8470edd1dd1cc7fdbbb18c47306b29c261361cbf7306b0ca53e196fe72526ca8"
+      "webBundleSha256": "83b14e7165a85d39e831e86f0c9f2d7a6b448307c611a0c35cc69df1efac956e"
     },
     "deckapps": {
       "name": "DeckApps",
