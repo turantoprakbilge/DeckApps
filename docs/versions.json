@@ -1,5 +1,5 @@
 {
-    "updatedAt":  "2027-01-02T14:34:20Z",
+    "updatedAt":  "2027-01-02T14:40:58Z",
     "signingCertSha256":  "C9:96:D1:51:67:3F:B9:01:27:1D:2F:F8:3D:DD:F1:87:95:55:2E:86:08:BC:83:11:DF:41:DA:4A:90:88:AA:2A",
     "apps":  {
                  "navdeck":  {
@@ -10,15 +10,15 @@
                                  "apkUrl":  "https://github.com/turantoprakbilge/DeckApps/releases/latest/download/NavDeck-v2.8.7-release.apk",
                                  "apkSha256":  "367f49077d4d5dfe308352d9ad7b0879b633b4206b45831384c2968e0ea4a1b5",
                                  "releaseUrl":  "https://github.com/turantoprakbilge/DeckApps/releases/latest",
-                                 "notes":  "Edit and remove new-tab shortcuts with right-click; preserve shortcuts across restarts.",
+                                 "notes":  "Redesigned Assistant side panel: calm open editorial chat, single-row model bar, collapsible tool trace timeline, nested markdown code fix, sleek arrowless scrollbars.",
                                  "windows":  {
-                                                 "version":  "2.5.14",
-                                                 "x64ZipUrl":  "https://github.com/turantoprakbilge/DeckApps/releases/latest/download/NavDeck-v2.5.14-win-x64.zip",
-                                                 "arm64ZipUrl":  "https://github.com/turantoprakbilge/DeckApps/releases/latest/download/NavDeck-v2.5.14-win-arm64.zip",
-                                                 "x86ZipUrl":  "https://github.com/turantoprakbilge/DeckApps/releases/latest/download/NavDeck-v2.5.14-win-x86.zip",
-                                                 "x64StandaloneZipUrl":  "https://github.com/turantoprakbilge/DeckApps/releases/latest/download/NavDeck-v2.5.14-win-x64-standalone.zip",
-                                                 "arm64StandaloneZipUrl":  "https://github.com/turantoprakbilge/DeckApps/releases/latest/download/NavDeck-v2.5.14-win-arm64-standalone.zip",
-                                                 "x86StandaloneZipUrl":  "https://github.com/turantoprakbilge/DeckApps/releases/latest/download/NavDeck-v2.5.14-win-x86-standalone.zip",
+                                                 "version":  "2.5.15",
+                                                 "x64ZipUrl":  "https://github.com/turantoprakbilge/DeckApps/releases/latest/download/NavDeck-v2.5.15-win-x64.zip",
+                                                 "arm64ZipUrl":  "https://github.com/turantoprakbilge/DeckApps/releases/latest/download/NavDeck-v2.5.15-win-arm64.zip",
+                                                 "x86ZipUrl":  "https://github.com/turantoprakbilge/DeckApps/releases/latest/download/NavDeck-v2.5.15-win-x86.zip",
+                                                 "x64StandaloneZipUrl":  "https://github.com/turantoprakbilge/DeckApps/releases/latest/download/NavDeck-v2.5.15-win-x64-standalone.zip",
+                                                 "arm64StandaloneZipUrl":  "https://github.com/turantoprakbilge/DeckApps/releases/latest/download/NavDeck-v2.5.15-win-arm64-standalone.zip",
+                                                 "x86StandaloneZipUrl":  "https://github.com/turantoprakbilge/DeckApps/releases/latest/download/NavDeck-v2.5.15-win-x86-standalone.zip",
                                                  "checksumsUrl":  "https://github.com/turantoprakbilge/DeckApps/releases/latest/download/SHA256SUMS-navdeck-win.txt"
                                              }
                              },
