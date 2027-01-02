@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-02T15:47:55Z",
+  "updatedAt": "2027-01-02T15:52:08Z",
   "signingCertSha256": "C9:96:D1:51:67:3F:B9:01:27:1D:2F:F8:3D:DD:F1:87:95:55:2E:86:08:BC:83:11:DF:41:DA:4A:90:88:AA:2A",
   "apps": {
     "navdeck": {
@@ -106,7 +106,7 @@
       "apkUrl": "https://github.com/turantoprakbilge/DeckApps/releases/latest/download/VitalDeck-v2.4.0-release.apk",
       "apkSha256": "3452aec25f0683f3b4d5420b174841884b29057f5e3ad62ee639a543860cc3b4",
       "releaseUrl": "https://github.com/turantoprakbilge/DeckApps/releases/latest",
-      "notes": "Watch-only release: removed OHealth & Health Connect completely â€” all telemetry comes directly from VitalDeck Sensors. Added watch-based sleep stage & Restfulness estimation (including late sleepers past 13:00), global watch inbox auto-import across all tabs, and opaque scrolled header.",
+      "notes": "Watch-only release: removed OHealth & Health Connect completely Ã¢â‚¬â€ all telemetry comes directly from VitalDeck Sensors. Added watch-based sleep stage & Restfulness estimation (including late sleepers past 13:00), global watch inbox auto-import across all tabs, and opaque scrolled header.",
       "mac": {
         "version": "2.4.0",
         "arm64DmgUrl": "https://github.com/turantoprakbilge/DeckApps/releases/latest/download/VitalDeck-v2.4.0-mac-arm64.dmg",
@@ -125,11 +125,11 @@
       "apkUrl": "https://github.com/turantoprakbilge/DeckApps/releases/latest/download/VoyageDeck-v2.8.2-release.apk",
       "apkSha256": "11be638f4ca6fbe9dad3427a16eca741667b99bae5dc0c1977a8a5a430ee4fc6",
       "releaseUrl": "https://github.com/turantoprakbilge/DeckApps/releases/latest",
-      "notes": "v2.8.11: integrated ALL verified keyless public APIs — WhentoFly/Aviasales v3 flights + global Explore deals, Hostelworld live dated properties API, plus MET Norway, Frankfurter ECB FX & OpenHolidays resilient fallbacks across desktop & Android",
+      "notes": "v2.8.12: eliminated EWR/JFK/LGA duplicate hotel cards in Paketler, added multi-provider diversity slots (Hostelworld, Airbnb, Booking/Agoda/Prestigia, Kiwi, Aviasales, idealo), and surfaced +Kiwi/+idealo/+Aviasales & +N hotel site badges directly on cards",
       "minNativeVersionCode": 20802,
-      "webVersion": "2.8.11",
+      "webVersion": "2.8.12",
       "webBundleUrl": "https://github.com/turantoprakbilge/DeckApps/releases/latest/download/VoyageDeck-web.zip",
-      "webBundleSha256": "e5314cd18eff9c17a9e6eddab69d9ee2610128d21d4b07b458cbfa4f6097ce2d"
+      "webBundleSha256": "fd27a93e7c5467a6b8cc024066ef65339957edb0e42aa26de7bd4f335174bdca"
     },
     "deckapps": {
       "name": "DeckApps",
