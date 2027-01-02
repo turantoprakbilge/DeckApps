@@ -106,7 +106,7 @@
       "apkUrl": "https://github.com/turantoprakbilge/DeckApps/releases/latest/download/VitalDeck-v2.4.0-release.apk",
       "apkSha256": "3452aec25f0683f3b4d5420b174841884b29057f5e3ad62ee639a543860cc3b4",
       "releaseUrl": "https://github.com/turantoprakbilge/DeckApps/releases/latest",
-      "notes": "Watch-only release: removed OHealth & Health Connect completely Ã¢â‚¬â€ all telemetry comes directly from VitalDeck Sensors. Added watch-based sleep stage & Restfulness estimation (including late sleepers past 13:00), global watch inbox auto-import across all tabs, and opaque scrolled header.",
+      "notes": "Watch-only release: removed OHealth & Health Connect completely - all telemetry comes directly from VitalDeck Sensors. Added watch-based sleep stage & Restfulness estimation (including late sleepers past 13:00), global watch inbox auto-import across all tabs, and opaque scrolled header.",
       "mac": {
         "version": "2.4.0",
         "arm64DmgUrl": "https://github.com/turantoprakbilge/DeckApps/releases/latest/download/VitalDeck-v2.4.0-mac-arm64.dmg",
