@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-02T16:23:47Z",
+  "updatedAt": "2027-01-02T16:29:22Z",
   "signingCertSha256": "C9:96:D1:51:67:3F:B9:01:27:1D:2F:F8:3D:DD:F1:87:95:55:2E:86:08:BC:83:11:DF:41:DA:4A:90:88:AA:2A",
   "apps": {
     "navdeck": {
@@ -125,11 +125,11 @@
       "apkUrl": "https://github.com/turantoprakbilge/DeckApps/releases/latest/download/VoyageDeck-v2.8.2-release.apk",
       "apkSha256": "11be638f4ca6fbe9dad3427a16eca741667b99bae5dc0c1977a8a5a430ee4fc6",
       "releaseUrl": "https://github.com/turantoprakbilge/DeckApps/releases/latest",
-      "notes": "v2.8.13: integrated CHECK24 Flüge official schema.org JSON-LD flight offers (zero key/CAPTCHA) across desktop & Android — beats Google Flights on MUC->EWR (€413.57 vs €416)",
+      "notes": "v2.9.0: exhaustive 41-site public-data audit — integrated Opodo.de, eDreams.com (Nuxt SSR), Turna.com (JSON-LD EUR), EveryMundo direct airlines (TAP, Turkish Airlines, Aer Lingus, Air Canada, Etihad), and live zero-key Billiger-Mietwagen.de cars across desktop & Android",
       "minNativeVersionCode": 20802,
-      "webVersion": "2.8.13",
+      "webVersion": "2.9.0",
       "webBundleUrl": "https://github.com/turantoprakbilge/DeckApps/releases/latest/download/VoyageDeck-web.zip",
-      "webBundleSha256": "04ff949e39ace1b5f80f854ae744b604cbbffe069e61a3b4ddddb5422279c4fe"
+      "webBundleSha256": "beafed7ba8b20edbd27b58f1092e6cb435c0b4aa027ba6d539afcce994df1ffd"
     },
     "deckapps": {
       "name": "DeckApps",
