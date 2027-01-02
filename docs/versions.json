@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-02T16:44:04Z",
+  "updatedAt": "2027-01-02T16:44:39Z",
   "signingCertSha256": "C9:96:D1:51:67:3F:B9:01:27:1D:2F:F8:3D:DD:F1:87:95:55:2E:86:08:BC:83:11:DF:41:DA:4A:90:88:AA:2A",
   "apps": {
     "navdeck": {
@@ -68,16 +68,16 @@
       "apkUrl": "https://github.com/turantoprakbilge/DeckApps/releases/latest/download/SchnappDeck-v1.8.2-release.apk",
       "apkSha256": "540fc081690481287cb6fcd4684ff039595b8e3b73b84f520b8f676cf2eccdc2",
       "releaseUrl": "https://github.com/turantoprakbilge/DeckApps/releases/latest",
-      "notes": "Pull all OpenRouter (481) and Vercel AI Gateway (387) API models including MiniMax; add source filters, provider dropdown, free badges, and pagination.",
+      "notes": "Full-screen fluid desktop layout, dynamic spotlight grid, aligned rails, and unwrapped filter rows on widescreen monitors (v1.8.12)",
       "mac": {
         "version": "1.4.0",
         "arm64DmgUrl": "https://github.com/turantoprakbilge/DeckApps/releases/latest/download/SchnappDeck-v1.4.0-mac-arm64.dmg",
         "x64DmgUrl": "https://github.com/turantoprakbilge/DeckApps/releases/latest/download/SchnappDeck-v1.4.0-mac-x64.dmg"
       },
       "minNativeVersionCode": 10802,
-      "webVersion": "1.8.11",
+      "webVersion": "1.8.12",
       "webBundleUrl": "https://github.com/turantoprakbilge/DeckApps/releases/latest/download/SchnappDeck-web.zip",
-      "webBundleSha256": "9c76019284541f171dd5e7ece8a478550a99513b09e1056f2e654ec0f6487f05"
+      "webBundleSha256": "db99a4c83cf178b33b2cd08256d52fbb952a740ee778552cea6b5e1be1d7ee08"
     },
     "signaldeck": {
       "name": "SignalDeck",
