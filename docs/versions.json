@@ -1,5 +1,5 @@
 {
-    "updatedAt":  "2027-01-02T15:58:33Z",
+    "updatedAt":  "2027-01-02T16:11:13Z",
     "signingCertSha256":  "C9:96:D1:51:67:3F:B9:01:27:1D:2F:F8:3D:DD:F1:87:95:55:2E:86:08:BC:83:11:DF:41:DA:4A:90:88:AA:2A",
     "apps":  {
                  "navdeck":  {
@@ -108,9 +108,9 @@
                                    "releaseUrl":  "https://github.com/turantoprakbilge/DeckApps/releases/latest",
                                    "notes":  "v2.4.1 Web OTA: analysis accuracy fixes (exact sleep stage sums, sleep-window HRV/resp/lux/temp matching, strictly prior wrist temp baseline, full-res HR nadir, corrected Move balance meter \u0026 FDR tagging). Native APK v2.4.0 remains watch-only (zero OHealth/Health Connect).",
                                    "mac":  {
-                                               "version":  "2.4.0",
-                                               "arm64DmgUrl":  "https://github.com/turantoprakbilge/DeckApps/releases/latest/download/VitalDeck-v2.4.0-mac-arm64.dmg",
-                                               "x64DmgUrl":  "https://github.com/turantoprakbilge/DeckApps/releases/latest/download/VitalDeck-v2.4.0-mac-x64.dmg"
+                                               "version":  "2.4.1",
+                                               "arm64DmgUrl":  "https://github.com/turantoprakbilge/DeckApps/releases/latest/download/VitalDeck-v2.4.1-mac-arm64.dmg",
+                                               "x64DmgUrl":  "https://github.com/turantoprakbilge/DeckApps/releases/latest/download/VitalDeck-v2.4.1-mac-x64.dmg"
                                            },
                                    "minNativeVersionCode":  20201,
                                    "webVersion":  "2.4.1",
